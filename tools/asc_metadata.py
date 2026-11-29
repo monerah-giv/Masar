@@ -3,6 +3,7 @@
 
     python3 tools/asc_metadata.py --dry-run          # print what would be sent, no network
     python3 tools/asc_metadata.py                    # needs ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8
+    python3 tools/asc_metadata.py --check            # only test the API key and the app record, then stop
 
 What it sets, for each language the store accepts:
   - App Information: name, subtitle, privacy policy URL, and the two categories
@@ -61,11 +62,17 @@ class Client:
         import jwt        # PyJWT, with cryptography for ES256
         import requests
         self.requests = requests
-        key_id, issuer = os.environ["ASC_KEY_ID"], os.environ["ASC_ISSUER_ID"]
-        key = os.environ["ASC_KEY_P8"]
-        if "BEGIN PRIVATE KEY" not in key:          # accept the .p8 file pasted as is, or base64 of it
-            import base64
-            key = base64.b64decode(key).decode()
+        key_id, issuer = os.environ["ASC_KEY_ID"].strip(), os.environ["ASC_ISSUER_ID"].strip()
+        key = os.environ["ASC_KEY_P8"].replace("\r", "").strip()
+        from cryptography.hazmat.primitives.serialization import load_pem_private_key
+        try:
+            if "BEGIN PRIVATE KEY" not in key:      # accept the .p8 file pasted as is, or base64 of it
+                import base64
+                key = base64.b64decode(key).decode()
+            load_pem_private_key(key.encode(), password=None)
+        except Exception:
+            sys.exit("::error::ASC_KEY_P8 is not a readable private key. Paste the whole .p8 file, "
+                     "from -----BEGIN PRIVATE KEY----- to -----END PRIVATE KEY-----, into the secret again.")
         now = int(time.time())
         token = jwt.encode({"iss": issuer, "iat": now, "exp": now + 1100, "aud": "appstoreconnect-v1"},
                            key, algorithm="ES256", headers={"kid": key_id, "typ": "JWT"})
@@ -142,10 +149,38 @@ def push(p, dry):
     return 0
 
 
+def check():
+    """Test the key against App Store Connect and say plainly what is wrong, before the slow build."""
+    c = Client()
+    r = c.requests.get(API + f"/apps?filter[bundleId]={BUNDLE_ID}", headers=c.h, timeout=60)
+    if r.status_code == 401:
+        sys.exit("::error::App Store Connect rejected the API key (401). ASC_ISSUER_ID, ASC_KEY_ID and ASC_KEY_P8 "
+                 "do not belong together, or the key was revoked. Copy Issuer ID and Key ID again from "
+                 "App Store Connect > Users and Access > Integrations > Team Keys; the Key ID must be the one "
+                 "in the name of the .p8 file (AuthKey_<KeyID>.p8).")
+    if r.status_code == 403:
+        sys.exit("::error::The API key is valid but not allowed (403). Give it Admin access, and accept any "
+                 "pending agreement at developer.apple.com/account and in App Store Connect > Business.")
+    if r.status_code != 200:
+        sys.exit(f"::error::App Store Connect answered {r.status_code}: {r.text[:300]}")
+    apps = r.json()["data"]
+    if not apps:
+        sys.exit(f"::error::The key works, but there is no app with bundle ID {BUNDLE_ID} in App Store Connect. "
+                 "Create the app record (docs/APPSTORE.md, step 3).")
+    b = c.requests.get(API + f"/bundleIds?filter[identifier]={BUNDLE_ID}", headers=c.h, timeout=60)
+    if b.status_code != 200 or not b.json().get("data"):
+        sys.exit(f"::error::The key cannot see bundle ID {BUNDLE_ID} ({b.status_code}). It needs Admin access.")
+    print(f"API key OK. App record: {apps[0]['attributes']['name']} ({BUNDLE_ID}).")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="print the payloads; no network")
+    ap.add_argument("--check", action="store_true", help="test the API key and the app record, then stop")
     args = ap.parse_args()
+    if args.check:
+        sys.exit(check())
     meta, version = load()
     p = plan(meta, version)
     if p["problems"]:
