@@ -57,12 +57,19 @@ def plan(meta, version):
     return {"version": version, "info": info, "versionText": ver, "categories": cats, "problems": problems}
 
 
+def key_id_from(value):
+    """The Key ID is 10 capital letters/digits. Accept it pasted as the .p8 file name too (AuthKey_XXXXXXXXXX.p8)."""
+    import re
+    m = re.search(r"[A-Z0-9]{10}", value)
+    return m.group(0) if m else value.strip()
+
+
 class Client:
     def __init__(self):
         import jwt        # PyJWT, with cryptography for ES256
         import requests
         self.requests = requests
-        key_id, issuer = os.environ["ASC_KEY_ID"].strip(), os.environ["ASC_ISSUER_ID"].strip()
+        key_id, issuer = key_id_from(os.environ["ASC_KEY_ID"]), os.environ["ASC_ISSUER_ID"].strip()
         key = os.environ["ASC_KEY_P8"].replace("\r", "").strip()
         from cryptography.hazmat.primitives.serialization import load_pem_private_key
         try:
@@ -153,7 +160,7 @@ def diagnose(r):
     """Describe the three key values without revealing them, plus Apple's own reason."""
     import hashlib, re
     from cryptography.hazmat.primitives import serialization
-    kid = os.environ["ASC_KEY_ID"].strip()
+    kid = key_id_from(os.environ["ASC_KEY_ID"])
     iss = os.environ["ASC_ISSUER_ID"].strip()
     raw = os.environ["ASC_KEY_P8"]
     print("Diagnostics (no secret values are printed):")
