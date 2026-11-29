@@ -169,12 +169,21 @@ jobs:
           brew install xcodegen
           cd ios && xcodegen generate
 
+      - name: Test the API key with App Store Connect
+        run: |
+          python3 -m pip install --quiet pyjwt cryptography requests
+          python3 tools/asc_metadata.py --check
+
       - name: Write the API key
         run: |
           KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
-          if printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then printf '%s\n' "$ASC_KEY_P8" > "$KEY"
+          if printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then printf '%s\n' "$ASC_KEY_P8" | tr -d '\r' > "$KEY"
           else printf '%s' "$ASC_KEY_P8" | base64 --decode > "$KEY"; fi
           echo "ASC_KEY_PATH=$KEY" >> "$GITHUB_ENV"
+          # Pasted secrets sometimes carry a trailing space or newline; xcodebuild then gets 401.
+          for s in APPLE_TEAM_ID ASC_KEY_ID ASC_ISSUER_ID; do
+            v=$(printf '%s' "${!s}" | tr -d '[:space:]'); echo "::add-mask::$v"; echo "$s=$v" >> "$GITHUB_ENV"
+          done
 
       - name: Archive (signed by Apple's cloud signing)
         working-directory: ios
@@ -216,7 +225,6 @@ jobs:
       - name: Send the store text
         if: inputs.metadata
         run: |
-          python3 -m pip install --quiet pyjwt cryptography requests
           python3 tools/asc_metadata.py
 
       - name: Keep logs on failure
