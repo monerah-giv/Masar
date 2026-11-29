@@ -149,11 +149,42 @@ def push(p, dry):
     return 0
 
 
+def diagnose(r):
+    """Describe the three key values without revealing them, plus Apple's own reason."""
+    import hashlib, re
+    from cryptography.hazmat.primitives import serialization
+    kid = os.environ["ASC_KEY_ID"].strip()
+    iss = os.environ["ASC_ISSUER_ID"].strip()
+    raw = os.environ["ASC_KEY_P8"]
+    print("Diagnostics (no secret values are printed):")
+    print(f"  ASC_KEY_ID: {len(kid)} characters; looks like a Key ID (10 capital letters/digits): "
+          f"{bool(re.fullmatch(r'[A-Z0-9]{10}', kid))}")
+    print(f"  ASC_ISSUER_ID: {len(iss)} characters; looks like an Issuer ID (UUID with dashes): "
+          f"{bool(re.fullmatch(r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}', iss.lower()))}")
+    if re.fullmatch(r"[A-Z0-9]{10}", iss):
+        print("  ASC_ISSUER_ID looks like a Key ID or Team ID, not an Issuer ID.")
+    key = raw.replace("\r", "").strip()
+    if "BEGIN PRIVATE KEY" not in key:
+        import base64
+        key = base64.b64decode(key).decode()
+    k = serialization.load_pem_private_key(key.encode(), password=None)
+    pub = k.public_key().public_bytes(serialization.Encoding.DER, serialization.PublicFormat.SubjectPublicKeyInfo)
+    print(f"  ASC_KEY_P8: {key.count(chr(10)) + 1} lines; curve {getattr(k, 'curve', None).name if hasattr(k, 'curve') else 'not EC'}; "
+          f"public key fingerprint {hashlib.sha256(pub).hexdigest()[:12]}")
+    try:
+        errs = r.json().get("errors", [])
+        for e in errs:
+            print(f"  Apple says: {e.get('code')} - {e.get('title')} - {e.get('detail')}")
+    except Exception:
+        print(f"  Apple says: {r.text[:200]}")
+
+
 def check():
     """Test the key against App Store Connect and say plainly what is wrong, before the slow build."""
     c = Client()
     r = c.requests.get(API + f"/apps?filter[bundleId]={BUNDLE_ID}", headers=c.h, timeout=60)
     if r.status_code == 401:
+        diagnose(r)
         sys.exit("::error::App Store Connect rejected the API key (401). ASC_ISSUER_ID, ASC_KEY_ID and ASC_KEY_P8 "
                  "do not belong together, or the key was revoked. Copy Issuer ID and Key ID again from "
                  "App Store Connect > Users and Access > Integrations > Team Keys; the Key ID must be the one "
