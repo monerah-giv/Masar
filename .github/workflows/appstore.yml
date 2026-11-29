@@ -176,6 +176,8 @@ jobs:
 
       - name: Write the API key
         run: |
+          # The Key ID may have been pasted as the file name (AuthKey_XXXXXXXXXX.p8); keep the 10-character ID.
+          ASC_KEY_ID=$(printf '%s' "$ASC_KEY_ID" | grep -oE '[A-Z0-9]{10}' | head -1)
           KEY="$RUNNER_TEMP/AuthKey_$ASC_KEY_ID.p8"
           if printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then printf '%s\n' "$ASC_KEY_P8" | tr -d '\r' > "$KEY"
           else printf '%s' "$ASC_KEY_P8" | base64 --decode > "$KEY"; fi
