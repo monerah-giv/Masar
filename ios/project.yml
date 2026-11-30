@@ -25,6 +25,8 @@ targets:
       path: Masar/Info.plist
       properties:
         CFBundleDisplayName: Masar
+        CFBundleShortVersionString: $(MARKETING_VERSION)   # XcodeGen would otherwise write 1.0
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)         # the App Store workflow sets this to the run number
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [ar, en, ur, hi, bn, fil, id, zh-Hans]
         CFBundleAllowMixedLocalizations: true
