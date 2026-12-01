@@ -1,0 +1,64 @@
+name: CloudKit schema
+
+# Run from the Actions tab: CloudKit schema → Run workflow.
+# Adds the record types that iCloud sync needs (tools/ck_schema.py, built from the SwiftData models)
+# to the container iCloud.app.masarmetro.ios: Development first, then Production, which App Store
+# and TestFlight builds use. No Mac or development build needed.
+# Needs two repository secrets (docs/APPSTORE.md, section 7): APPLE_TEAM_ID and CLOUDKIT_MANAGEMENT_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Also add them to Production (permanent: fields can be added later but never removed)"
+        type: boolean
+        default: true
+  pull_request:
+    paths: [".github/workflows/cloudkit.yml", "tools/ck_schema.py", "ios/Masar/Persistence/Records.swift"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cloudkit-schema
+  cancel-in-progress: false
+
+jobs:
+  schema:
+    runs-on: macos-15
+    timeout-minutes: 20
+    env:
+      CONTAINER: iCloud.app.masarmetro.ios
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+
+      - name: Record types the app needs
+        run: python3 tools/ck_schema.py print
+
+      - name: Check the secrets
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          CLOUDKIT_MANAGEMENT_TOKEN: ${{ secrets.CLOUDKIT_MANAGEMENT_TOKEN }}
+        run: |
+          missing=""
+          for s in APPLE_TEAM_ID CLOUDKIT_MANAGEMENT_TOKEN; do [ -n "${!s}" ] || missing="$missing $s"; done
+          if [ -n "$missing" ]; then
+            echo "::error::Missing repository secrets:$missing. See docs/APPSTORE.md, section 7."; exit 1
+          fi
+          xcrun cktool version || xcrun cktool --version || true
+
+      - name: Development
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          TOKEN: ${{ secrets.CLOUDKIT_MANAGEMENT_TOKEN }}
+        run: bash .github/scripts/ck_apply.sh development
+
+      - name: Production
+        if: github.event_name == 'workflow_dispatch' && inputs.production
+        env:
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+          TOKEN: ${{ secrets.CLOUDKIT_MANAGEMENT_TOKEN }}
+        run: bash .github/scripts/ck_apply.sh production
