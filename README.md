@@ -8,3 +8,12 @@
 ![shots/en/1-plan.png](shots/en/1-plan.png)
 ![shots/en/2-fares.png](shots/en/2-fares.png)
 ![shots/en/3-account.png](shots/en/3-account.png)
+
+## 6.3-inch (iPhone with Dynamic Island, medium display), 1206×2622px
+
+![shots-6.3/ar/1-plan.png](shots-6.3/ar/1-plan.png)
+![shots-6.3/ar/2-fares.png](shots-6.3/ar/2-fares.png)
+![shots-6.3/ar/3-account.png](shots-6.3/ar/3-account.png)
+![shots-6.3/en/1-plan.png](shots-6.3/en/1-plan.png)
+![shots-6.3/en/2-fares.png](shots-6.3/en/2-fares.png)
+![shots-6.3/en/3-account.png](shots-6.3/en/3-account.png)
