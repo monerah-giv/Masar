@@ -87,11 +87,17 @@ Actions ← **App Store** ← Run workflow، مع تفعيل **upload** و**meta
 
 ## 7. مزامنة iCloud في النسخة المنشورة
 
-النسخة المنشورة تستخدم بيئة **Production** في CloudKit. هذه البيئة لا تُنشأ جداولها إلا من نسخة تطوير تعمل مرة على جهاز، وحتى ذلك الحين يعمل التطبيق كاملاً ويحفظ على الجهاز، لكن لا تنتقل الأماكن المحفوظة بين أجهزة المستخدم. لتفعيلها مرة واحدة:
+النسخة المنشورة ونسخ TestFlight تستخدم بيئة **Production** في CloudKit. إلى أن تُضاف جداول التطبيق إلى هذه البيئة، يعمل التطبيق كاملاً ويحفظ على الجهاز، لكن لا تنتقل الأماكن المحفوظة بين أجهزة المستخدم. الإضافة تتم من GitHub، دون Mac:
 
-1. على الـMac ثبّتي Xcode، ثم شغّلي `python3 tools/build.py` ثم `cd ios && xcodegen generate && open Masar.xcodeproj`.
-2. شغّلي التطبيق على جوالك من Xcode، بحسابك في Signing، ثم احفظي مكاناً واحداً.
-3. من https://icloud.developer.apple.com ← الحاوية `iCloud.app.masarmetro.ios` ← **Deploy Schema Changes** إلى Production.
+1. افتحي https://icloud.developer.apple.com وسجّلي الدخول بحساب المطور.
+2. من قائمة حسابك أعلى الصفحة اختاري **Settings**، ثم **Tokens** (أو Tokens & Keys)، وأنشئي **Management Token** باسم `GitHub`.
+   - انسخي الرمز فوراً، فهو لا يظهر مرة أخرى.
+3. في المستودع أضيفي سرّاً جديداً باسم `CLOUDKIT_MANAGEMENT_TOKEN`، وقيمته الرمز المنسوخ.
+4. Actions ← **CloudKit schema** ← Run workflow، مع تفعيل **production**.
+   - سير العمل يقرأ النماذج من `ios/Masar/Persistence/Records.swift` عبر `tools/ck_schema.py`، ويضيف الجداول الناقصة إلى Development ثم Production، ثم يتحقق من النتيجة.
+   - إن رفضت Production الإضافة المباشرة: افتحي الحاوية `iCloud.app.masarmetro.ios` في الموقع نفسه ← **Deploy Schema Changes** ← Deploy.
+
+عند إضافة خاصية جديدة إلى أحد النماذج لاحقاً، شغّلي سير العمل نفسه قبل رفع النسخة الجديدة. الحقول في Production تُضاف ولا تُحذف، فلا تغيّري اسم خاصية أو نوعها بعد النشر؛ أضيفي خاصية جديدة بدلاً من ذلك.
 
 ## تحديثات لاحقة
 

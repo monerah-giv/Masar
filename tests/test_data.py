@@ -208,5 +208,38 @@ class StoreMetadataTests(unittest.TestCase):
         self.assertIn(f"iCloud.{self.asc.BUNDLE_ID}", spec)
 
 
+class CloudKitSchemaTests(unittest.TestCase):
+    """tools/ck_schema.py: the CloudKit record types iCloud sync needs for the SwiftData models."""
+
+    def setUp(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("ck", os.path.join(ROOT, "tools", "ck_schema.py"))
+        self.ck = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.ck)
+        self.wanted = self.ck.models()
+
+    def test_every_model_and_stored_property_is_covered(self):
+        self.assertEqual(set(self.wanted), {"CD_FavoritePlace", "CD_SavedRoute", "CD_TripRecord"})
+        fav = self.wanted["CD_FavoritePlace"]
+        self.assertEqual(fav["CD_createdAt"], "TIMESTAMP")
+        self.assertEqual(fav["CD_label"], "STRING")
+        self.assertEqual(fav["CD_label_ckAsset"], "ASSET")
+        self.assertEqual(fav["CD_entityName"], "STRING")
+        self.assertNotIn("CD_kind", fav)               # computed properties are not stored
+        self.assertNotIn("CD_keep", self.wanted["CD_TripRecord"])   # nor static ones
+
+    def test_merge_adds_only_what_is_missing_and_is_idempotent(self):
+        users = 'DEFINE SCHEMA\n\n    RECORD TYPE Users (\n        "___recordID" REFERENCE,\n        roles LIST<INT64>,\n        GRANT READ TO "_world"\n    );\n'
+        self.assertTrue(self.ck.check(users, self.wanted))
+        merged, added = self.ck.merge(users, self.wanted)
+        self.assertIn("RECORD TYPE Users", merged)
+        self.assertEqual(self.ck.check(merged, self.wanted), [])
+        self.assertEqual(self.ck.merge(merged, self.wanted)[1], [])
+        partial = merged.replace("        CD_label                STRING,\n", "", 1)
+        again, added = self.ck.merge(partial, self.wanted)
+        self.assertEqual(added, ["CD_FavoritePlace.CD_label"])
+        self.assertEqual(self.ck.check(again, self.wanted), [])
+
+
 if __name__ == "__main__":
     unittest.main()
