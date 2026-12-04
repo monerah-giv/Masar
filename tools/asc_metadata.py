@@ -4,6 +4,7 @@
     python3 tools/asc_metadata.py --dry-run          # print what would be sent, no network
     python3 tools/asc_metadata.py                    # needs ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8
     python3 tools/asc_metadata.py --check            # only test the API key and the app record, then stop
+    python3 tools/asc_metadata.py --status           # review and release state of the latest versions
 
 What it sets, for each language the store accepts:
   - App Information: name, subtitle, privacy policy URL, and the two categories
@@ -212,11 +213,53 @@ def check():
     return 0
 
 
+STATES = {
+    "PREPARE_FOR_SUBMISSION": "being prepared, not submitted",
+    "READY_FOR_REVIEW": "submitted, waiting to enter the review queue",
+    "WAITING_FOR_REVIEW": "waiting for review",
+    "IN_REVIEW": "in review now",
+    "PENDING_DEVELOPER_RELEASE": "APPROVED, waiting for you to press Release This Version",
+    "PENDING_APPLE_RELEASE": "approved, Apple will release it",
+    "PROCESSING_FOR_APP_STORE": "approved, being prepared for the store",
+    "READY_FOR_SALE": "LIVE on the App Store",
+    "READY_FOR_DISTRIBUTION": "LIVE on the App Store",
+    "REJECTED": "REJECTED, read the message in App Store Connect > App Review",
+    "METADATA_REJECTED": "store text rejected, read the message in App Store Connect > App Review",
+    "DEVELOPER_REJECTED": "withdrawn from review by you",
+    "INVALID_BINARY": "the build was refused",
+}
+
+
+def status():
+    """Print where the latest versions and review submissions stand. Read-only."""
+    c = Client()
+    apps = c.call("GET", f"/apps?filter[bundleId]={BUNDLE_ID}")["data"]
+    if not apps:
+        sys.exit(f"::error::No app with bundle ID {BUNDLE_ID}.")
+    app = apps[0]["id"]
+    vs = c.call("GET", f"/apps/{app}/appStoreVersions?limit=3&fields[appStoreVersions]=versionString,appStoreState,appVersionState,createdDate")
+    for v in vs["data"]:
+        a = v["attributes"]
+        st = a.get("appVersionState") or a.get("appStoreState")
+        print(f"::notice::Version {a['versionString']}: {st} ({STATES.get(st, st)})")
+    try:
+        subs = c.call("GET", f"/reviewSubmissions?filter[app]={app}&limit=3")
+        for s in subs["data"]:
+            a = s["attributes"]
+            print(f"::notice::Review submission {a.get('submittedDate', '')[:16].replace('T', ' ')} UTC: {a.get('state')}")
+    except RuntimeError as e:
+        print(f"Review submissions not readable: {e}")
+    return 0
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true", help="print the payloads; no network")
     ap.add_argument("--check", action="store_true", help="test the API key and the app record, then stop")
+    ap.add_argument("--status", action="store_true", help="print the review and release state, then stop")
     args = ap.parse_args()
+    if args.status:
+        sys.exit(status())
     if args.check:
         sys.exit(check())
     meta, version = load()
