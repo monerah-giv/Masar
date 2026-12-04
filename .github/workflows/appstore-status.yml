@@ -1,0 +1,29 @@
+name: App Store status
+
+# Run from the Actions tab: App Store status → Run workflow. Read-only: prints where the latest
+# versions stand in App Review (waiting, in review, approved, rejected, live). No Mac needed.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
+        with:
+          python-version: "3.12"
+      - name: Review and release state
+        run: |
+          python3 -m pip install --quiet pyjwt cryptography requests
+          python3 tools/asc_metadata.py --status
