@@ -2387,6 +2387,36 @@
    "fil": "Ito na ang pinakamabilis at may pinakakaunting palit",
    "id": "Rute ini sekaligus tercepat dan paling sedikit pindah jalur",
    "zh": "这条路线既最快，换乘也最少"
+  },
+  "ios_title": {
+   "ar": "مسار على iPhone",
+   "en": "Masar on iPhone",
+   "ur": "مسار iPhone پر",
+   "hi": "iPhone पर मसार",
+   "bn": "iPhone-এ মাসার",
+   "fil": "Masar sa iPhone",
+   "id": "Masar di iPhone",
+   "zh": "iPhone 版 Masar"
+  },
+  "ios_body": {
+   "ar": "التطبيق متاح الآن مجاناً في App Store: يبدأ من موقعك، ويحفظ أماكنك ومساراتك، ويقرأ لك الرحلة بصوت.",
+   "en": "The app is now free on the App Store: it starts from where you are, saves your places and routes, and reads the trip aloud.",
+   "ur": "ایپ اب App Store پر مفت دستیاب ہے: آپ کے مقام سے شروع کرتی ہے، آپ کی جگہیں اور راستے محفوظ کرتی ہے، اور سفر پڑھ کر سناتی ہے۔",
+   "hi": "ऐप अब App Store पर मुफ़्त है: आपकी जगह से शुरू करता है, आपकी जगहें और रास्ते सहेजता है, और यात्रा पढ़कर सुनाता है।",
+   "bn": "অ্যাপটি এখন App Store-এ বিনামূল্যে: আপনার অবস্থান থেকে শুরু করে, আপনার জায়গা ও রুট সংরক্ষণ করে, আর যাত্রাটি পড়ে শোনায়।",
+   "fil": "Libre na ang app sa App Store: nagsisimula sa kinaroroonan mo, sine-save ang mga lugar at ruta mo, at binabasa nang malakas ang biyahe.",
+   "id": "Aplikasinya kini gratis di App Store: mulai dari lokasi Anda, menyimpan tempat dan rute, dan membacakan perjalanan.",
+   "zh": "应用现已在 App Store 免费提供：从你所在位置出发，保存常用地点和路线，还能朗读行程。"
+  },
+  "ios_get": {
+   "ar": "حمّل من App Store",
+   "en": "Download on the App Store",
+   "ur": "App Store سے ڈاؤن لوڈ کریں",
+   "hi": "App Store से डाउनलोड करें",
+   "bn": "App Store থেকে ডাউনলোড করুন",
+   "fil": "I-download sa App Store",
+   "id": "Unduh di App Store",
+   "zh": "在 App Store 下载"
   }
  }
 }

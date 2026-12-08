@@ -130,7 +130,7 @@ def web(net, fares, strings):
     os.makedirs(D("dist"), exist_ok=True)
     with open(D("dist", "index.html"), "w", encoding="utf-8") as f:
         f.write(src)
-    site(src)
+    site(src, app)
 
 def xcstrings(strings):
     unit = lambda v: {"stringUnit": {"state": "translated", "value": v}}
@@ -244,12 +244,17 @@ def admin(net, app):
     with open(D("dist", "site", "robots.txt"), "w", encoding="utf-8") as f:
         f.write("User-agent: *\nDisallow: /Masar/admin/\nDisallow: /admin/\n")
 
-def site(page):
+def site(page, app=None):
     """dist/site: the same app as a standalone HTTPS-ready site. Outside Claude the browser can grant
     location, so the app opens already located; it can also be added to the Home Screen."""
     out = D("dist", "site"); os.makedirs(out, exist_ok=True)
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
-        f.write(SITE_HEAD.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="' + CSP_SITE + '">\n<meta name="referrer" content="strict-origin-when-cross-origin">', 1) + page + "\n</body>\n</html>\n")
+        head = SITE_HEAD.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="' + CSP_SITE + '">\n<meta name="referrer" content="strict-origin-when-cross-origin">', 1)
+        # Safari on iPhone shows Apple's own "Open / Get" banner for the App Store app
+        store_id = str((app or {}).get("appStoreId") or "")
+        if store_id.isdigit():
+            head = head.replace('<link rel="apple-touch-icon"', '<meta name="apple-itunes-app" content="app-id=' + store_id + '">\n<link rel="apple-touch-icon"', 1)
+        f.write(head + page + "\n</body>\n</html>\n")
     manifest = {"name": "مسار – رحلات مترو الرياض", "short_name": "مسار", "lang": "ar", "dir": "rtl",
                 "start_url": "./", "display": "standalone", "background_color": "#EEF3F1", "theme_color": "#00795C",
                 "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
