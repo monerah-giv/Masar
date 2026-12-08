@@ -61,13 +61,14 @@ final class RoutePreferenceUITests: XCTestCase {
         app.launchArguments += ["-AppleLanguages", "(en)", "-AppleLocale", "en_SA", "-plan.preference", "fastest"]
         app.launch()
         // Sample trip airport T1-2 → Qasr Al Hokm: one change at KAFD either way.
-        let fewest = app.buttons["Fewest changes"]
-        XCTAssertTrue(fewest.waitForExistence(timeout: 5))
+        let picker = app.segmentedControls["route.preference"]
+        XCTAssertTrue(picker.waitForExistence(timeout: 8), "no route switch on screen:\n\(app.debugDescription)")
+        let fewest = picker.buttons.element(boundBy: 1)
         fewest.tap()
         XCTAssertTrue(fewest.isSelected)
-        XCTAssertTrue(app.staticTexts["This route is both the fastest and the one with fewest changes"].waitForExistence(timeout: 3)
-                      || app.descendants(matching: .any)["route.same"].waitForExistence(timeout: 1))
-        app.buttons["Fastest"].tap()
+        XCTAssertTrue(app.descendants(matching: .any)["route.same"].waitForExistence(timeout: 3),
+                      "no same-route note:\n\(app.debugDescription)")
+        picker.buttons.element(boundBy: 0).tap()
         XCTAssertEqual(app.state, .runningForeground)
     }
 }
