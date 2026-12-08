@@ -25,7 +25,7 @@ import time
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.appstoreconnect.apple.com/v1"
 BUNDLE_ID = "app.masarmetro.ios"
-LIMITS = {"name": 30, "subtitle": 30, "keywords": 100, "promotionalText": 170, "description": 4000}
+LIMITS = {"name": 30, "subtitle": 30, "keywords": 100, "promotionalText": 170, "description": 4000, "whatsNew": 4000}
 CATEGORIES = {"Navigation": "NAVIGATION", "Travel": "TRAVEL"}
 EDITABLE = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED", "INVALID_BINARY"}
 
@@ -53,6 +53,9 @@ def plan(meta, version):
             "supportUrl": urls["support"],
             "marketingUrl": urls["marketing"],
         }
+        # "What's New" exists only for updates; App Store Connect refuses it on a first version.
+        if t.get("whatsNew") and version != "1.0.0":
+            ver[locale]["whatsNew"] = t["whatsNew"]
     cats = {"primaryCategory": CATEGORIES[meta["primaryCategory"]],
             "secondaryCategory": CATEGORIES[meta["secondaryCategory"]]}
     return {"version": version, "info": info, "versionText": ver, "categories": cats, "problems": problems}
@@ -105,27 +108,6 @@ def push(p, dry):
     app = apps[0]["id"]
     skipped = []
 
-    # App Information (name, subtitle, privacy URL) lives on the editable appInfo.
-    infos = c.call("GET", f"/apps/{app}/appInfos")["data"]
-    info = next((i for i in infos if (i["attributes"].get("state") or i["attributes"].get("appStoreState"))
-                 not in ("READY_FOR_DISTRIBUTION", "READY_FOR_SALE")), infos[0])
-    c.call("PATCH", f"/appInfos/{info['id']}", {"data": {"type": "appInfos", "id": info["id"], "relationships": {
-        k: {"data": {"type": "appCategories", "id": v}} for k, v in p["categories"].items()}}})
-    have = {l["attributes"]["locale"]: l["id"] for l in
-            c.call("GET", f"/appInfos/{info['id']}/appInfoLocalizations?limit=50")["data"]}
-    for locale, attrs in p["info"].items():
-        try:
-            if locale in have:
-                c.call("PATCH", f"/appInfoLocalizations/{have[locale]}",
-                       {"data": {"type": "appInfoLocalizations", "id": have[locale], "attributes": attrs}})
-            else:
-                c.call("POST", "/appInfoLocalizations", {"data": {"type": "appInfoLocalizations",
-                       "attributes": {"locale": locale, **attrs},
-                       "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info["id"]}}}}})
-            print(f"app info  {locale}: ok")
-        except RuntimeError as e:
-            skipped.append(f"app info {locale}: {e}")
-
     # The version being prepared: create it if the app has none, then set its number and text.
     vers = c.call("GET", f"/apps/{app}/appStoreVersions?filter[platform]=IOS&limit=20")["data"]
     state = lambda v: v["attributes"].get("appVersionState") or v["attributes"].get("appStoreState")
@@ -151,6 +133,34 @@ def push(p, dry):
             print(f"version   {locale}: ok")
         except RuntimeError as e:
             skipped.append(f"version {locale}: {e}")
+
+    # App Information (categories, name, subtitle, privacy URL) can change only on an editable appInfo.
+    # Once the app is live, Apple makes one when a new version is prepared (done above); without it, skip.
+    infos = c.call("GET", f"/apps/{app}/appInfos")["data"]
+    live = ("READY_FOR_DISTRIBUTION", "READY_FOR_SALE", "PENDING_RELEASE", "IN_REVIEW", "WAITING_FOR_REVIEW")
+    info = next((i for i in infos if (i["attributes"].get("state") or i["attributes"].get("appStoreState")) not in live), None)
+    if info is None:
+        skipped.append("app info: only the live copy exists, so the name, subtitle and categories were left as they are")
+    else:
+        try:
+            c.call("PATCH", f"/appInfos/{info['id']}", {"data": {"type": "appInfos", "id": info["id"], "relationships": {
+                k: {"data": {"type": "appCategories", "id": v}} for k, v in p["categories"].items()}}})
+        except RuntimeError as e:
+            skipped.append(f"categories: {e}")
+        have = {l["attributes"]["locale"]: l["id"] for l in
+                c.call("GET", f"/appInfos/{info['id']}/appInfoLocalizations?limit=50")["data"]}
+        for locale, attrs in p["info"].items():
+            try:
+                if locale in have:
+                    c.call("PATCH", f"/appInfoLocalizations/{have[locale]}",
+                           {"data": {"type": "appInfoLocalizations", "id": have[locale], "attributes": attrs}})
+                else:
+                    c.call("POST", "/appInfoLocalizations", {"data": {"type": "appInfoLocalizations",
+                           "attributes": {"locale": locale, **attrs},
+                           "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info["id"]}}}}})
+                print(f"app info  {locale}: ok")
+            except RuntimeError as e:
+                skipped.append(f"app info {locale}: {e}")
 
     for s in skipped:
         print(f"::warning::skipped {s}")

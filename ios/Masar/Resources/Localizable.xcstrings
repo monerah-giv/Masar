@@ -11414,6 +11414,59 @@
         }
       }
     },
+    "same_route": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا المسار هو الأسرع وأقل تحويلات معاً"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This route is both the fastest and the one with fewest changes"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "یہی راستہ سب سے تیز بھی ہے اور سب سے کم تبدیلیوں والا بھی"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "यही मार्ग सबसे तेज़ भी है और सबसे कम बदलाव वाला भी"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এই রুটটিই দ্রুততম এবং সবচেয়ে কম বদলের"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ito na ang pinakamabilis at may pinakakaunting palit"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rute ini sekaligus tercepat dan paling sedikit pindah jalur"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这条路线既最快，换乘也最少"
+          }
+        }
+      }
+    },
     "ios_title": {
       "extractionState": "manual",
       "localizations": {
