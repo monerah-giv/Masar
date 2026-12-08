@@ -61,7 +61,10 @@ final class RoutePreferenceUITests: XCTestCase {
         app.launchArguments += ["-AppleLanguages", "(en)", "-AppleLocale", "en_SA", "-plan.preference", "fastest"]
         app.launch()
         // Sample trip airport T1-2 → Qasr Al Hokm: one change at KAFD either way.
+        // The screen scrolls to the result on launch, so the switch starts above the fold.
         let picker = app.segmentedControls["route.preference"]
+        var tries = 0
+        while !(picker.exists && picker.isHittable) && tries < 6 { app.swipeDown(); tries += 1 }
         XCTAssertTrue(picker.waitForExistence(timeout: 8), "no route switch on screen: \(screenTree(app))")
         let fewest = picker.buttons.element(boundBy: 1)
         fewest.tap()
