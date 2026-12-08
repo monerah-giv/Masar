@@ -62,13 +62,20 @@ final class RoutePreferenceUITests: XCTestCase {
         app.launch()
         // Sample trip airport T1-2 → Qasr Al Hokm: one change at KAFD either way.
         let picker = app.segmentedControls["route.preference"]
-        XCTAssertTrue(picker.waitForExistence(timeout: 8), "no route switch on screen:\n\(app.debugDescription)")
+        XCTAssertTrue(picker.waitForExistence(timeout: 8), "no route switch on screen: \(screenTree(app))")
         let fewest = picker.buttons.element(boundBy: 1)
         fewest.tap()
         XCTAssertTrue(fewest.isSelected)
         XCTAssertTrue(app.descendants(matching: .any)["route.same"].waitForExistence(timeout: 3),
-                      "no same-route note:\n\(app.debugDescription)")
+                      "no same-route note: \(screenTree(app))")
         picker.buttons.element(boundBy: 0).tap()
         XCTAssertEqual(app.state, .runningForeground)
+    }
+
+    /// The element tree on one line, so it survives the CI log filter (which keeps only "error:" lines).
+    private func screenTree(_ app: XCUIApplication) -> String {
+        app.debugDescription.split(separator: "\n")
+            .filter { $0.contains("Button") || $0.contains("Segmented") || $0.contains("StaticText") || $0.contains("Alert") || $0.contains("NavigationBar") }
+            .prefix(60).map { $0.trimmingCharacters(in: .whitespaces) }.joined(separator: " | ")
     }
 }
