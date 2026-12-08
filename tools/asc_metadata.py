@@ -25,7 +25,7 @@ import time
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://api.appstoreconnect.apple.com/v1"
 BUNDLE_ID = "app.masarmetro.ios"
-LIMITS = {"name": 30, "subtitle": 30, "keywords": 100, "promotionalText": 170, "description": 4000}
+LIMITS = {"name": 30, "subtitle": 30, "keywords": 100, "promotionalText": 170, "description": 4000, "whatsNew": 4000}
 CATEGORIES = {"Navigation": "NAVIGATION", "Travel": "TRAVEL"}
 EDITABLE = {"PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "REJECTED", "METADATA_REJECTED", "INVALID_BINARY"}
 
@@ -53,6 +53,9 @@ def plan(meta, version):
             "supportUrl": urls["support"],
             "marketingUrl": urls["marketing"],
         }
+        # "What's New" exists only for updates; App Store Connect refuses it on a first version.
+        if t.get("whatsNew") and version != "1.0.0":
+            ver[locale]["whatsNew"] = t["whatsNew"]
     cats = {"primaryCategory": CATEGORIES[meta["primaryCategory"]],
             "secondaryCategory": CATEGORIES[meta["secondaryCategory"]]}
     return {"version": version, "info": info, "versionText": ver, "categories": cats, "problems": problems}
