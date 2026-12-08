@@ -64,12 +64,25 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: app.masarmetro.ios.tests
         GENERATE_INFOPLIST_FILE: YES
+  MasarUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: MasarUITests
+    dependencies:
+      - target: Masar
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.masarmetro.ios.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Masar
 schemes:
   Masar:
     build:
       targets:
         Masar: all
         MasarTests: [test]
+        MasarUITests: [test]
     test:
-      targets: [MasarTests]
+      targets: [MasarTests, MasarUITests]
       gatherCoverageData: true

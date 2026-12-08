@@ -95,7 +95,9 @@ struct PlanView: View {
 
                 Section {
                     NavigationLink { StationsMapView(journey: best?.journey) } label: { Label(L10n.t("map_city"), systemImage: "map") }
+                        .accessibilityIdentifier("map.city")
                     NavigationLink { NetworkMapView(journey: best?.journey) } label: { Label(L10n.t("map_schematic"), systemImage: "point.3.connected.trianglepath.dotted") }
+                        .accessibilityIdentifier("map.schematic")
                     NavigationLink { LinesView() } label: { Label(L10n.t("lines_title"), systemImage: "list.bullet.rectangle") }
                 }
             }
