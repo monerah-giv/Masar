@@ -2377,6 +2377,16 @@
    "fil": "Mga tuntunin ng paggamit",
    "id": "Ketentuan penggunaan",
    "zh": "使用条款"
+  },
+  "same_route": {
+   "ar": "هذا المسار هو الأسرع وأقل تحويلات معاً",
+   "en": "This route is both the fastest and the one with fewest changes",
+   "ur": "یہی راستہ سب سے تیز بھی ہے اور سب سے کم تبدیلیوں والا بھی",
+   "hi": "यही मार्ग सबसे तेज़ भी है और सबसे कम बदलाव वाला भी",
+   "bn": "এই রুটটিই দ্রুততম এবং সবচেয়ে কম বদলের",
+   "fil": "Ito na ang pinakamabilis at may pinakakaunting palit",
+   "id": "Rute ini sekaligus tercepat dan paling sedikit pindah jalur",
+   "zh": "这条路线既最快，换乘也最少"
   }
  }
 }

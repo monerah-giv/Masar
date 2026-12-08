@@ -30,8 +30,10 @@ struct StationsMapView: View {
 
             ForEach(network.stations) { st in
                 if let c = network.coordinate(of: st.id) {
+                    // Everything the pin needs is passed in: annotation content is hosted outside this view's
+                    // hierarchy, so it must not read @Environment objects (doing so quit the app on iOS 17–18).
                     Annotation(L10n.stationName(st), coordinate: c, anchor: .center) {
-                        StationPin(station: st, role: role(of: st.id))
+                        StationPin(name: L10n.stationName(st), color: pinColor(st.id), role: role(of: st.id))
                     }
                     .tag(st.id)
                 }
@@ -72,6 +74,10 @@ struct StationsMapView: View {
         }
     }
 
+    private func pinColor(_ id: String) -> Color {
+        network.linesAt[id]?.first.flatMap { network.lineByID[$0] }.map(Theme.lineColor) ?? .gray
+    }
+
     private func role(of id: String) -> StationPin.Role {
         guard let journey else { return network.isInterchange(id) ? .interchange : .plain }
         if id == journey.legs.last?.alighting { return .destination }
@@ -82,14 +88,14 @@ struct StationsMapView: View {
 }
 
 /// Station marker in the brand language: dot, interchange ring, and the gold-centred arrival ring.
+/// Plain values only (no @Environment): it is drawn inside Map annotations.
 struct StationPin: View {
     enum Role { case plain, interchange, onRoute, origin, destination }
-    @Environment(MetroNetwork.self) private var network
-    let station: Station
+    let name: String
+    let color: Color
     let role: Role
 
     var body: some View {
-        let color = network.linesAt[station.id]?.first.flatMap { network.lineByID[$0] }.map(Theme.lineColor) ?? .gray
         Group {
             switch role {
             case .destination:
@@ -115,7 +121,7 @@ struct StationPin: View {
         }
         .frame(width: 30, height: 30)          // comfortable tap target
         .contentShape(Rectangle())
-        .accessibilityLabel(L10n.stationName(station))
+        .accessibilityLabel(name)
     }
 }
 

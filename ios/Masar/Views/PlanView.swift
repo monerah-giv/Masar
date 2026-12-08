@@ -84,7 +84,7 @@ struct PlanView: View {
 
                 if let t = best {
                     summarySection(t).id("summary")
-                    if let a = alt, a.transfers != t.transfers || Int(a.totalMinutes.rounded()) != Int(t.totalMinutes.rounded()) {
+                    if let a = alt, !sameRoute(t, a) {
                         alternativeRow(current: t, alt: a)
                     }
                     stepsSection(t)
@@ -141,6 +141,11 @@ struct PlanView: View {
         .onDisappear { speaker.stop() }
     }
 
+    /// The two options lead to the same trip (same changes, same minutes).
+    private func sameRoute(_ a: DoorTrip, _ b: DoorTrip) -> Bool {
+        a.transfers == b.transfers && Int(a.totalMinutes.rounded()) == Int(b.totalMinutes.rounded())
+    }
+
     private var emptyMessage: String {
         if router.fromCurrentLocation, location.location == nil {
             return location.status == .locating ? L10n.t("locating") : L10n.t("pick_both")
@@ -178,6 +183,16 @@ struct PlanView: View {
                 Text(L10n.t("fewest")).tag(RoutePreference.fewestTransfers)
             } label: { EmptyView() }
             .pickerStyle(.segmented)
+            .accessibilityIdentifier("route.preference")
+            .sensoryFeedback(.selection, trigger: router.preference)
+            // On most trips one route is both the fastest and the one with fewest changes; say so,
+            // otherwise switching the option looks like it does nothing.
+            if let t = best, t.journey != nil, let a = alt, sameRoute(t, a) {
+                Label(L10n.t("same_route"), systemImage: "checkmark.seal.fill")
+                    .font(.footnote)
+                    .foregroundStyle(.secondary)
+                    .accessibilityIdentifier("route.same")
+            }
             Toggle(L10n.t("leave_now"), isOn: $leaveNow)
             if !leaveNow {
                 DatePicker(L10n.t("depart_at"), selection: $departure, displayedComponents: .hourAndMinute)

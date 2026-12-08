@@ -21,10 +21,10 @@ final class MapScreensUITests: XCTestCase {
         row.tap()
     }
 
-    /// Answers the location prompt if the screen asks for it.
-    private func allowLocationIfAsked() {
+    /// Answers the location prompt if the screen asks for it. Declining keeps later tests on the sample trip.
+    private func answerLocationPrompt() {
         let springboard = XCUIApplication(bundleIdentifier: "com.apple.springboard")
-        for label in ["Allow While Using App", "السماح أثناء استخدام التطبيق", "Allow Once", "السماح مرة واحدة"] {
+        for label in ["Don’t Allow", "Don't Allow", "عدم السماح"] {
             let b = springboard.buttons[label]
             if b.waitForExistence(timeout: 2) { b.tap(); return }
         }
@@ -39,7 +39,7 @@ final class MapScreensUITests: XCTestCase {
 
     func testCityMapOpensAndStays() {
         open("map.city")
-        allowLocationIfAsked()
+        answerLocationPrompt()
         assertStillRunning("city map")
         XCTAssertTrue(app.navigationBars.firstMatch.exists)
     }
@@ -50,5 +50,24 @@ final class MapScreensUITests: XCTestCase {
         let plus = app.buttons["map.zoomIn"]
         if plus.waitForExistence(timeout: 3) { plus.tap(); plus.tap() }
         assertStillRunning("line diagram after zoom")
+    }
+}
+
+/// The Fastest / Fewest changes switch must always visibly answer.
+final class RoutePreferenceUITests: XCTestCase {
+    func testSwitchExplainsWhenBothOptionsGiveTheSameRoute() {
+        continueAfterFailure = false
+        let app = XCUIApplication()
+        app.launchArguments += ["-AppleLanguages", "(en)", "-AppleLocale", "en_SA", "-plan.preference", "fastest"]
+        app.launch()
+        // Sample trip airport T1-2 → Qasr Al Hokm: one change at KAFD either way.
+        let fewest = app.buttons["Fewest changes"]
+        XCTAssertTrue(fewest.waitForExistence(timeout: 5))
+        fewest.tap()
+        XCTAssertTrue(fewest.isSelected)
+        XCTAssertTrue(app.staticTexts["This route is both the fastest and the one with fewest changes"].waitForExistence(timeout: 3)
+                      || app.descendants(matching: .any)["route.same"].waitForExistence(timeout: 1))
+        app.buttons["Fastest"].tap()
+        XCTAssertEqual(app.state, .runningForeground)
     }
 }
