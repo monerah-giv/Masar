@@ -80,6 +80,7 @@ svg.i{width:1.3rem;height:1.3rem;fill:none;stroke:currentColor;stroke-width:1.9;
 .card-h p{margin:0;color:var(--muted);font-size:.84rem}
 .muted{color:var(--muted)}
 .small{font-size:.86rem}
+.storebtn{width:100%}
 .seg{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;background:var(--soft);border-radius:12px;padding:3px}
 .seg button{border:0;background:transparent;padding:10px 8px;border-radius:9px;font-weight:600;color:var(--muted);min-height:44px}
 .seg button[aria-checked="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.14)}
@@ -824,7 +825,14 @@ function viewPlan(){
       '<div class="card-h" style="padding-top:6px"><h2>'+esc(t("lines_title"))+'</h2></div>'+
       '<div class="lines" id="lines">'+LINES.map(L => '<details><summary>'+roundel(L.id)+'<span class="t">'+esc(lineName(L.id))+(lang==="ar"?'<small>'+esc(L.axisAr)+'</small>':'')+'</span><span class="n num">'+esc(pl("p_station", L.stations.length))+' · '+esc(t("km",{n:fmtNum(L.lengthKm)}))+'</span></summary><ol>'+
         L.stations.map(id => '<li><button type="button" data-id="'+id+'"><span>'+esc(nm(id))+'</span>'+(at[id].length>1?'<span class="x">'+at[id].filter(x => x !== L.id).map(roundel).join("")+'</span>':'')+'</button></li>').join("")+'</ol></details>').join("")+'</div>'+
-    '</section></div>';
+    '</section>'+appStoreCard()+'</div>';
+}
+/* The iPhone app on the App Store (only when its link is set in data/app.json). */
+function appStoreCard(){
+  if(!(APP && APP.appStoreUrl)) return "";
+  return '<section class="card storecard" aria-labelledby="h-ios"><div class="card-h"><h2 id="h-ios">'+esc(t("ios_title"))+'</h2></div>'+
+    '<div class="prose"><p>'+esc(t("ios_body"))+'</p></div>'+
+    '<div class="pad" style="padding-top:0"><a class="btn storebtn" href="'+esc(APP.appStoreUrl)+'" target="_blank" rel="noopener">'+esc(t("ios_get"))+ICON.ext+'</a></div></section>';
 }
 function bindPlan(){
   setupAC($("f-from"), $("dd-f-from"), () => st.fromHere ? HERE_ID : st.from, id => { st.fromHere = false; st.prefs.autoHere = false; const lb = $("locbtn"); if(lb) lb.removeAttribute("aria-pressed"); setStation("from", id); }, {onHere: useHere});
@@ -1417,6 +1425,7 @@ function viewAccount(){
       '<div class="tablewrap"><table><thead><tr><th></th><th class="num">km</th><th class="num">#</th><th class="num">km/seg</th><th class="num">km/h</th><th class="num">min/seg</th><th class="num">min</th></tr></thead><tbody>'+
       LINES.map(L => '<tr><td>'+roundel(L.id)+' '+esc(lineName(L.id))+'</td><td class="num">'+L.lengthKm+'</td><td class="num">'+L.stations.length+'</td><td class="num">'+L.spacing.toFixed(2)+'</td><td class="num">'+L.speedKmh+'</td><td class="num">'+L.hop.toFixed(1)+'</td><td class="num">'+Math.round(L.hop*(L.stations.length-1))+'</td></tr>').join("")+
       '</tbody></table></div><div class="pad" style="padding-top:4px"><button type="button" class="btn ghost" id="cpjson">'+ICON.copy+esc(t("copy_json"))+'</button></div></details></section>'+
+    appStoreCard()+
     '<section class="card"><div class="card-h"><h2>'+esc(t("adv_open"))+'</h2></div><div class="prose"><p>'+esc(t("adv_sub"))+'</p></div><div class="pad" style="padding-top:0"><button type="button" class="btn" id="advbtn">'+ICON.megaphone+esc(t("adv_title"))+'</button></div></section>'+
     '<section class="card"><div class="card-h"><h2>'+esc(t("about"))+'</h2></div><div class="lockup"><span class="sym" aria-hidden="true">'+BRAND_SYM+'</span><span class="wm" role="img" aria-label="'+esc(t("app_name"))+'">'+BRAND_WM+'</span></div><div class="prose links"><p>'+esc(t("about_body"))+'</p>'+
       (APP && APP.siteUrl ? '<p class="small"><a href="'+esc(APP.siteUrl)+'privacy/" target="_blank" rel="noopener">'+esc(t("privacy"))+'</a> · <a href="'+esc(APP.siteUrl)+'terms/" target="_blank" rel="noopener">'+esc(t("terms"))+'</a> · <a href="'+esc(APP.siteUrl)+'station/" target="_blank" rel="noopener">'+esc(t("stations_section"))+'</a></p>' : '')+
