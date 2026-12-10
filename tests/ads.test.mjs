@@ -1,4 +1,4 @@
-// Ad selection, availability and pricing for the web app: `node --test tests/ads.test.mjs` (run tools/build.py first).
+// Ad selection, availability and request periods for the web app: `node --test tests/ads.test.mjs` (run tools/build.py first).
 // Uses the sample ad book in tests/fixtures, expanded by the same build code the site uses.
 import { test } from "node:test";
 import assert from "node:assert/strict";
@@ -24,7 +24,7 @@ vm.runInContext(
   slice("const NET = ", "/* ---------- fares ---------- */") +
   "\nconst ADS = " + feed + ";\n" +
   slice("const todayISO", "const loc = ") +
-  "\nglobalThis.api = { ADS, LBY, hash01, adsAt, freeSlots, quote, tierOf, addDays, todayISO };", ctx);
+  "\nglobalThis.api = { ADS, LBY, NET, hash01, adsAt, freeSlots, periodEnd, coverage, tierOf, addDays, todayISO };", ctx);
 const E = ctx.api;
 
 test("rotation hash matches the iOS app (AdsTests.testHashMatchesTheWebApp)", () => {
@@ -75,18 +75,27 @@ test("free slots account for every overlapping booking", () => {
   assert.equal(E.freeSlots("qasrhokm", "2027-01-01", "2027-01-28"), 2);
 });
 
-test("prices follow the rate card, durations and packages", () => {
-  const A = E.ADS.rates.A, C = E.ADS.rates.C;
-  assert.equal(E.tierOf("kafd"), "A"); assert.equal(E.tierOf("malaz"), "B"); assert.equal(E.tierOf("owd"), "C");
-  assert.equal(E.quote("station", "owd", 1, "2027-01-03").net, C);
-  assert.equal(E.quote("station", "kafd", 4, "2027-01-03").net, Math.round(A * 4 * 0.9));
-  assert.equal(E.quote("station", "kafd", 12, "2027-01-03").net, Math.round(A * 12 * 0.8));
-  const line = E.quote("line", 5, 1, "2027-01-03");
-  const sum = E.LBY[5].stations.reduce((s, id) => s + E.ADS.rates[E.tierOf(id)], 0);
-  assert.equal(line.net, Math.round(sum * 0.65));
-  assert.equal(line.total, Math.round(line.net * 1.15));
-  assert.equal(E.quote("network", null, 1, "2027-01-03").sts.length, 83);
-  assert.equal(E.quote("station", "kafd", 4, "2027-01-03").end, "2027-01-30");
+test("the public feed and site carry no prices", () => {
+  for (const k of ["rates", "durations", "packages"]) assert.equal(E.ADS[k], undefined, k);
+  const kit = readFileSync(new URL("../dist/site/advertise/index.html", import.meta.url), "utf8");
+  assert.doesNotMatch(kit, /ريال|SAR\s?\d/);
+});
+
+test("a request runs a week, a month or a year from its start (last day included)", () => {
+  assert.equal(E.periodEnd("2027-01-03", "week"), "2027-01-09");
+  assert.equal(E.periodEnd("2027-01-03", "month"), "2027-02-02");
+  assert.equal(E.periodEnd("2027-01-31", "month"), "2027-02-27");   // no 31 February: ends the day before the 28th
+  assert.equal(E.periodEnd("2027-12-15", "month"), "2028-01-14");
+  assert.equal(E.periodEnd("2027-01-03", "year"), "2028-01-02");
+  assert.equal(E.periodEnd("2028-02-29", "year"), "2029-02-27");
+});
+
+test("coverage: chosen stations, every station of the chosen lines, or the whole network", () => {
+  assert.deepEqual([...E.coverage({ pkg: "stations", stations: ["kafd", "stc", "nope"] })], ["kafd", "stc"]);
+  const two = E.coverage({ pkg: "lines", lines: [4, 6] });
+  assert.equal(new Set(two).size, two.length);                       // shared stations counted once
+  assert.ok(E.LBY[4].stations.every(id => two.includes(id)) && E.LBY[6].stations.every(id => two.includes(id)));
+  assert.equal(E.coverage({ pkg: "network" }).length, 83);
 });
 
 test("ad links reach riders only over https (no javascript:, data: or http:)", () => {

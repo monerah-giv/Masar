@@ -133,7 +133,6 @@ def build_pages(out, net, strings, ads, app):
     tr = strings["strings"]
     lname = lambda i, lang="ar": tr[f"line_{i}"][lang]
     times, at = travel_times(net)
-    tier_of = lambda sid: next((k for k, v in ads["tiers"].items() if sid in v), "C")
     contact = app.get("contactEmail") or ""
     contact_ar = f'<a href="mailto:{E(contact)}">{E(contact)}</a>' if contact else f'<a href="{E(app.get("repoUrl", ""))}/issues/new/choose">صفحة البلاغات</a>'
     contact_en = f'<a href="mailto:{E(contact)}">{E(contact)}</a>' if contact else f'<a href="{E(app.get("repoUrl", ""))}/issues/new/choose">our issues page</a>'
@@ -188,31 +187,25 @@ def build_pages(out, net, strings, ads, app):
 <h1>شروط الإعلان</h1><p class="lead">سارية من {EFFECTIVE}، وتنطبق على كل حجز مساحة إعلانية في مسار.</p>
 <h2>الحجز والمراجعة</h2><ul><li>يُؤكَّد الحجز بعد مراجعة الإعلان، ولمسار رفض أي إعلان أو إيقافه إذا خالف هذه الشروط.</li>
 <li>يلتزم المعلن بأن يكون لديه سجل تجاري ساري المفعول، وبأي ترخيص يتطلبه نشاطه، وبصحة عرضه وأسعاره.</li></ul>
-<h2>الدفع والظهور</h2><ul><li>الأسعار من جدول الأسعار المنشور، وتُعرض قبل ضريبة القيمة المضافة. تُضاف الضريبة متى وجبت.</li>
+<h2>الدفع والظهور</h2><ul><li>السعر حسب عرض السعر الذي نرسله للمعلن بعد مراجعة طلبه، ويختلف بحسب المحطات أو المسارات المختارة والمدة. يُذكر قبل ضريبة القيمة المضافة، وتُضاف الضريبة متى وجبت.</li>
 <li><b>الدفع يشتري أياماً:</b> كل دفعة تغطي حصتها من أيام الحجز بدءاً من تاريخ البدء. يظهر الإعلان حتى آخر يوم مدفوع، ويتوقف تلقائياً بعده إلى أن تصل الدفعة التالية.</li>
 <li>لكل محطة عدد محدود من المساحات، ويتناوب الإعلانان المتشاركان في المحطة نفسها على الظهور يومياً.</li>
 <li>الإلغاء قبل تاريخ البدء يعيد المبلغ المدفوع كاملاً. بعد البدء تُعاد قيمة الأيام المدفوعة التي لم تُعرض، إذا كان الإيقاف من جهة مسار.</li></ul>
 <h2>القياس</h2><p>مسار لا يتتبّع الركاب، لذا لا يقدّم أرقام مشاهدة لكل شخص. نوفّر لك رابطاً موسوماً (UTM) يُظهر الزيارات في تحليلات موقعك، وننصح برمز خصم خاص بمسار لقياس المبيعات.</p>
 <h2>الفئات الممنوعة</h2><p>التبغ ومنتجات التدخين الإلكتروني، والكحول، والقمار، والمحتوى غير اللائق، والأسلحة، والحملات السياسية أو الدينية، والمنتجات المالية أو الصحية غير المرخّصة، والسلع المقلّدة، وأي إعلان مضلل أو مخالف للأنظمة.</p>
 <section class="en" lang="en"><h1>Advertiser terms</h1><ul><li>Bookings are confirmed after review; Masar may refuse or stop any ad that breaks these terms. Advertisers must hold a valid commercial registration and any licence their activity needs.</li>
-<li>Prices follow the published rate card, before VAT; VAT is added where due.</li>
+<li>Prices follow the quote Masar sends after reviewing the request, which depends on the chosen stations or lines and the duration; quotes are before VAT, and VAT is added where due.</li>
 <li><b>Payment buys days:</b> each payment covers its share of the booked days from the start date; the ad shows up to the last paid day and stops by itself after it until the next payment arrives.</li>
 <li>Stations have a limited number of slots; ads sharing a station rotate daily. Cancelling before the start date refunds in full; after it, paid days not shown are refunded when Masar stopped the ad.</li>
 <li>Masar does not track riders, so it gives no per-person view counts; campaign links carry UTM tags for your own analytics.</li>
 <li>Not accepted: tobacco and vaping, alcohol, gambling, adult content, weapons, political or religious campaigns, unlicensed financial or health products, counterfeits, misleading or unlawful ads.</li></ul></section>""")
 
     # ---------- media kit ----------
-    rows = []
-    for t, label in (("A", "مميزة: محطات التحويل والمطار"), ("B", "رئيسية: جامعات ونهايات خطوط ومراكز"), ("C", "حي: بقية المحطات")):
-        n = sum(1 for s in net["stations"] if tier_of(s["id"]) == t)
-        r = ads["rates"][t]
-        four = round(r * 4 * (1 - next(d["off"] for d in ads["durations"] if d["weeks"] == 4)))
-        rows.append(f'<tr><td><span class="chip">{t}</span> {E(label)}</td><td class="num">{n}</td><td class="num">{r:,}</td><td class="num">{four:,}</td></tr>')
-    pk = ads["packages"]
-    page("advertise", "أعلن قرب محطات مترو الرياض | مسار", "اظهر لمن يتجه إلى محطتك الآن. إعلان سياقي قرب محطات مترو الرياض من 400 ريال للأسبوع.", f"""
+    # No prices here: the advertiser picks where and for how long, sends the request, and gets a quote after review.
+    page("advertise", "أعلن قرب محطات مترو الرياض | مسار", "اظهر لمن يتجه إلى محطتك الآن. إعلان سياقي قرب محطات مترو الرياض لمدة أسبوع أو شهر أو سنة، في محطة أو مسار أو كل الشبكة.", f"""
 <h1>زبونك نازل في المحطة الجاية</h1>
 <p class="lead">يظهر إعلانك في مسار لمن يخطط رحلته إلى المحطة القريبة منك، تحت محطة الوصول مباشرة، ومعه اتجاهات المشي إلى محلك.</p>
-<div class="cta"><a class="btn" href="../#advertise">احجز مساحتك الآن</a><a class="btn ghost" href="../ad-terms/">شروط الإعلان</a></div>
+<div class="cta"><a class="btn" href="../#advertise">اطلب عرض سعر</a><a class="btn ghost" href="../ad-terms/">شروط الإعلان</a></div>
 <div class="card"><h2 style="margin-top:0">لماذا قرب المحطات؟</h2><ul>
 <li>نقل مترو الرياض <b>60.7 مليون رحلة</b> في النصف الأول من 2026، أي نحو 335 ألف رحلة يومياً (<a href="https://www.arabnews.pk/saudi-arabia/saudi-rail-passenger-traffic-jumps-16-in-first-half-of-2026-2654162" rel="noopener">Arab News</a>).</li>
 <li>أكثر المحطات ازدحاماً: قصر الحكم، وSTC، والمركز المالي، والمتحف الوطني (<a href="https://www.listmag.com/en/travel-stay/riyadh-metro-surpasses-milestone-of-200-million-rides-4279" rel="noopener">List Magazine</a>).</li>
@@ -220,12 +213,15 @@ def build_pages(out, net, strings, ads, app):
 <h2>كيف يظهر إعلانك</h2><ul><li>بطاقة معلَّمة بكلمة «إعلان» تحت محطة الوصول في نتيجة الرحلة، وفي صفحة المحطة.</li>
 <li>اسم نشاطك وعرضك بالعربية والإنجليزية، مع أزرار «زيارة» و«اتصال» و«اتجاهات المشي» من المحطة إليك.</li>
 <li>لا تتبّع للركاب: بيئة آمنة لعلامتك، وروابط موسومة تقيس بها الزيارات في تحليلاتك.</li></ul>
-<h2>الأسعار</h2><div class="tw"><table><thead><tr><th>فئة المحطة</th><th>عدد المحطات</th><th>الأسبوع (ريال)</th><th>4 أسابيع (ريال)</th></tr></thead><tbody>{"".join(rows)}</tbody></table></div>
-<p class="note">لكل مساحة في محطة واحدة، قبل ضريبة القيمة المضافة. خصم 20٪ لاثني عشر أسبوعاً، و{round(pk["line"]*100)}٪ لباقة المسار الكامل، و{round(pk["network"]*100)}٪ لباقة كل الشبكة. مساحتان فقط في كل محطة.</p>
-<h2>كيف تحجز</h2><ol><li>افتح «أعلن معنا»، واختر المحطة والمدة، وشاهد السعر ومعاينة إعلانك فوراً.</li><li>أرسل الطلب، ونراجع الإعلان خلال يوم عمل.</li><li>ادفع كاملاً أو على أقساط. يظهر إعلانك للأيام المدفوعة.</li></ol>
-<div class="cta"><a class="btn" href="../#advertise">ابدأ الحجز</a></div>
+<h2>اختر ظهورك ومدّتك</h2><div class="tw"><table><thead><tr><th>الظهور</th><th>المدة</th></tr></thead><tbody>
+<tr><td>محطة واحدة أو أكثر</td><td rowspan="3">أسبوع، أو شهر، أو سنة</td></tr>
+<tr><td>مسار كامل أو أكثر</td></tr>
+<tr><td>كل الشبكة ({len(net["stations"])} محطة)</td></tr></tbody></table></div>
+<p class="note">مساحتان فقط في كل محطة. يصلك عرض السعر بعد مراجعة طلبك خلال يوم عمل.</p>
+<h2>كيف تحجز</h2><ol><li>افتح «أعلن معنا»، واختر المحطات أو المسارات أو كل الشبكة، والمدة وتاريخ البدء، وشاهد معاينة إعلانك فوراً.</li><li>أرسل الطلب، فنراجع الإعلان ونرسل لك عرض السعر خلال يوم عمل.</li><li>بعد قبول العرض والدفع، يظهر إعلانك للأيام المدفوعة.</li></ol>
+<div class="cta"><a class="btn" href="../#advertise">أرسل طلبك</a></div>
 <section class="en" lang="en"><h1>Your customer is getting off at the next stop</h1>
-<p>Masar shows your ad to riders planning a trip to the station near you, right under their arrival stop, with walking directions to your door. Riyadh Metro carried 60.7 million trips in the first half of 2026, about 335,000 a day. Prices start at SAR {ads["rates"]["C"]:,} a week per station before VAT, with discounts for 12 weeks, whole lines and the whole network. Two slots per station. No rider tracking; UTM-tagged links for your own analytics. <a href="../#advertise">Book a slot</a> · <a href="../ad-terms/">Advertiser terms</a></p></section>""")
+<p>Masar shows your ad to riders planning a trip to the station near you, right under their arrival stop, with walking directions to your door. Riyadh Metro carried 60.7 million trips in the first half of 2026, about 335,000 a day. Choose one or more stations, one or more whole lines, or the whole network, for a week, a month or a year; send the request and we reply with a quote within one working day. Two slots per station. No rider tracking; UTM-tagged links for your own analytics. <a href="../#advertise">Request a quote</a> · <a href="../ad-terms/">Advertiser terms</a></p></section>""")
 
     # ---------- stations ----------
     order = []
@@ -251,7 +247,6 @@ def build_pages(out, net, strings, ads, app):
             xs = "بدون تحويل" if x == 0 else ("تحويل واحد" if x == 1 else f"{x} تحويلات")
             trows.append(f'<tr><td><a href="../{d}/">{E(S[d]["ar"])}</a></td><td class="num">{round(m)} دقيقة</td><td>{xs}</td><td><a href="../../?from={sid}&amp;to={d}">افتح الرحلة</a></td></tr>')
         station_times[sid] = tt
-        tier = tier_of(sid)
         approx = s.get("geo") not in ("official", "ref")
         maps = f'https://www.google.com/maps/dir/?api=1&destination={s["lat"]:.6f},{s["lng"]:.6f}&travelmode=walking'
         inter = f' <span class="chip">محطة تحويل</span>' if len(ls) > 1 else ""
@@ -265,7 +260,7 @@ def build_pages(out, net, strings, ads, app):
 <h2>المحطات المجاورة</h2><ul>{"".join(neigh)}</ul>
 <h2>الزمن إلى أهم الوجهات</h2><div class="tw"><table><thead><tr><th>الوجهة</th><th>الزمن التقريبي</th><th>التحويلات</th><th></th></tr></thead><tbody>{"".join(trows)}</tbody></table></div>
 <p class="note">يشمل الانتظار الأول ({net["params"]["initialWaitMin"]} دقائق) و{net["params"]["transferMin"]} دقائق لكل تحويل. الأزمنة تقديرية.</p>
-<div class="card"><b>نشاطك قرب محطة {E(s['ar'])}؟</b> اعرضه لمن يصل إلى هنا، من {ads["rates"][tier]:,} ريال للأسبوع. <a href="../../#advertise:{sid}">احجز مساحة هنا</a></div>""")
+<div class="card"><b>نشاطك قرب محطة {E(s['ar'])}؟</b> اعرضه لمن يصل إلى هنا، لأسبوع أو شهر أو سنة. <a href="../../#advertise:{sid}">اطلب عرض سعر</a></div>""")
     groups = []
     for l in net["lines"]:
         items = "".join(f'<a href="{sid}/">{E(S[sid]["ar"])}<small lang="en">{E(S[sid]["en"])}</small></a>' for sid in l["stations"])

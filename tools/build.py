@@ -110,7 +110,8 @@ def ads_feed(net, ads, strings, app):
             n = sum(1 for o in mine if o["start"] <= day <= o["end"])
             if n > cap: err(f"station {sid} is overbooked on {day} ({n} campaigns, {cap} slots)")
     if not isinstance(ads.get("graceDays", 0), int) or ads.get("graceDays", 0) < 0: err("graceDays must be a whole number ≥ 0")
-    feed = {k: ads[k] for k in ("contact", "currency", "vat", "slotsPerStation", "rates", "durations", "packages")}
+    # Prices stay out of the public feed: advertisers ask for a quote and get it after review.
+    feed = {k: ads[k] for k in ("contact", "currency", "vat", "slotsPerStation")}
     feed["graceDays"] = ads.get("graceDays", 0)
     feed.update({"version": 1, "tierOf": tier_of,
                  "issueUrl": app.get("repoUrl", "").rstrip("/") + "/issues/new" if app.get("repoUrl") else "",
