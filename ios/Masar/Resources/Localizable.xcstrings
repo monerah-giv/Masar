@@ -9771,536 +9771,6 @@
         }
       }
     },
-    "adv_price": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "السعر التقديري"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Estimated price"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "تخمینی قیمت"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "अनुमानित कीमत"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "আনুমানিক মূল্য"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tantyang presyo"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Perkiraan harga"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "预估价格"
-          }
-        }
-      }
-    },
-    "adv_vat": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "غير شامل ضريبة القيمة المضافة {p}٪"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Excl. {p}% VAT"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% VAT کے بغیر"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% VAT के बिना"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% VAT ছাড়া"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Hindi kasama ang {p}% VAT"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Belum termasuk PPN {p}%"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "不含{p}%增值税"
-          }
-        }
-      }
-    },
-    "adv_tier": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "فئة المحطة: {t}"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Station tier: {t}"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اسٹیشن درجہ: {t}"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "स्टेशन श्रेणी: {t}"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "স্টেশনের শ্রেণি: {t}"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Antas ng istasyon: {t}"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kelas stasiun: {t}"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "车站等级：{t}"
-          }
-        }
-      }
-    },
-    "tier_A": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "مميزة"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Premium"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "پریمیم"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "प्रीमियम"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "প্রিমিয়াম"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Premium"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Premium"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "优选"
-          }
-        }
-      }
-    },
-    "tier_B": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "رئيسية"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Major"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "اہم"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "प्रमुख"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "প্রধান"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pangunahin"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Utama"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "主要"
-          }
-        }
-      }
-    },
-    "tier_C": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "حيّ"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Neighbourhood"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "محلہ"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "मोहल्ला"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "পাড়া"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Kapitbahayan"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lingkungan"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "社区"
-          }
-        }
-      }
-    },
-    "adv_off": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "خصم {p}٪"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% off"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% رعایت"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% छूट"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% ছাড়"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p}% diskwento"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Diskon {p}%"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "优惠{p}%"
-          }
-        }
-      }
-    },
-    "adv_rate": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} للأسبوع لكل محطة"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} per station per week"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} فی اسٹیشن فی ہفتہ"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} प्रति स्टेशन प्रति सप्ताह"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "প্রতি স্টেশন প্রতি সপ্তাহ {p}"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} bawat istasyon bawat linggo"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "{p} per stasiun per minggu"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "每站每周{p}"
-          }
-        }
-      }
-    },
-    "adv_free": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "متاح: {n} من {m}"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Available: {n} of {m}"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "دستیاب: {m} میں سے {n}"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "उपलब्ध: {m} में से {n}"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "খালি: {m}টির মধ্যে {n}টি"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Bakante: {n} sa {m}"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Tersedia: {n} dari {m}"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "可用：{n}/{m}"
-          }
-        }
-      }
-    },
-    "adv_full": {
-      "extractionState": "manual",
-      "localizations": {
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "محجوزة بالكامل في هذه الفترة — اختر تاريخاً آخر"
-          }
-        },
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Fully booked for these dates — pick another start"
-          }
-        },
-        "ur": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "ان تاریخوں کے لیے مکمل بک — دوسری تاریخ چنیں"
-          }
-        },
-        "hi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "इन तारीखों के लिए पूरी तरह बुक — दूसरी तारीख चुनें"
-          }
-        },
-        "bn": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "এই তারিখগুলোর জন্য পুরোপুরি বুকড — অন্য তারিখ বেছে নিন"
-          }
-        },
-        "fil": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Puno na para sa mga petsang ito — pumili ng ibang simula"
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Penuh untuk tanggal ini — pilih tanggal lain"
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "该时段已订满，请选择其他开始日期"
-          }
-        }
-      }
-    },
     "adv_biz": {
       "extractionState": "manual",
       "localizations": {
@@ -10943,49 +10413,49 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أرسل طلب الحجز"
+            "value": "أرسل الطلب"
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Send booking request"
+            "value": "Send request"
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "بکنگ کی درخواست بھیجیں"
+            "value": "درخواست بھیجیں"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "बुकिंग अनुरोध भेजें"
+            "value": "अनुरोध भेजें"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "বুকিং অনুরোধ পাঠান"
+            "value": "অনুরোধ পাঠান"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ipadala ang booking request"
+            "value": "Ipadala ang kahilingan"
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kirim permintaan pemesanan"
+            "value": "Kirim permintaan"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "发送预订申请"
+            "value": "发送申请"
           }
         }
       }
@@ -11155,49 +10625,49 @@
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "الأسعار تقديرية، ويُؤكَّد الحجز بعد مراجعة الإعلان."
+            "value": "يُؤكَّد الحجز بعد مراجعة الإعلان وقبول عرض السعر."
           }
         },
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Prices are estimates; bookings are confirmed after the ad is reviewed."
+            "value": "Bookings are confirmed after the ad is reviewed and the quote accepted."
           }
         },
         "ur": {
           "stringUnit": {
             "state": "translated",
-            "value": "قیمتیں تخمینی ہیں؛ اشتہار کے جائزے کے بعد بکنگ کی تصدیق ہوتی ہے۔"
+            "value": "اشتہار کے جائزے اور قیمت کی پیشکش قبول ہونے کے بعد بکنگ کی تصدیق ہوتی ہے۔"
           }
         },
         "hi": {
           "stringUnit": {
             "state": "translated",
-            "value": "कीमतें अनुमानित हैं; विज्ञापन की समीक्षा के बाद बुकिंग पक्की होती है।"
+            "value": "विज्ञापन की समीक्षा और कीमत का प्रस्ताव स्वीकार होने के बाद बुकिंग पक्की होती है।"
           }
         },
         "bn": {
           "stringUnit": {
             "state": "translated",
-            "value": "মূল্য আনুমানিক; বিজ্ঞাপন যাচাইয়ের পর বুকিং নিশ্চিত হয়।"
+            "value": "বিজ্ঞাপন পর্যালোচনা ও দামের প্রস্তাব গ্রহণের পর বুকিং নিশ্চিত হয়।"
           }
         },
         "fil": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tantya lang ang presyo; kinukumpirma ang booking pagkatapos suriin ang ad."
+            "value": "Kumpirmado ang booking matapos masuri ang ad at tanggapin ang presyo."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Harga bersifat perkiraan; pemesanan dikonfirmasi setelah iklan ditinjau."
+            "value": "Pemesanan dikonfirmasi setelah iklan ditinjau dan penawaran harga disetujui."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "价格为预估，广告审核后确认预订。"
+            "value": "广告审核通过并接受报价后，预订即确认。"
           }
         }
       }
@@ -11622,6 +11092,589 @@
           "stringUnit": {
             "state": "translated",
             "value": "在 App Store 下载"
+          }
+        }
+      }
+    },
+    "cov_stations": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محطة أو أكثر"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One or more stations"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک یا زیادہ اسٹیشن"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक या अधिक स्टेशन"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এক বা একাধিক স্টেশন"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isa o higit pang istasyon"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satu stasiun atau lebih"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一个或多个车站"
+          }
+        }
+      }
+    },
+    "cov_lines": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسار أو أكثر"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One or more lines"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک یا زیادہ لائنیں"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक या अधिक लाइनें"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এক বা একাধিক লাইন"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isa o higit pang linya"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satu jalur atau lebih"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一条或多条线路"
+          }
+        }
+      }
+    },
+    "dur_week": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أسبوع"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A week"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک ہفتہ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक सप्ताह"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এক সপ্তাহ"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isang linggo"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seminggu"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一周"
+          }
+        }
+      }
+    },
+    "dur_month": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شهر"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A month"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک مہینہ"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक महीना"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এক মাস"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isang buwan"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sebulan"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一个月"
+          }
+        }
+      }
+    },
+    "dur_year": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سنة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A year"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ایک سال"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "एक साल"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "এক বছর"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isang taon"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Setahun"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一年"
+          }
+        }
+      }
+    },
+    "adv_add_station": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أضف محطة…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add a station…"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اسٹیشن شامل کریں…"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "स्टेशन जोड़ें…"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "স্টেশন যোগ করুন…"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magdagdag ng istasyon…"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tambah stasiun…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "添加车站…"
+          }
+        }
+      }
+    },
+    "adv_remove": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة {st}"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove {st}"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{st} ہٹائیں"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{st} हटाएँ"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{st} সরান"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alisin ang {st}"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hapus {st}"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移除 {st}"
+          }
+        }
+      }
+    },
+    "adv_pick": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اختر محطة أو مساراً واحداً على الأقل"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pick at least one station or line"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "کم از کم ایک اسٹیشن یا لائن چنیں"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कम से कम एक स्टेशन या लाइन चुनें"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অন্তত একটি স্টেশন বা লাইন বেছে নিন"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pumili ng kahit isang istasyon o linya"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pilih minimal satu stasiun atau jalur"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请至少选择一个车站或一条线路"
+          }
+        }
+      }
+    },
+    "adv_busy": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{n} من المحطات المختارة محجوزة بالكامل في هذه الفترة، وسنقترح عليك بديلاً"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{n} of the chosen stations are fully booked for these dates; we will suggest an alternative"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "منتخب اسٹیشنوں میں سے {n} ان تاریخوں میں مکمل بک ہیں؛ ہم متبادل تجویز کریں گے"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "चुने गए स्टेशनों में से {n} इन तारीख़ों में पूरी तरह बुक हैं; हम विकल्प सुझाएँगे"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "বাছাই করা স্টেশনের {n}টি এই তারিখে পুরো বুকড; আমরা বিকল্প প্রস্তাব করব"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{n} sa mga napiling istasyon ang puno na sa mga petsang ito; magmumungkahi kami ng kapalit"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "{n} stasiun pilihan sudah penuh pada tanggal ini; kami akan menyarankan alternatif"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所选车站中有 {n} 个在这些日期已订满，我们会为你推荐替代方案"
+          }
+        }
+      }
+    },
+    "adv_quote_after": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نرسل لك عرض السعر بعد مراجعة طلبك خلال يوم عمل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "We send you a price quote within one working day of reviewing your request."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "آپ کی درخواست کا جائزہ لینے کے بعد ایک کاروباری دن میں قیمت کی پیشکش بھیجیں گے۔"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "आपके अनुरोध की समीक्षा के बाद एक कार्यदिवस में हम कीमत का प्रस्ताव भेजेंगे।"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার অনুরোধ পর্যালোচনার পর এক কর্মদিবসের মধ্যে আমরা দামের প্রস্তাব পাঠাব।"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Magpapadala kami ng presyo sa loob ng isang araw ng trabaho matapos suriin ang iyong kahilingan."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kami kirim penawaran harga dalam satu hari kerja setelah meninjau permintaan Anda."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "审核你的申请后，我们会在一个工作日内发送报价。"
+          }
+        }
+      }
+    },
+    "adv_quote_ask": {
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرجو إرسال عرض السعر."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Please send me a price quote."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "براہ کرم قیمت کی پیشکش بھیجیں۔"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "कृपया कीमत का प्रस्ताव भेजें।"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "অনুগ্রহ করে দামের প্রস্তাব পাঠান।"
+          }
+        },
+        "fil": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pakipadala ang presyo."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mohon kirimkan penawaran harga."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请发送报价。"
           }
         }
       }

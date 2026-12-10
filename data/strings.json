@@ -2068,106 +2068,6 @@
    "id": "Tanggal mulai",
    "zh": "开始日期"
   },
-  "adv_price": {
-   "ar": "السعر التقديري",
-   "en": "Estimated price",
-   "ur": "تخمینی قیمت",
-   "hi": "अनुमानित कीमत",
-   "bn": "আনুমানিক মূল্য",
-   "fil": "Tantyang presyo",
-   "id": "Perkiraan harga",
-   "zh": "预估价格"
-  },
-  "adv_vat": {
-   "ar": "غير شامل ضريبة القيمة المضافة {p}٪",
-   "en": "Excl. {p}% VAT",
-   "ur": "{p}% VAT کے بغیر",
-   "hi": "{p}% VAT के बिना",
-   "bn": "{p}% VAT ছাড়া",
-   "fil": "Hindi kasama ang {p}% VAT",
-   "id": "Belum termasuk PPN {p}%",
-   "zh": "不含{p}%增值税"
-  },
-  "adv_tier": {
-   "ar": "فئة المحطة: {t}",
-   "en": "Station tier: {t}",
-   "ur": "اسٹیشن درجہ: {t}",
-   "hi": "स्टेशन श्रेणी: {t}",
-   "bn": "স্টেশনের শ্রেণি: {t}",
-   "fil": "Antas ng istasyon: {t}",
-   "id": "Kelas stasiun: {t}",
-   "zh": "车站等级：{t}"
-  },
-  "tier_A": {
-   "ar": "مميزة",
-   "en": "Premium",
-   "ur": "پریمیم",
-   "hi": "प्रीमियम",
-   "bn": "প্রিমিয়াম",
-   "fil": "Premium",
-   "id": "Premium",
-   "zh": "优选"
-  },
-  "tier_B": {
-   "ar": "رئيسية",
-   "en": "Major",
-   "ur": "اہم",
-   "hi": "प्रमुख",
-   "bn": "প্রধান",
-   "fil": "Pangunahin",
-   "id": "Utama",
-   "zh": "主要"
-  },
-  "tier_C": {
-   "ar": "حيّ",
-   "en": "Neighbourhood",
-   "ur": "محلہ",
-   "hi": "मोहल्ला",
-   "bn": "পাড়া",
-   "fil": "Kapitbahayan",
-   "id": "Lingkungan",
-   "zh": "社区"
-  },
-  "adv_off": {
-   "ar": "خصم {p}٪",
-   "en": "{p}% off",
-   "ur": "{p}% رعایت",
-   "hi": "{p}% छूट",
-   "bn": "{p}% ছাড়",
-   "fil": "{p}% diskwento",
-   "id": "Diskon {p}%",
-   "zh": "优惠{p}%"
-  },
-  "adv_rate": {
-   "ar": "{p} للأسبوع لكل محطة",
-   "en": "{p} per station per week",
-   "ur": "{p} فی اسٹیشن فی ہفتہ",
-   "hi": "{p} प्रति स्टेशन प्रति सप्ताह",
-   "bn": "প্রতি স্টেশন প্রতি সপ্তাহ {p}",
-   "fil": "{p} bawat istasyon bawat linggo",
-   "id": "{p} per stasiun per minggu",
-   "zh": "每站每周{p}"
-  },
-  "adv_free": {
-   "ar": "متاح: {n} من {m}",
-   "en": "Available: {n} of {m}",
-   "ur": "دستیاب: {m} میں سے {n}",
-   "hi": "उपलब्ध: {m} में से {n}",
-   "bn": "খালি: {m}টির মধ্যে {n}টি",
-   "fil": "Bakante: {n} sa {m}",
-   "id": "Tersedia: {n} dari {m}",
-   "zh": "可用：{n}/{m}"
-  },
-  "adv_full": {
-   "ar": "محجوزة بالكامل في هذه الفترة — اختر تاريخاً آخر",
-   "en": "Fully booked for these dates — pick another start",
-   "ur": "ان تاریخوں کے لیے مکمل بک — دوسری تاریخ چنیں",
-   "hi": "इन तारीखों के लिए पूरी तरह बुक — दूसरी तारीख चुनें",
-   "bn": "এই তারিখগুলোর জন্য পুরোপুরি বুকড — অন্য তারিখ বেছে নিন",
-   "fil": "Puno na para sa mga petsang ito — pumili ng ibang simula",
-   "id": "Penuh untuk tanggal ini — pilih tanggal lain",
-   "zh": "该时段已订满，请选择其他开始日期"
-  },
   "adv_biz": {
    "ar": "اسم النشاط",
    "en": "Business name",
@@ -2289,14 +2189,14 @@
    "zh": "广告预览"
   },
   "adv_send": {
-   "ar": "أرسل طلب الحجز",
-   "en": "Send booking request",
-   "ur": "بکنگ کی درخواست بھیجیں",
-   "hi": "बुकिंग अनुरोध भेजें",
-   "bn": "বুকিং অনুরোধ পাঠান",
-   "fil": "Ipadala ang booking request",
-   "id": "Kirim permintaan pemesanan",
-   "zh": "发送预订申请"
+   "ar": "أرسل الطلب",
+   "en": "Send request",
+   "ur": "درخواست بھیجیں",
+   "hi": "अनुरोध भेजें",
+   "bn": "অনুরোধ পাঠান",
+   "fil": "Ipadala ang kahilingan",
+   "id": "Kirim permintaan",
+   "zh": "发送申请"
   },
   "adv_wa": {
    "ar": "واتساب",
@@ -2329,14 +2229,14 @@
    "zh": "复制申请"
   },
   "adv_note": {
-   "ar": "الأسعار تقديرية، ويُؤكَّد الحجز بعد مراجعة الإعلان.",
-   "en": "Prices are estimates; bookings are confirmed after the ad is reviewed.",
-   "ur": "قیمتیں تخمینی ہیں؛ اشتہار کے جائزے کے بعد بکنگ کی تصدیق ہوتی ہے۔",
-   "hi": "कीमतें अनुमानित हैं; विज्ञापन की समीक्षा के बाद बुकिंग पक्की होती है।",
-   "bn": "মূল্য আনুমানিক; বিজ্ঞাপন যাচাইয়ের পর বুকিং নিশ্চিত হয়।",
-   "fil": "Tantya lang ang presyo; kinukumpirma ang booking pagkatapos suriin ang ad.",
-   "id": "Harga bersifat perkiraan; pemesanan dikonfirmasi setelah iklan ditinjau.",
-   "zh": "价格为预估，广告审核后确认预订。"
+   "ar": "يُؤكَّد الحجز بعد مراجعة الإعلان وقبول عرض السعر.",
+   "en": "Bookings are confirmed after the ad is reviewed and the quote accepted.",
+   "ur": "اشتہار کے جائزے اور قیمت کی پیشکش قبول ہونے کے بعد بکنگ کی تصدیق ہوتی ہے۔",
+   "hi": "विज्ञापन की समीक्षा और कीमत का प्रस्ताव स्वीकार होने के बाद बुकिंग पक्की होती है।",
+   "bn": "বিজ্ঞাপন পর্যালোচনা ও দামের প্রস্তাব গ্রহণের পর বুকিং নিশ্চিত হয়।",
+   "fil": "Kumpirmado ang booking matapos masuri ang ad at tanggapin ang presyo.",
+   "id": "Pemesanan dikonfirmasi setelah iklan ditinjau dan penawaran harga disetujui.",
+   "zh": "广告审核通过并接受报价后，预订即确认。"
   },
   "adv_req": {
    "ar": "طلب مساحة إعلانية في مسار",
@@ -2417,6 +2317,116 @@
    "fil": "I-download sa App Store",
    "id": "Unduh di App Store",
    "zh": "在 App Store 下载"
+  },
+  "cov_stations": {
+   "ar": "محطة أو أكثر",
+   "en": "One or more stations",
+   "ur": "ایک یا زیادہ اسٹیشن",
+   "hi": "एक या अधिक स्टेशन",
+   "bn": "এক বা একাধিক স্টেশন",
+   "fil": "Isa o higit pang istasyon",
+   "id": "Satu stasiun atau lebih",
+   "zh": "一个或多个车站"
+  },
+  "cov_lines": {
+   "ar": "مسار أو أكثر",
+   "en": "One or more lines",
+   "ur": "ایک یا زیادہ لائنیں",
+   "hi": "एक या अधिक लाइनें",
+   "bn": "এক বা একাধিক লাইন",
+   "fil": "Isa o higit pang linya",
+   "id": "Satu jalur atau lebih",
+   "zh": "一条或多条线路"
+  },
+  "dur_week": {
+   "ar": "أسبوع",
+   "en": "A week",
+   "ur": "ایک ہفتہ",
+   "hi": "एक सप्ताह",
+   "bn": "এক সপ্তাহ",
+   "fil": "Isang linggo",
+   "id": "Seminggu",
+   "zh": "一周"
+  },
+  "dur_month": {
+   "ar": "شهر",
+   "en": "A month",
+   "ur": "ایک مہینہ",
+   "hi": "एक महीना",
+   "bn": "এক মাস",
+   "fil": "Isang buwan",
+   "id": "Sebulan",
+   "zh": "一个月"
+  },
+  "dur_year": {
+   "ar": "سنة",
+   "en": "A year",
+   "ur": "ایک سال",
+   "hi": "एक साल",
+   "bn": "এক বছর",
+   "fil": "Isang taon",
+   "id": "Setahun",
+   "zh": "一年"
+  },
+  "adv_add_station": {
+   "ar": "أضف محطة…",
+   "en": "Add a station…",
+   "ur": "اسٹیشن شامل کریں…",
+   "hi": "स्टेशन जोड़ें…",
+   "bn": "স্টেশন যোগ করুন…",
+   "fil": "Magdagdag ng istasyon…",
+   "id": "Tambah stasiun…",
+   "zh": "添加车站…"
+  },
+  "adv_remove": {
+   "ar": "إزالة {st}",
+   "en": "Remove {st}",
+   "ur": "{st} ہٹائیں",
+   "hi": "{st} हटाएँ",
+   "bn": "{st} সরান",
+   "fil": "Alisin ang {st}",
+   "id": "Hapus {st}",
+   "zh": "移除 {st}"
+  },
+  "adv_pick": {
+   "ar": "اختر محطة أو مساراً واحداً على الأقل",
+   "en": "Pick at least one station or line",
+   "ur": "کم از کم ایک اسٹیشن یا لائن چنیں",
+   "hi": "कम से कम एक स्टेशन या लाइन चुनें",
+   "bn": "অন্তত একটি স্টেশন বা লাইন বেছে নিন",
+   "fil": "Pumili ng kahit isang istasyon o linya",
+   "id": "Pilih minimal satu stasiun atau jalur",
+   "zh": "请至少选择一个车站或一条线路"
+  },
+  "adv_busy": {
+   "ar": "{n} من المحطات المختارة محجوزة بالكامل في هذه الفترة، وسنقترح عليك بديلاً",
+   "en": "{n} of the chosen stations are fully booked for these dates; we will suggest an alternative",
+   "ur": "منتخب اسٹیشنوں میں سے {n} ان تاریخوں میں مکمل بک ہیں؛ ہم متبادل تجویز کریں گے",
+   "hi": "चुने गए स्टेशनों में से {n} इन तारीख़ों में पूरी तरह बुक हैं; हम विकल्प सुझाएँगे",
+   "bn": "বাছাই করা স্টেশনের {n}টি এই তারিখে পুরো বুকড; আমরা বিকল্প প্রস্তাব করব",
+   "fil": "{n} sa mga napiling istasyon ang puno na sa mga petsang ito; magmumungkahi kami ng kapalit",
+   "id": "{n} stasiun pilihan sudah penuh pada tanggal ini; kami akan menyarankan alternatif",
+   "zh": "所选车站中有 {n} 个在这些日期已订满，我们会为你推荐替代方案"
+  },
+  "adv_quote_after": {
+   "ar": "نرسل لك عرض السعر بعد مراجعة طلبك خلال يوم عمل.",
+   "en": "We send you a price quote within one working day of reviewing your request.",
+   "ur": "آپ کی درخواست کا جائزہ لینے کے بعد ایک کاروباری دن میں قیمت کی پیشکش بھیجیں گے۔",
+   "hi": "आपके अनुरोध की समीक्षा के बाद एक कार्यदिवस में हम कीमत का प्रस्ताव भेजेंगे।",
+   "bn": "আপনার অনুরোধ পর্যালোচনার পর এক কর্মদিবসের মধ্যে আমরা দামের প্রস্তাব পাঠাব।",
+   "fil": "Magpapadala kami ng presyo sa loob ng isang araw ng trabaho matapos suriin ang iyong kahilingan.",
+   "id": "Kami kirim penawaran harga dalam satu hari kerja setelah meninjau permintaan Anda.",
+   "zh": "审核你的申请后，我们会在一个工作日内发送报价。"
+  },
+  "adv_quote_ask": {
+   "ar": "أرجو إرسال عرض السعر.",
+   "en": "Please send me a price quote.",
+   "ur": "براہ کرم قیمت کی پیشکش بھیجیں۔",
+   "hi": "कृपया कीमत का प्रस्ताव भेजें।",
+   "bn": "অনুগ্রহ করে দামের প্রস্তাব পাঠান।",
+   "fil": "Pakipadala ang presyo.",
+   "id": "Mohon kirimkan penawaran harga.",
+   "zh": "请发送报价。"
   }
  }
 }

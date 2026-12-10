@@ -1203,14 +1203,20 @@ function freeSlots(id, a, b){
   return Math.max(0, ADS.slotsPerStation - peak);
 }
 const tierOf = id => ADS.tierOf[id] || "C";
-function quote(pkg, target, weeks, start){
-  const sts = pkg === "network" ? NET.stations.map(s => s.id) : pkg === "line" ? LBY[target].stations.slice() : [target];
-  const base = sts.reduce((s, id) => s + ADS.rates[tierOf(id)], 0) * weeks;
-  const dur = (ADS.durations.find(d => d.weeks === weeks) || {off: 0}).off, pk = ADS.packages[pkg] || 0;
-  const net = Math.round(base * (1 - dur) * (1 - pk));
-  const end = addDays(start, weeks * 7 - 1);
-  const free = sts.filter(id => freeSlots(id, start, end) > 0).length;
-  return {sts, base, dur, pk, net, total: Math.round(net * (1 + ADS.vat)), end, free};
+/* How long a request runs: a week, a month or a year from the start date (last day included). */
+const DURS = ["week", "month", "year"];
+function periodEnd(start, dur){
+  if(dur === "week") return addDays(start, 6);
+  const [y, m, d] = start.split("-").map(Number), months = dur === "year" ? 12 : 1;
+  const ty = y + Math.floor((m - 1 + months) / 12), tm = (m - 1 + months) % 12;
+  const last = new Date(Date.UTC(ty, tm + 1, 0)).getUTCDate();
+  return addDays(new Date(Date.UTC(ty, tm, Math.min(d, last))).toISOString().slice(0, 10), -1);
+}
+/* The stations a request covers: the chosen stations, every station on the chosen lines, or the whole network. */
+function coverage(A){
+  if(A.pkg === "network") return NET.stations.map(s => s.id);
+  if(A.pkg === "lines") return [...new Set(A.lines.flatMap(l => LBY[l] ? LBY[l].stations : []))];
+  return A.stations.filter(id => S[id]);
 }
 const loc = o => !o ? "" : typeof o === "string" ? o : o[lang] != null ? o[lang] : o.en != null ? o.en : o.ar != null ? o.ar : Object.values(o)[0];
 function adLink(c, id){
@@ -1246,24 +1252,30 @@ function adsBlock(id){
 }
 function bindAds(root){ root.querySelectorAll("[data-adv]").forEach(b => b.onclick = () => openAdvertise(b.dataset.adv)); }
 
-/* «أعلن معنا»: pick where and how long, see the price and availability, preview the ad, send the request. */
+/* «أعلن معنا»: choose where (stations, lines or the whole network) and for how long (a week, a month, a year),
+   preview the ad and send the request. No prices are shown: the quote is sent after the request is reviewed. */
 const CATS = ["food","cafe","shop","health","services","hotel","fun"];
 function openAdvertise(preset){
   const day = todayISO();
-  const A = st.adv = st.adv || {pkg: "station", station: S[st.to] ? st.to : "kafd", line: at[S[st.to] ? st.to : "kafd"][0], weeks: 4, start: addDays(day, 1), name: "", offer: "", cat: "food"};
-  if(preset && S[preset]){ A.pkg = "station"; A.station = preset; A.line = at[preset][0]; }
+  const home = S[st.to] ? st.to : "kafd";
+  let A = st.adv;
+  if(!A || !Array.isArray(A.stations) || !Array.isArray(A.lines) || !DURS.includes(A.dur))
+    A = st.adv = {pkg: "stations", stations: [home], lines: [at[home][0]], dur: "month", start: addDays(day, 1), name: "", offer: "", cat: "food"};
+  if(preset && S[preset]){ A.pkg = "stations"; if(!A.stations.includes(preset)) A.stations.push(preset); }
   if(A.start < day) A.start = day;
   const seg = (key, opts, cur) => '<div class="seg" role="radiogroup">'+opts.map(([v, l]) => '<button type="button" role="radio" data-'+key+'="'+v+'" aria-checked="'+(String(cur) === String(v))+'">'+esc(l)+'</button>').join("")+'</div>';
-  const stOpts = LINES.map(L => '<optgroup label="'+esc(lineName(L.id))+'">'+L.stations.map(id => '<option value="'+id+'">'+esc(nm(id))+'</option>').join("")+'</optgroup>').join("");
+  const stOpts = '<option value="">'+esc(t("adv_add_station"))+'</option>'+LINES.map(L => '<optgroup label="'+esc(lineName(L.id))+'">'+L.stations.map(id => '<option value="'+id+'">'+esc(nm(id))+'</option>').join("")+'</optgroup>').join("");
   const html = '<h3 tabindex="-1" data-focus>'+esc(t("adv_title"))+'</h3><p class="sub">'+esc(t("adv_sub"))+'</p>'+
     '<ul class="advpts"><li>'+esc(t("adv_p1"))+'</li><li>'+esc(t("adv_p2"))+'</li><li>'+esc(t("adv_p3"))+'</li></ul>'+
     '<div class="advf"><span class="lab" id="adv-wl">'+esc(t("adv_where"))+'</span>'+
-    seg("pkg", [["station", t("pkg_station")], ["line", t("pkg_line")], ["network", t("pkg_network")]], A.pkg)+
-    '<select class="txt" id="adv-st" aria-labelledby="adv-wl"'+(A.pkg === "station" ? '' : ' hidden')+'>'+stOpts+'</select>'+
-    '<select class="txt" id="adv-ln" aria-labelledby="adv-wl"'+(A.pkg === "line" ? '' : ' hidden')+'>'+LINES.map(L => '<option value="'+L.id+'"'+(L.id === A.line ? ' selected' : '')+'>'+esc(lineName(L.id))+'</option>').join("")+'</select>'+
-    '<span class="lab">'+esc(t("adv_duration"))+'</span>'+seg("wk", ADS.durations.map(d => [d.weeks, pl("p_week", d.weeks)]), A.weeks)+
+    seg("pkg", [["stations", t("cov_stations")], ["lines", t("cov_lines")], ["network", t("pkg_network")]], A.pkg)+
+    '<div id="adv-stp"'+(A.pkg === "stations" ? '' : ' hidden')+'><div class="facts" id="adv-chosen"></div>'+
+      '<select class="txt" id="adv-st" aria-labelledby="adv-wl">'+stOpts+'</select></div>'+
+    '<div class="facts" id="adv-lnp" role="group" aria-labelledby="adv-wl"'+(A.pkg === "lines" ? '' : ' hidden')+'>'+
+      LINES.map(L => '<button type="button" class="pchip" data-ln="'+L.id+'" aria-pressed="'+A.lines.includes(L.id)+'">'+roundel(L.id)+'<span>'+esc(lineName(L.id))+'</span></button>').join("")+'</div>'+
+    '<span class="lab">'+esc(t("adv_duration"))+'</span>'+seg("dur", DURS.map(d => [d, t("dur_"+d)]), A.dur)+
     '<label class="lab" for="adv-start">'+esc(t("adv_start"))+'</label><input class="txt" type="date" id="adv-start" min="'+day+'" value="'+A.start+'">'+
-    '<div class="quote" id="adv-quote" aria-live="polite"></div>'+
+    '<div class="quote" id="adv-sum" aria-live="polite"></div>'+
     '<label class="lab" for="adv-name">'+esc(t("adv_biz"))+'</label><input class="txt" id="adv-name" maxlength="40" autocomplete="organization" value="'+esc(A.name)+'">'+
     '<label class="lab" for="adv-offer">'+esc(t("adv_offer"))+'</label><input class="txt" id="adv-offer" maxlength="80" placeholder="'+esc(t("adv_offer_ph"))+'" value="'+esc(A.offer)+'">'+
     '<label class="lab" for="adv-cat">'+esc(t("adv_cat"))+'</label><select class="txt" id="adv-cat">'+CATS.map(c => '<option value="'+c+'"'+(c === A.cat ? ' selected' : '')+'>'+esc(t("cat_"+c))+'</option>').join("")+'</select>'+
@@ -1271,14 +1283,18 @@ function openAdvertise(preset){
     '<div class="sendrow" id="adv-send"></div><p class="note" style="padding:0">'+esc(t("adv_note"))+'</p></div>'+
     '<button type="button" class="btn ghost" id="sh-close">'+esc(t("close"))+'</button>';
   openSheet(html, root => {
-    $("adv-st").value = A.station;
     root.querySelectorAll("[data-pkg]").forEach(b => b.onclick = () => {
       A.pkg = b.dataset.pkg; root.querySelectorAll("[data-pkg]").forEach(x => x.setAttribute("aria-checked", x === b));
-      $("adv-st").hidden = A.pkg !== "station"; $("adv-ln").hidden = A.pkg !== "line"; upd();
+      $("adv-stp").hidden = A.pkg !== "stations"; $("adv-lnp").hidden = A.pkg !== "lines"; upd();
     });
-    root.querySelectorAll("[data-wk]").forEach(b => b.onclick = () => { A.weeks = +b.dataset.wk; root.querySelectorAll("[data-wk]").forEach(x => x.setAttribute("aria-checked", x === b)); upd(); });
-    $("adv-st").onchange = e => { A.station = e.target.value; A.line = at[A.station][0]; upd(); };
-    $("adv-ln").onchange = e => { A.line = +e.target.value; upd(); };
+    root.querySelectorAll("[data-ln]").forEach(b => b.onclick = () => {
+      const id = +b.dataset.ln, on = !A.lines.includes(id);
+      A.lines = on ? A.lines.concat(id) : A.lines.filter(x => x !== id);
+      b.setAttribute("aria-pressed", on); upd();
+    });
+    root.querySelectorAll("[data-dur]").forEach(b => b.onclick = () => { A.dur = b.dataset.dur; root.querySelectorAll("[data-dur]").forEach(x => x.setAttribute("aria-checked", x === b)); upd(); });
+    $("adv-st").onchange = e => { const id = e.target.value; if(S[id] && !A.stations.includes(id)) A.stations.push(id); e.target.value = ""; upd(); };
+    $("adv-chosen").onclick = e => { const b = e.target.closest("[data-rm]"); if(!b) return; A.stations = A.stations.filter(x => x !== b.dataset.rm); upd(); };
     $("adv-start").onchange = e => { if(/^\d{4}-\d{2}-\d{2}$/.test(e.target.value)) A.start = e.target.value < day ? day : e.target.value; upd(); };
     $("adv-name").oninput = e => { A.name = e.target.value.trim(); upd(); };
     $("adv-offer").oninput = e => { A.offer = e.target.value.trim(); upd(); };
@@ -1286,30 +1302,33 @@ function openAdvertise(preset){
     $("sh-close").onclick = closeSheet;
     upd();
   });
-  function target(){ return A.pkg === "station" ? A.station : A.pkg === "line" ? A.line : null; }
-  function where(){ return A.pkg === "station" ? t("adv_station")+": "+nm(A.station) : A.pkg === "line" ? lineName(A.line) : t("pkg_network"); }
+  function where(){
+    if(A.pkg === "network") return t("pkg_network");
+    if(A.pkg === "lines") return A.lines.map(lineName).join("، ");
+    return A.stations.map(nm).join("، ");
+  }
   function upd(){
-    const q = quote(A.pkg, target(), A.weeks, A.start), n = q.sts.length;
-    const offs = [q.dur, q.pk].filter(x => x > 0).map(x => '<span class="chip">'+esc(t("adv_off", {p: fmtNum(Math.round(x*100))}))+'</span>').join("");
-    const avail = A.pkg === "station" ? freeSlots(A.station, A.start, q.end) : q.free;
-    const full = A.pkg === "station" ? avail < 1 : q.free < 1;
-    $("adv-quote").innerHTML = '<span class="lab">'+esc(t("adv_price"))+'</span><span class="big num">'+esc(price(q.net))+'</span>'+
-      '<small>'+esc(t("adv_vat", {p: fmtNum(Math.round(ADS.vat*100))}))+' · <bdi class="num" dir="ltr">'+esc(A.start)+' → '+esc(q.end)+'</bdi></small>'+
-      (A.pkg === "station" ? '<small>'+esc(t("adv_tier", {t: t("tier_"+tierOf(A.station))}))+' · '+esc(t("adv_rate", {p: price(ADS.rates[tierOf(A.station)])}))+'</small>' : '<small>'+esc(pl("p_station", n))+'</small>')+
-      (offs ? '<div class="facts">'+offs+'</div>' : '')+
-      (full ? '<b class="warn">'+esc(t("adv_full"))+'</b>' : '<small class="ok">'+esc(t("adv_free", {n: fmtNum(avail), m: fmtNum(A.pkg === "station" ? ADS.slotsPerStation : n)}))+'</small>');
-    const prevSt = A.pkg === "station" ? A.station : q.sts[0];
+    $("adv-chosen").innerHTML = A.stations.map(id => '<button type="button" class="chip" data-rm="'+id+'" aria-label="'+esc(t("adv_remove", {st: nm(id)}))+'">'+esc(nm(id))+' ×</button>').join("");
+    const sts = coverage(A), end = periodEnd(A.start, A.dur);
+    const busy = sts.filter(id => freeSlots(id, A.start, end) < 1).length;
+    $("adv-sum").innerHTML = (sts.length ? '<small>'+esc(pl("p_station", sts.length))+' · <bdi class="num" dir="ltr">'+esc(A.start)+' → '+esc(end)+'</bdi></small>' : '<b class="warn">'+esc(t("adv_pick"))+'</b>')+
+      (busy ? '<b class="warn">'+esc(t("adv_busy", {n: fmtNum(busy)}))+'</b>' : '')+
+      '<small>'+esc(t("adv_quote_after"))+'</small>';
+    const prevSt = sts[0] || home;
     $("adv-prev").innerHTML = adCard({id: "preview", name: A.name || t("adv_sample"), category: A.cat, title: A.offer || t("adv_offer_ph"), url: "https://example.com", stations: [prevSt]}, prevSt, true);
+    const period = t("dur_"+A.dur)+" ("+A.start+" → "+end+")";
     const msg = [t("adv_req"), "—", t("adv_biz")+": "+(A.name || "—"), t("adv_cat")+": "+t("cat_"+A.cat), t("adv_offer")+": "+(A.offer || "—"),
-      t("adv_where")+" "+where(), t("adv_duration")+": "+pl("p_week", A.weeks)+" ("+A.start+" → "+q.end+")",
-      t("adv_price")+": "+price(q.net)+" ("+t("adv_vat", {p: fmtNum(Math.round(ADS.vat*100))})+")"].join("\n");
+      t("adv_where")+" "+(where() || "—"), t("adv_duration")+": "+period, "", t("adv_quote_ask")].join("\n");
     const c = ADS.contact || {}, enc = encodeURIComponent, btns = [];
     if(c.whatsapp) btns.push('<a class="btn" data-need href="https://wa.me/'+esc(String(c.whatsapp).replace(/\D/g, ""))+'?text='+esc(enc(msg))+'" target="_blank" rel="noopener">'+esc(t("adv_wa"))+'</a>');
     if(c.email) btns.push('<a class="btn'+(c.whatsapp ? ' ghost' : '')+'" data-need href="mailto:'+esc(c.email)+'?subject='+esc(enc(t("adv_req")+" — "+(A.name || "")))+'&body='+esc(enc(msg))+'">'+esc(t("adv_mail"))+'</a>');
-    if(!btns.length && ADS.issueUrl) btns.push('<a class="btn" data-need href="'+esc(ADS.issueUrl+"?template=ad_request.yml&title="+enc("[Ad] "+(A.name || ""))+"&business="+enc(A.name)+"&category="+enc(t("cat_"+A.cat))+"&offer="+enc(A.offer)+"&target="+enc(where())+"&period="+enc(A.start+" → "+q.end+" ("+pl("p_week", A.weeks)+")")+"&quote="+enc(price(q.net)))+'" target="_blank" rel="noopener">'+esc(t("adv_send"))+'</a>');
+    if(!btns.length && ADS.issueUrl) btns.push('<a class="btn" data-need href="'+esc(ADS.issueUrl+"?template=ad_request.yml&title="+enc("[Ad] "+(A.name || ""))+"&business="+enc(A.name)+"&category="+enc(t("cat_"+A.cat))+"&offer="+enc(A.offer)+"&target="+enc(where())+"&period="+enc(period))+'" target="_blank" rel="noopener">'+esc(t("adv_send"))+'</a>');
     btns.push('<button type="button" class="btn ghost" id="adv-copy">'+ICON.copy+esc(t("adv_copy"))+'</button>');
     $("adv-send").innerHTML = btns.join("");
-    $("adv-send").querySelectorAll("[data-need]").forEach(x => x.onclick = e => { if(!A.name){ e.preventDefault(); toast(t("adv_need_name")); $("adv-name").focus(); } });
+    $("adv-send").querySelectorAll("[data-need]").forEach(x => x.onclick = e => {
+      if(!sts.length){ e.preventDefault(); toast(t("adv_pick")); return; }
+      if(!A.name){ e.preventDefault(); toast(t("adv_need_name")); $("adv-name").focus(); }
+    });
     $("adv-copy").onclick = () => copyText(msg);
   }
 }

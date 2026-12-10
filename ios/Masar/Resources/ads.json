@@ -6,30 +6,6 @@
  "currency": "SAR",
  "vat": 0.15,
  "slotsPerStation": 2,
- "rates": {
-  "A": 1200,
-  "B": 700,
-  "C": 400
- },
- "durations": [
-  {
-   "weeks": 1,
-   "off": 0
-  },
-  {
-   "weeks": 4,
-   "off": 0.1
-  },
-  {
-   "weeks": 12,
-   "off": 0.2
-  }
- ],
- "packages": {
-  "station": 0,
-  "line": 0.35,
-  "network": 0.5
- },
  "graceDays": 0,
  "version": 1,
  "tierOf": {

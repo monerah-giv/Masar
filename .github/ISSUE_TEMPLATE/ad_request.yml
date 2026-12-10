@@ -6,8 +6,8 @@ body:
   - type: markdown
     attributes:
       value: |
-        يظهر إعلانك في نتيجة الرحلة لمن يتجه إلى المحطة القريبة منك، وفي صفحة المحطة. الأسعار تقديرية ويؤكَّد الحجز بعد المراجعة.
-        Your ad shows in trip results for riders heading to the station near you, and on the station page. Prices are estimates until reviewed.
+        يظهر إعلانك في نتيجة الرحلة لمن يتجه إلى المحطة القريبة منك، وفي صفحة المحطة. نرسل لك عرض السعر بعد مراجعة الطلب.
+        Your ad shows in trip results for riders heading to the station near you, and on the station page. We send you a quote after reviewing the request.
   - type: input
     id: business
     attributes:
@@ -25,17 +25,15 @@ body:
   - type: input
     id: target
     attributes:
-      label: المحطة أو المسار / Station or line
+      label: الظهور (محطة أو أكثر، مسار أو أكثر، أو كل الشبكة) / Where (stations, lines or the whole network)
     validations:
       required: true
   - type: input
     id: period
     attributes:
-      label: الفترة / Period
-  - type: input
-    id: quote
-    attributes:
-      label: السعر التقديري / Estimated price
+      label: المدة وتاريخ البدء (أسبوع، شهر، سنة) / Duration and start (a week, a month, a year)
+    validations:
+      required: true
   - type: input
     id: location
     attributes:
