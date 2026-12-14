@@ -27,8 +27,11 @@ q = f"""[out:json][timeout:120];
 );
 out center tags;"""
 els = []
-for ep in ("https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter"):
+for ep in ("https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+           "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
+           "https://overpass.kumi.systems/api/interpreter"):
     try:
+        time.sleep(3)
         st, body = get(ep, urllib.parse.urlencode({"data": q}).encode())
         els = json.loads(body)["elements"]; out["overpass"] = {"endpoint": ep, "status": st, "elements": len(els)}; break
     except Exception as e:
@@ -85,10 +88,35 @@ try:
                                    or any(c in (r.get("Location") or "") for c in ("Riyadh", "Jeddah", "Medina", "Madinah", "AlUla", "Diriyah", "Dammam"))]}
 except Exception as e:
     g["mobilitydata_catalog"] = {"error": str(e)[:200]}
+def gj(url):
+    st, body = get(url, timeout=60); return json.loads(body)
+try:
+    disc = gj("https://gbfs.api.ridedott.com/public/v2/riyadh/gbfs.json")
+    feeds = {f["name"]: f["url"] for f in next(iter(disc["data"].values()))["feeds"]}
+    info = gj(feeds["system_information"])["data"] if "system_information" in feeds else {}
+    vt = gj(feeds["vehicle_types"])["data"]["vehicle_types"] if "vehicle_types" in feeds else []
+    fb = gj(feeds["free_bike_status"]); bikes = fb["data"]["bikes"]
+    types = {v["vehicle_type_id"]: v.get("form_factor", "") + "/" + v.get("propulsion_type", "") for v in vt}
+    near = []
+    for s in S:
+        ds = [(dist((s["lat"], s["lng"]), (b["lat"], b["lon"])), b) for b in bikes if "lat" in b]
+        c300 = [b for m, b in ds if m <= 300]; c500 = [b for m, b in ds if m <= 500]
+        near.append({"ar": s["ar"], "n300": len(c300), "n500": len(c500),
+                     "kinds300": sorted({types.get(b.get("vehicle_type_id"), "?") for b in c300})})
+    near.sort(key=lambda x: -x["n500"])
+    lats = [b["lat"] for b in bikes if "lat" in b]; lons = [b["lon"] for b in bikes if "lon" in b]
+    g["dott_riyadh_live"] = {"feeds": sorted(feeds), "system": {k: info.get(k) for k in ("name", "operator", "system_id", "timezone", "license_url", "language")},
+        "vehicleTypes": types, "vehicles": len(bikes), "ttl": fb.get("ttl"), "last_updated": fb.get("last_updated"),
+        "extent": [min(lats), min(lons), max(lats), max(lons)] if lats else None,
+        "available": sum(1 for b in bikes if not b.get("is_disabled") and not b.get("is_reserved")),
+        "stationsWithVehicleWithin300m": sum(1 for x in near if x["n300"]), "stationsWithVehicleWithin500m": sum(1 for x in near if x["n500"]),
+        "top": near[:15], "fieldsSample": sorted(bikes[0].keys()) if bikes else []}
+except Exception as e:
+    g["dott_riyadh_live"] = {"error": str(e)[:300]}
 out["gbfs"] = g
 try:
-    st, body = get("https://rcrc.opendatasoft.com/api/explore/v2.1/catalog/datasets/metro-stations-in-riyadh-by-metro-line-and-station-type-2024/exports/json", timeout=60)
-    rc = json.loads(body); out["rcrcStations"] = {"count": len(rc), "sample": rc[:2], "fields": sorted(rc[0].keys()) if rc else []}
+    st, body = get("https://rcrc.opendatasoft.com/api/explore/v2.1/catalog/datasets?where=search(%22metro%22)&limit=20&select=dataset_id", timeout=60)
+    rc = json.loads(body); out["rcrcStations"] = {"catalog": rc}
     json.dump(rc, open(sys.argv[1].replace(".json", "-rcrc-stations.json"), "w"), ensure_ascii=False, indent=1)
 except Exception as e:
     out["rcrcStations"] = {"error": str(e)[:200]}
@@ -96,4 +124,6 @@ json.dump(out, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
 print(json.dumps({k: v for k, v in out.items() if k not in ("perStation", "micromobilityOSM", "gbfs")}, ensure_ascii=False))
 print("micromobility OSM:", out["micromobilityOSM"]["total"])
 for k, v in g.items(): print(k, json.dumps(v, ensure_ascii=False)[:300])
-print("rcrc:", json.dumps(out["rcrcStations"], ensure_ascii=False)[:600])
+print("rcrc:", json.dumps(out["rcrcStations"], ensure_ascii=False)[:900])
+print("dott live:", json.dumps(g.get("dott_riyadh_live"), ensure_ascii=False)[:2500])
+print("saudi catalog:", json.dumps(g.get("mobilitydata_catalog", {}).get("saudi"), ensure_ascii=False)[:1500])
