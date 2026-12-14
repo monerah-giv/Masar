@@ -27,9 +27,17 @@ q = f"""[out:json][timeout:120];
 );
 out center tags;"""
 els = []
-for ep in ("https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
+import os
+if os.environ.get("OSM_GEOJSON") and os.path.exists(os.environ["OSM_GEOJSON"]):
+    gjf = json.load(open(os.environ["OSM_GEOJSON"]))
+    for f in gjf["features"]:
+        geom = f["geometry"]; c = geom["coordinates"]
+        while isinstance(c[0], list): c = c[0]
+        els.append({"lat": c[1], "lon": c[0], "tags": f.get("properties", {})})
+    out["osmSource"] = {"file": "geofabrik gcc-states", "features": len(els)}
+for ep in ([] if els else ("https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter",
            "https://maps.mail.ru/osm/tools/overpass/api/interpreter", "https://overpass-api.de/api/interpreter",
-           "https://overpass.kumi.systems/api/interpreter"):
+           "https://overpass.kumi.systems/api/interpreter")):
     try:
         time.sleep(3)
         st, body = get(ep, urllib.parse.urlencode({"data": q}).encode())
@@ -90,8 +98,9 @@ except Exception as e:
     g["mobilitydata_catalog"] = {"error": str(e)[:200]}
 def gj(url):
     st, body = get(url, timeout=60); return json.loads(body)
-try:
-    disc = gj("https://gbfs.api.ridedott.com/public/v2/riyadh/gbfs.json")
+for sysid in ("riyadh", "sbf", "stc-city"):
+  try:
+    disc = gj(f"https://gbfs.api.ridedott.com/public/v2/{sysid}/gbfs.json")
     feeds = {f["name"]: f["url"] for f in next(iter(disc["data"].values()))["feeds"]}
     info = gj(feeds["system_information"])["data"] if "system_information" in feeds else {}
     vt = gj(feeds["vehicle_types"])["data"]["vehicle_types"] if "vehicle_types" in feeds else []
@@ -105,14 +114,14 @@ try:
                      "kinds300": sorted({types.get(b.get("vehicle_type_id"), "?") for b in c300})})
     near.sort(key=lambda x: -x["n500"])
     lats = [b["lat"] for b in bikes if "lat" in b]; lons = [b["lon"] for b in bikes if "lon" in b]
-    g["dott_riyadh_live"] = {"feeds": sorted(feeds), "system": {k: info.get(k) for k in ("name", "operator", "system_id", "timezone", "license_url", "language")},
+    g[f"dott_{sysid}_live"] = {"feeds": sorted(feeds), "system": {k: info.get(k) for k in ("name", "operator", "system_id", "timezone", "license_url", "language")},
         "vehicleTypes": types, "vehicles": len(bikes), "ttl": fb.get("ttl"), "last_updated": fb.get("last_updated"),
         "extent": [min(lats), min(lons), max(lats), max(lons)] if lats else None,
         "available": sum(1 for b in bikes if not b.get("is_disabled") and not b.get("is_reserved")),
         "stationsWithVehicleWithin300m": sum(1 for x in near if x["n300"]), "stationsWithVehicleWithin500m": sum(1 for x in near if x["n500"]),
         "top": near[:15], "fieldsSample": sorted(bikes[0].keys()) if bikes else []}
-except Exception as e:
-    g["dott_riyadh_live"] = {"error": str(e)[:300]}
+  except Exception as e:
+    g[f"dott_{sysid}_live"] = {"error": str(e)[:300]}
 out["gbfs"] = g
 try:
     st, body = get("https://rcrc.opendatasoft.com/api/explore/v2.1/catalog/datasets?where=search(%22metro%22)&limit=20&select=dataset_id", timeout=60)
@@ -125,5 +134,6 @@ print(json.dumps({k: v for k, v in out.items() if k not in ("perStation", "micro
 print("micromobility OSM:", out["micromobilityOSM"]["total"])
 for k, v in g.items(): print(k, json.dumps(v, ensure_ascii=False)[:300])
 print("rcrc:", json.dumps(out["rcrcStations"], ensure_ascii=False)[:900])
-print("dott live:", json.dumps(g.get("dott_riyadh_live"), ensure_ascii=False)[:2500])
+for k in ("riyadh", "sbf", "stc-city"):
+    d = g.get(f"dott_{k}_live", {}); print("dott", k, json.dumps({x: d.get(x) for x in ("vehicles", "available", "extent", "stationsWithVehicleWithin300m", "stationsWithVehicleWithin500m", "error")}, ensure_ascii=False), [t for t in d.get("top", []) if t["n500"]][:8])
 print("saudi catalog:", json.dumps(g.get("mobilitydata_catalog", {}).get("saudi"), ensure_ascii=False)[:1500])

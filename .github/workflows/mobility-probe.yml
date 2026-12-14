@@ -13,12 +13,22 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
         with:
           persist-credentials: false
+      - name: OpenStreetMap extract (Geofabrik GCC states)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y osmium-tool >/dev/null
+          curl -sSfL -o "$RUNNER_TEMP/gcc.pbf" https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf
+          osmium extract -b 46.51,24.52,46.93,24.99 "$RUNNER_TEMP/gcc.pbf" -o "$RUNNER_TEMP/riyadh.pbf" --overwrite
+          osmium tags-filter "$RUNNER_TEMP/riyadh.pbf" n/highway=bus_stop n/public_transport=platform,stop_position nwr/amenity=bicycle_rental,kick-scooter_rental,kick-scooter_parking,mobility_hub -o "$RUNNER_TEMP/f.pbf" --overwrite
+          osmium export "$RUNNER_TEMP/f.pbf" -f geojson -o "$RUNNER_TEMP/osm.geojson" --overwrite
+          osmium fileinfo -e "$RUNNER_TEMP/riyadh.pbf" | grep -E "Number of nodes|Last timestamp|Timestamp" | head -5
       - name: Probe
+        env:
+          OSM_GEOJSON: ${{ runner.temp }}/osm.geojson
         run: python3 tools/probe/mobility_probe.py "$RUNNER_TEMP/probe.json" | tee "$RUNNER_TEMP/summary.txt"
       - name: Publish to probe-results
         run: |
