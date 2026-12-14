@@ -96,6 +96,7 @@ for s in S:
                 "count800": sum(1 for m, _ in d if m <= 800),
                 "nearest": [{"m": m, "walkMin": round(m * 1.25 / 80, 1), "name": x["name"], "ref": x["ref"], "shelter": x["shelter"]} for m, x in near]})
 out["nearestBucket"] = buckets
+out["busStopsAll"] = [{"lat": round(x["p"][0], 6), "lng": round(x["p"][1], 6), "name": x["name"], "ref": x["ref"], "shelter": x["shelter"]} for x in bus]
 out["perStation"] = per
 
 g = {}
@@ -136,7 +137,7 @@ for sysid in ("riyadh", "sbf", "stc-city"):
         "extent": [min(lats), min(lons), max(lats), max(lons)] if lats else None,
         "available": sum(1 for b in bikes if not b.get("is_disabled") and not b.get("is_reserved")),
         "stationsWithVehicleWithin300m": sum(1 for x in near if x["n300"]), "stationsWithVehicleWithin500m": sum(1 for x in near if x["n500"]),
-        "top": near[:15], "fieldsSample": sorted(bikes[0].keys()) if bikes else []}
+        "top": near[:15], "positions": [{"lat": b["lat"], "lng": b["lon"], "type": b.get("vehicle_type_id"), "range": b.get("current_range_meters")} for b in bikes if "lat" in b], "fieldsSample": sorted(bikes[0].keys()) if bikes else []}
   except Exception as e:
     g[f"dott_{sysid}_live"] = {"error": str(e)[:300]}
 out["gbfs"] = g
