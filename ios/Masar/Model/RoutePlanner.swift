@@ -120,7 +120,7 @@ struct RoutePlanner {
         }
     }
 
-    private enum Item { case node(Node), arrive(Node) }
+    private enum Item { case node(Node), arrive(Node), arriveDirect(Node) }
     private struct Entry: Comparable {
         let score: Double, seq: Int, item: Item, cost: Cost
         static func < (a: Entry, b: Entry) -> Bool { (a.score, a.seq) < (b.score, b.seq) }
@@ -141,15 +141,21 @@ struct RoutePlanner {
 
         func push(_ item: Item, _ c: Cost) { seq += 1; heap.push(Entry(score: score(c), seq: seq, item: item, cost: c)) }
 
+        // Boarding includes the initial wait, so a ride is never favoured over simply walking
+        // to the destination station; walking straight to it is offered as its own arrival.
+        let wait = network.params.initialWaitMin
         for (id, walk) in sources {
             for line in network.linesAt[id] ?? [] {
-                let n = Node(station: id, line: line), c = Cost(time: walk, transfers: 0)
+                let n = Node(station: id, line: line), c = Cost(time: walk + wait, transfers: 0)
                 if score(c) < best[n, default: .infinity] { best[n] = score(c); push(.node(n), c) }
+                if let walkOut = sinks[id] { push(.arriveDirect(n), Cost(time: walk + walkOut, transfers: 0)) }
             }
         }
 
         while let e = heap.pop() {
             switch e.item {
+            case .arriveDirect(let n):
+                return [n]
             case .arrive(let n):
                 var path = [n], key = n
                 while let p = prev[key] { path.append(p); key = p }
