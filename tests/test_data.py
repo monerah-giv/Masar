@@ -37,8 +37,21 @@ class NetworkTests(unittest.TestCase):
 
     def test_coordinates_are_inside_riyadh(self):
         for s in self.net["stations"]:
-            self.assertIn(s.get("geo"), {"est", "ref", "official"}, s["id"])
+            self.assertIn(s.get("geo"), {"est", "ref", "official", "osm"}, s["id"])
             self.assertTrue(24.3 < s["lat"] < 25.2 and 46.3 < s["lng"] < 47.2, s["id"])
+
+    def test_station_positions_follow_each_line(self):
+        """Straight-line hops add up to 80–100% of each line's track length, and no hop is implausible."""
+        import math
+        pos = {s["id"]: (s["lat"], s["lng"]) for s in self.net["stations"]}
+        def km(a, b):
+            (la1, lo1), (la2, lo2) = pos[a], pos[b]
+            x = math.radians(lo2 - lo1) * math.cos(math.radians((la1 + la2) / 2))
+            return 6371 * math.hypot(x, math.radians(la2 - la1))
+        for line in self.net["lines"]:
+            hops = [km(a, b) for a, b in zip(line["stations"], line["stations"][1:])]
+            self.assertTrue(0.8 <= sum(hops) / line["lengthKm"] <= 1.0, (line["id"], round(sum(hops), 1)))
+            self.assertTrue(all(0.3 < h < 10 for h in hops), (line["id"], [round(h, 2) for h in hops]))
 
     def test_line_colours_are_hex(self):
         for line in self.net["lines"]:
