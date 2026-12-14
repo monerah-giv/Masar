@@ -45,6 +45,23 @@ for ep in ([] if els else ("https://overpass-api.de/api/interpreter", "https://o
     except Exception as e:
         out.setdefault("overpassErrors", []).append(f"{ep}: {e}")
 
+if not els:
+    # Fallback: the main OSM API, one small box (about 900 m around) per station, one request a second.
+    got, errs = {}, []
+    want = lambda t: t.get("highway") == "bus_stop" or (t.get("public_transport") in ("platform", "stop_position") and t.get("bus") == "yes") \
+        or t.get("amenity") in ("bicycle_rental", "kick-scooter_rental", "kick-scooter_parking", "mobility_hub")
+    for s in S:
+        d = 0.0085
+        url = f"https://api.openstreetmap.org/api/0.6/map.json?bbox={s['lng']-d:.5f},{s['lat']-d:.5f},{s['lng']+d:.5f},{s['lat']+d:.5f}"
+        try:
+            st, body = get(url, timeout=60)
+            for e in json.loads(body).get("elements", []):
+                if e.get("type") == "node" and want(e.get("tags", {})): got[e["id"]] = e
+        except Exception as ex:
+            errs.append(f"{s['id']}: {str(ex)[:80]}")
+        time.sleep(1)
+    els = list(got.values()); out["osmSource"] = {"file": "api.openstreetmap.org per-station boxes", "nodes": len(els), "errors": errs[:5], "errorCount": len(errs)}
+
 def pos(e): return (e["lat"], e["lon"]) if "lat" in e else (e["center"]["lat"], e["center"]["lon"])
 def dist(a, b):
     R = 6371000; p1, p2 = math.radians(a[0]), math.radians(b[0]); dp = p2 - p1; dl = math.radians(b[1] - a[1])
@@ -130,7 +147,8 @@ try:
 except Exception as e:
     out["rcrcStations"] = {"error": str(e)[:200]}
 json.dump(out, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)
-print(json.dumps({k: v for k, v in out.items() if k not in ("perStation", "micromobilityOSM", "gbfs")}, ensure_ascii=False))
+print(json.dumps({k: v for k, v in out.items() if k not in ("perStation", "micromobilityOSM", "gbfs", "overpassErrors")}, ensure_ascii=False))
+print("per-station sample:", json.dumps([x for x in out["perStation"] if x["nearest"]][:6], ensure_ascii=False)[:1500])
 print("micromobility OSM:", out["micromobilityOSM"]["total"])
 for k, v in g.items(): print(k, json.dumps(v, ensure_ascii=False)[:300])
 print("rcrc:", json.dumps(out["rcrcStations"], ensure_ascii=False)[:900])

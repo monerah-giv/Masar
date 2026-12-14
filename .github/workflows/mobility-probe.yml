@@ -19,9 +19,10 @@ jobs:
         with:
           persist-credentials: false
       - name: OpenStreetMap extract (Geofabrik GCC states)
+        continue-on-error: true
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y osmium-tool >/dev/null
-          curl -sSfL -o "$RUNNER_TEMP/gcc.pbf" https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf
+          curl -sSfL --retry 3 -o "$RUNNER_TEMP/gcc.pbf" https://download.geofabrik.de/asia/gcc-states-latest.osm.pbf || { echo "::warning::Geofabrik unreachable"; exit 0; }
           osmium extract -b 46.51,24.52,46.93,24.99 "$RUNNER_TEMP/gcc.pbf" -o "$RUNNER_TEMP/riyadh.pbf" --overwrite
           osmium tags-filter "$RUNNER_TEMP/riyadh.pbf" n/highway=bus_stop n/public_transport=platform,stop_position nwr/amenity=bicycle_rental,kick-scooter_rental,kick-scooter_parking,mobility_hub -o "$RUNNER_TEMP/f.pbf" --overwrite
           osmium export "$RUNNER_TEMP/f.pbf" -f geojson -o "$RUNNER_TEMP/osm.geojson" --overwrite
