@@ -72,6 +72,8 @@ for e in els:
     t = e.get("tags", {}); key = (round(pos(e)[0], 5), round(pos(e)[1], 5))
     if t.get("amenity") in ("bicycle_rental", "kick-scooter_rental", "kick-scooter_parking", "mobility_hub"):
         micro.append({"p": pos(e), "kind": t.get("amenity"), "name": t.get("name") or t.get("name:ar") or t.get("operator") or "", "operator": t.get("operator", "")})
+    elif not (t.get("highway") == "bus_stop" or t.get("bus") == "yes") or t.get("railway") or t.get("subway") == "yes" or t.get("train") == "yes" or t.get("light_rail") == "yes":
+        continue
     elif key not in seen:
         seen.add(key)
         bus.append({"p": pos(e), "name": t.get("name:ar") or t.get("name") or t.get("name:en") or "", "ref": t.get("ref", ""),
@@ -96,7 +98,7 @@ for s in S:
                 "count800": sum(1 for m, _ in d if m <= 800),
                 "nearest": [{"m": m, "walkMin": round(m * 1.25 / 80, 1), "name": x["name"], "ref": x["ref"], "shelter": x["shelter"]} for m, x in near]})
 out["nearestBucket"] = buckets
-out["busStopsAll"] = [{"lat": round(x["p"][0], 6), "lng": round(x["p"][1], 6), "name": x["name"], "ref": x["ref"], "shelter": x["shelter"]} for x in bus]
+out["busStopsAll"] = [{"lat": round(x["p"][0], 6), "lng": round(x["p"][1], 6), "name": x["name"], "ref": x["ref"], "shelter": x["shelter"], "network": x["network"] or x["operator"]} for x in bus]
 out["perStation"] = per
 
 g = {}
