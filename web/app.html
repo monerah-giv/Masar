@@ -581,11 +581,15 @@ function search(sources, sinks, mode){
   const sc = (tm, x) => mode === "few" ? x*10000 + tm : tm + x*0.001;
   const best = new Map(), prev = new Map(), done = new Set(), h = [];
   for(const id in sources) if(own(sources, id)) for(const l of at[id] || []){
-    const k = id+"@"+l, tm = sources[id], s0 = sc(tm, 0);
+    /* boarding includes the initial wait, so a ride is never favoured over simply walking to the destination station */
+    const k = id+"@"+l, tm = sources[id] + WAIT0, s0 = sc(tm, 0);
     if(s0 < (best.has(k) ? best.get(k) : Infinity)){ best.set(k, s0); hpush(h, {s: s0, k, t: tm, x: 0}); }
+    /* the destination station is itself within walking reach: walking there needs no wait */
+    if(own(sinks, id)){ const tw = sources[id] + sinks[id]; hpush(h, {s: sc(tw, 0), k, t: tw, x: 0, arrive: true, direct: true}); }
   }
   let e;
   while((e = hpop(h))){
+    if(e.arrive && e.direct) return [e.k];
     if(e.arrive){ const path = [e.k]; let k = e.k; while(prev.has(k)){ k = prev.get(k); path.push(k); } return path.reverse(); }
     if(done.has(e.k)) continue;
     done.add(e.k);

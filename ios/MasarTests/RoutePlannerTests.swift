@@ -116,6 +116,17 @@ final class RoutePlannerTests: XCTestCase {
         XCTAssertNil(trip.journey)
     }
 
+    func testWalkingToTheDestinationStationNeedsNoWait() throws {
+        // Found by the web engine's randomized check: the destination station is 1.4 km away and a
+        // closer station is one stop from it. Riding saves walking but costs the 3-minute wait.
+        let here = CLLocation(latitude: 24.65162, longitude: 46.72857)
+        for pref in RoutePreference.allCases {
+            let trip = try XCTUnwrap(planner.plan(fromLocation: here, to: "mewa", preference: pref))
+            let walkThere = try XCTUnwrap(network.nearest(to: here, count: 4).first { $0.id == "mewa" }).walkMinutes
+            XCTAssertLessThanOrEqual(trip.totalMinutes, walkThere + 0.001, "\(pref)")
+        }
+    }
+
     func testDoorTripToTheNearestStationIsWalkOnly() throws {
         let here = CLLocation(latitude: 24.6290, longitude: 46.7165)
         let trip = try XCTUnwrap(planner.plan(fromLocation: here, to: "qasrhokm", preference: .fastest))
