@@ -26,6 +26,8 @@ jobs:
           osmium extract -b 46.51,24.52,46.93,24.99 "$RUNNER_TEMP/gcc.pbf" -o "$RUNNER_TEMP/riyadh.pbf" --overwrite
           osmium tags-filter "$RUNNER_TEMP/riyadh.pbf" n/highway=bus_stop n/public_transport=platform,stop_position nwr/amenity=bicycle_rental,kick-scooter_rental,kick-scooter_parking,mobility_hub -o "$RUNNER_TEMP/f.pbf" --overwrite
           osmium export "$RUNNER_TEMP/f.pbf" -f geojson -o "$RUNNER_TEMP/osm.geojson" --overwrite
+          osmium tags-filter "$RUNNER_TEMP/riyadh.pbf" nwr/railway=station,halt,subway_entrance,stop nwr/public_transport=station nwr/station=subway -o "$RUNNER_TEMP/m.pbf" --overwrite
+          osmium export "$RUNNER_TEMP/m.pbf" -f geojson -o "$RUNNER_TEMP/probe-metro-osm.json" --overwrite
           osmium fileinfo -e "$RUNNER_TEMP/riyadh.pbf" | grep -E "Number of nodes|Last timestamp|Timestamp" | head -5
       - name: Probe
         env:
