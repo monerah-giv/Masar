@@ -1,0 +1,7501 @@
+{
+ "generated": "2026-12-14T14:40:58Z",
+ "bbox": [
+  24.530092999999997,
+  46.513602,
+  24.991056,
+  46.890699
+ ],
+ "stations": 83,
+ "stationGeo": {
+  "osm": 83
+ },
+ "osmSource": {
+  "file": "geofabrik gcc-states",
+  "features": 766
+ },
+ "busStops": {
+  "total": 596,
+  "named": 348,
+  "withNetworkOrOperator": 31,
+  "networks": [
+   "730, 380",
+   "Electric Bus Line",
+   "Riyadh Bus",
+   "النقل العام لمدينة الرياض",
+   "٩٤٧"
+  ]
+ },
+ "micromobilityOSM": {
+  "total": 0,
+  "items": []
+ },
+ "nearestBucket": {
+  "0-200": 22,
+  "200-400": 10,
+  "400-800": 11,
+  "none<=800": 40
+ },
+ "busStopsAll": [
+  {
+   "lat": 24.712036,
+   "lng": 46.697553,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.676576,
+   "lng": 46.901911,
+   "name": "#2",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.67625,
+   "lng": 46.903883,
+   "name": "#3",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.75396,
+   "lng": 46.86693,
+   "name": "MC Bus Stop",
+   "ref": "",
+   "shelter": "",
+   "network": "Electric Bus Line"
+  },
+  {
+   "lat": 24.752696,
+   "lng": 46.859843,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.750386,
+   "lng": 46.859963,
+   "name": "Hospital Stop",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751199,
+   "lng": 46.860992,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.748135,
+   "lng": 46.858524,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.754207,
+   "lng": 46.857273,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.75625,
+   "lng": 46.85468,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.759343,
+   "lng": 46.856187,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.759141,
+   "lng": 46.859857,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.752617,
+   "lng": 46.859728,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751125,
+   "lng": 46.860844,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.754311,
+   "lng": 46.857187,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.756342,
+   "lng": 46.854801,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.759221,
+   "lng": 46.856282,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.759024,
+   "lng": 46.859938,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.76097,
+   "lng": 46.863385,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.761099,
+   "lng": 46.863304,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.762694,
+   "lng": 46.865859,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.762578,
+   "lng": 46.865926,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.764401,
+   "lng": 46.86867,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.764278,
+   "lng": 46.868731,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751743,
+   "lng": 46.870929,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751577,
+   "lng": 46.875004,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751482,
+   "lng": 46.876505,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751194,
+   "lng": 46.878076,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751765,
+   "lng": 46.880198,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751718,
+   "lng": 46.880604,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.752845,
+   "lng": 46.879817,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.75302,
+   "lng": 46.879999,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.754766,
+   "lng": 46.881479,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.75709,
+   "lng": 46.877362,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.757419,
+   "lng": 46.875685,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.755576,
+   "lng": 46.874482,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.75657,
+   "lng": 46.874638,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.70364,
+   "lng": 46.68086,
+   "name": "موسى بن نصير 407",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.723201,
+   "lng": 46.620406,
+   "name": "موقف حافلات كلية علوم الحاسب والمعلومات",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.595852,
+   "lng": 46.746652,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595873,
+   "lng": 46.746707,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595896,
+   "lng": 46.746758,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595916,
+   "lng": 46.746812,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595939,
+   "lng": 46.746868,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595966,
+   "lng": 46.746913,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595985,
+   "lng": 46.746967,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596008,
+   "lng": 46.747022,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596032,
+   "lng": 46.747074,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596077,
+   "lng": 46.747175,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596104,
+   "lng": 46.74723,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596124,
+   "lng": 46.747283,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596147,
+   "lng": 46.747333,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596171,
+   "lng": 46.747395,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596193,
+   "lng": 46.747446,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596217,
+   "lng": 46.747496,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596241,
+   "lng": 46.747554,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596267,
+   "lng": 46.747616,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596285,
+   "lng": 46.747669,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596358,
+   "lng": 46.74782,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595479,
+   "lng": 46.746847,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595504,
+   "lng": 46.746907,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595528,
+   "lng": 46.74696,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595548,
+   "lng": 46.747006,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595572,
+   "lng": 46.747061,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595596,
+   "lng": 46.747115,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595616,
+   "lng": 46.747164,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595641,
+   "lng": 46.747221,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595664,
+   "lng": 46.74727,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595708,
+   "lng": 46.747374,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595734,
+   "lng": 46.747432,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595755,
+   "lng": 46.747481,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595776,
+   "lng": 46.747534,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595825,
+   "lng": 46.747642,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595801,
+   "lng": 46.747592,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595846,
+   "lng": 46.747693,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595872,
+   "lng": 46.747754,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595897,
+   "lng": 46.747816,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595916,
+   "lng": 46.747863,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595937,
+   "lng": 46.747915,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595965,
+   "lng": 46.747977,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596141,
+   "lng": 46.748418,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596171,
+   "lng": 46.748473,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596195,
+   "lng": 46.748519,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596214,
+   "lng": 46.748564,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596229,
+   "lng": 46.74861,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596249,
+   "lng": 46.748671,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.734272,
+   "lng": 46.696396,
+   "name": "PSU Bus Stop",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.864781,
+   "lng": 46.592502,
+   "name": "yamamah university",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.632894,
+   "lng": 46.716177,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.641216,
+   "lng": 46.717723,
+   "name": "Olaya bound",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.59727,
+   "lng": 46.747114,
+   "name": "Riyadh Public Buses",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.657758,
+   "lng": 46.710498,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.64099,
+   "lng": 46.717757,
+   "name": "Sulaymaniyah bound",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.73122,
+   "lng": 46.786482,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.590556,
+   "lng": 46.622572,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.590476,
+   "lng": 46.623103,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.599454,
+   "lng": 46.616508,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.780473,
+   "lng": 46.741594,
+   "name": "Alhamra Bus Stop (Non Operational )",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.827047,
+   "lng": 46.726368,
+   "name": "سعيد بن زيد 01",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.827279,
+   "lng": 46.726882,
+   "name": "سعيد بن زيد 01",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.811799,
+   "lng": 46.719698,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.811499,
+   "lng": 46.720901,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.604288,
+   "lng": 46.624416,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.730305,
+   "lng": 46.639287,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.731629,
+   "lng": 46.638522,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.734344,
+   "lng": 46.634364,
+   "name": "المحمدية 501",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.734249,
+   "lng": 46.635309,
+   "name": "المحمدية 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.716815,
+   "lng": 46.612474,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751086,
+   "lng": 46.614067,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.628286,
+   "lng": 46.692384,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.62293,
+   "lng": 46.696103,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.654713,
+   "lng": 46.75425,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 18 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.641416,
+   "lng": 46.759804,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 19 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.642243,
+   "lng": 46.71726,
+   "name": "Al Batha",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.647855,
+   "lng": 46.691859,
+   "name": "Foreign Affairs",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.674768,
+   "lng": 46.684796,
+   "name": "Al Nasiriyah",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.67695,
+   "lng": 46.678543,
+   "name": "Takhaasusi",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.677032,
+   "lng": 46.67812,
+   "name": "Takhaasusi",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.819806,
+   "lng": 46.694972,
+   "name": "الثمامة",
+   "ref": "411",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.820864,
+   "lng": 46.729577,
+   "name": "سعيد بن زيد 02",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.820138,
+   "lng": 46.730425,
+   "name": "سعيد بن زيد",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.818221,
+   "lng": 46.689208,
+   "name": "الثمامة",
+   "ref": "310",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.816575,
+   "lng": 46.684377,
+   "name": "الثمامة",
+   "ref": "409",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.81617,
+   "lng": 46.684275,
+   "name": "الثمامة",
+   "ref": "309",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.813911,
+   "lng": 46.678936,
+   "name": "الثمامة",
+   "ref": "308",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.814004,
+   "lng": 46.678195,
+   "name": "الثمامة",
+   "ref": "408",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.811566,
+   "lng": 46.673364,
+   "name": "الثمامة",
+   "ref": "307",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.811689,
+   "lng": 46.672695,
+   "name": "الثمامة",
+   "ref": "407",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.809344,
+   "lng": 46.668106,
+   "name": "الثمامة",
+   "ref": "306",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.809067,
+   "lng": 46.666479,
+   "name": "الثمامة",
+   "ref": "406",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.806507,
+   "lng": 46.661375,
+   "name": "الثمامة",
+   "ref": "305",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.806594,
+   "lng": 46.660648,
+   "name": "الثمامة",
+   "ref": "405",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.803664,
+   "lng": 46.655915,
+   "name": "الثمامة",
+   "ref": "304",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.804337,
+   "lng": 46.655005,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.818846,
+   "lng": 46.701734,
+   "name": "الثمامة 312",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.81954,
+   "lng": 46.704694,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.810919,
+   "lng": 46.735094,
+   "name": "سعيد بن زيد 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.809912,
+   "lng": 46.735007,
+   "name": "سعيد بن زيد 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.804173,
+   "lng": 46.738483,
+   "name": "سعيد بن زيد 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.803631,
+   "lng": 46.738273,
+   "name": "سعيد بن زيد 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.799176,
+   "lng": 46.740966,
+   "name": "خالجد بن الوليد 01",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.798728,
+   "lng": 46.740775,
+   "name": "خالجد بن الوليد 01",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.796139,
+   "lng": 46.742493,
+   "name": "خالجد بن الوليد 02",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.795914,
+   "lng": 46.742177,
+   "name": "خالجد بن الوليد 02",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.793942,
+   "lng": 46.7436,
+   "name": "خالجد بن الوليد 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.793354,
+   "lng": 46.743464,
+   "name": "خالجد بن الوليد 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.789383,
+   "lng": 46.74593,
+   "name": "خالجد بن الوليد 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.787639,
+   "lng": 46.746335,
+   "name": "خالجد بن الوليد 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.782305,
+   "lng": 46.748986,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.781361,
+   "lng": 46.750027,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.777884,
+   "lng": 46.75182,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.7778,
+   "lng": 46.751285,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.773634,
+   "lng": 46.754923,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.77346,
+   "lng": 46.754454,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.785372,
+   "lng": 46.753049,
+   "name": "الحمراء 03",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.786991,
+   "lng": 46.755675,
+   "name": "الحمراء 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.788308,
+   "lng": 46.758752,
+   "name": "الحمراء 05",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.787902,
+   "lng": 46.759109,
+   "name": "الحمراء 05",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.797534,
+   "lng": 46.780514,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.795318,
+   "lng": 46.775366,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.793048,
+   "lng": 46.770117,
+   "name": "اشبيلية 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.793014,
+   "lng": 46.771191,
+   "name": "اشبيلية 04",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.789728,
+   "lng": 46.647763,
+   "name": "الثمامة 402",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.769515,
+   "lng": 46.758226,
+   "name": "",
+   "ref": "Khalid Bin Al Walid Road",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.79448,
+   "lng": 46.631739,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.814254,
+   "lng": 46.68991,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.65198,
+   "lng": 46.689111,
+   "name": "An-Namunthajiyah 503",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.631743,
+   "lng": 46.710721,
+   "name": "الديره 605",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.712093,
+   "lng": 46.675917,
+   "name": "Olaya 212",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.706429,
+   "lng": 46.664266,
+   "name": "Takhassusi 111",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.680889,
+   "lng": 46.677196,
+   "name": "Takhassusi 116",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.680325,
+   "lng": 46.701398,
+   "name": "Al-Olaya 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.683711,
+   "lng": 46.690399,
+   "name": "Olaya 218",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.693652,
+   "lng": 46.670794,
+   "name": "Takhassusi 114",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.689011,
+   "lng": 46.687625,
+   "name": "Olaya 217",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.687282,
+   "lng": 46.674021,
+   "name": "Takhassusi 115",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.667084,
+   "lng": 46.681766,
+   "name": "Takhassusi 120",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.580793,
+   "lng": 46.539381,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.832946,
+   "lng": 46.675708,
+   "name": "أنس بن مالك",
+   "ref": "412",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.76278,
+   "lng": 46.762831,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 02 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.762007,
+   "lng": 46.763394,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 02 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.757574,
+   "lng": 46.766691,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 03 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.757307,
+   "lng": 46.766885,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 03 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.751391,
+   "lng": 46.771278,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 04",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.740944,
+   "lng": 46.779053,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 05 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.73935,
+   "lng": 46.780232,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 05 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.733832,
+   "lng": 46.784339,
+   "name": "",
+   "ref": "Khaled Bin Al Walid 06",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.724316,
+   "lng": 46.786023,
+   "name": "",
+   "ref": "Imam Shafiee 07",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.716829,
+   "lng": 46.791568,
+   "name": "",
+   "ref": "Imam Shafiee 08",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.708424,
+   "lng": 46.797783,
+   "name": "",
+   "ref": "Imam Shafiee 09",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.702458,
+   "lng": 46.802446,
+   "name": "",
+   "ref": "Imam Shafiee 10 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.701273,
+   "lng": 46.803265,
+   "name": "",
+   "ref": "Imam Shafiee 10 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.695361,
+   "lng": 46.807659,
+   "name": "",
+   "ref": "Imam Shafiee 11",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.786982,
+   "lng": 46.660694,
+   "name": "",
+   "ref": "Ar-Rabi 509",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.632584,
+   "lng": 46.762411,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 20 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.633969,
+   "lng": 46.762023,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 20 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.640016,
+   "lng": 46.760199,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 19 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.653625,
+   "lng": 46.754786,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 18 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.663462,
+   "lng": 46.749686,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 17 A",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.664758,
+   "lng": 46.749002,
+   "name": "",
+   "ref": "Ali Ibn Abi Talib 17 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.660901,
+   "lng": 46.741284,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 16",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.662561,
+   "lng": 46.733828,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 15",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.667117,
+   "lng": 46.730643,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 14",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.673047,
+   "lng": 46.727741,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 13",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.68125,
+   "lng": 46.725899,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 12",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.684357,
+   "lng": 46.725152,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 11",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.692449,
+   "lng": 46.723302,
+   "name": "",
+   "ref": "Salahuddin Al Ayubi 10 B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.706968,
+   "lng": 46.716138,
+   "name": "King Abdulaziz 09",
+   "ref": "King Abdulaziz 09",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.709194,
+   "lng": 46.709049,
+   "name": "King Abdulaziz 08",
+   "ref": "08B",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.715447,
+   "lng": 46.696815,
+   "name": "",
+   "ref": "King Abdulaziz 07",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.729663,
+   "lng": 46.688739,
+   "name": "",
+   "ref": "King Abdulaziz 06",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.7796,
+   "lng": 46.663534,
+   "name": "",
+   "ref": "King Abdulaziz 03",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.623667,
+   "lng": 46.755029,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.60983,
+   "lng": 46.726187,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.674785,
+   "lng": 46.703933,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.781452,
+   "lng": 46.79492,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.740987,
+   "lng": 46.647736,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.724763,
+   "lng": 46.653379,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.83263,
+   "lng": 46.676431,
+   "name": "أنس بن مالك",
+   "ref": "312",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.827717,
+   "lng": 46.663428,
+   "name": "أنس بن مالك",
+   "ref": "410",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.827417,
+   "lng": 46.663958,
+   "name": "أنس بن مالك",
+   "ref": "310",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596649,
+   "lng": 46.735702,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596711,
+   "lng": 46.735793,
+   "name": "Al Batha 210",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.6023,
+   "lng": 46.732883,
+   "name": "Al Batha 208",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.602268,
+   "lng": 46.732799,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.608696,
+   "lng": 46.729749,
+   "name": "Al Batha 207",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.608686,
+   "lng": 46.729692,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.616958,
+   "lng": 46.725828,
+   "name": "Al Batha 206",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.616949,
+   "lng": 46.725794,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.625542,
+   "lng": 46.720996,
+   "name": "Al Batha 205",
+   "ref": "205",
+   "shelter": "yes",
+   "network": "Riyadh Bus"
+  },
+  {
+   "lat": 24.625488,
+   "lng": 46.720954,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.627643,
+   "lng": 46.719216,
+   "name": "Al Batha 204",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.627595,
+   "lng": 46.719137,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.632161,
+   "lng": 46.716587,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.632168,
+   "lng": 46.716487,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.634741,
+   "lng": 46.717213,
+   "name": "Al Batha 202",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.634757,
+   "lng": 46.717177,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.643841,
+   "lng": 46.716473,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.643857,
+   "lng": 46.716532,
+   "name": "Al Batha 201",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.652315,
+   "lng": 46.712902,
+   "name": "Al-Muraba 610",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.652299,
+   "lng": 46.712869,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.651287,
+   "lng": 46.698382,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.651391,
+   "lng": 46.69837,
+   "name": "Al Washm 401",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.652172,
+   "lng": 46.68939,
+   "name": "An-Namuthajiyah 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.65215,
+   "lng": 46.689309,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.656428,
+   "lng": 46.687292,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.656408,
+   "lng": 46.687204,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.659536,
+   "lng": 46.682637,
+   "name": "King Saus 301",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.659482,
+   "lng": 46.682695,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.654887,
+   "lng": 46.676146,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.654928,
+   "lng": 46.676111,
+   "name": "An-Nasiriyah 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.651992,
+   "lng": 46.671849,
+   "name": "An-Nasiriyah 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.652053,
+   "lng": 46.669547,
+   "name": "Ash-Sharafiya 604",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.654719,
+   "lng": 46.670655,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.654694,
+   "lng": 46.670679,
+   "name": "Ash-Sharafiyah 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.655931,
+   "lng": 46.672726,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.6559,
+   "lng": 46.672748,
+   "name": "Ash-Sharafiyah 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.657598,
+   "lng": 46.674726,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.657572,
+   "lng": 46.67476,
+   "name": "Ash-Sharafiyah 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.66109,
+   "lng": 46.67234,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.661147,
+   "lng": 46.67238,
+   "name": "King Khalid 206",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.66472,
+   "lng": 46.667642,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.664763,
+   "lng": 46.667693,
+   "name": "King Khalid 205",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.666681,
+   "lng": 46.665238,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.666726,
+   "lng": 46.66529,
+   "name": "King Khalid 204",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.670132,
+   "lng": 46.660843,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.670164,
+   "lng": 46.660879,
+   "name": "King Khalid 203",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.678939,
+   "lng": 46.655082,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.678957,
+   "lng": 46.65516,
+   "name": "Umm All Hamam 208",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.683077,
+   "lng": 46.65329,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.683094,
+   "lng": 46.653378,
+   "name": "Umm Al Hamam 207",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.685824,
+   "lng": 46.652089,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.685838,
+   "lng": 46.652144,
+   "name": "Umm Al Hamam 206",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.690139,
+   "lng": 46.650742,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.690142,
+   "lng": 46.650808,
+   "name": "Umm Al Hamam 205",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.693106,
+   "lng": 46.650289,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.693106,
+   "lng": 46.650338,
+   "name": "Umm Al Hamam 204",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.696067,
+   "lng": 46.649781,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.696071,
+   "lng": 46.649833,
+   "name": "Umm Al Hamam 203",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.698472,
+   "lng": 46.650712,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.698421,
+   "lng": 46.650768,
+   "name": "Umm Al Hamam 202",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.703494,
+   "lng": 46.651489,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.703584,
+   "lng": 46.651462,
+   "name": "Al Urubah 404",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.700192,
+   "lng": 46.64353,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.700236,
+   "lng": 46.643498,
+   "name": "Al Urubah 403",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.695816,
+   "lng": 46.633287,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.695869,
+   "lng": 46.633209,
+   "name": "Al Urubah 401",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.709755,
+   "lng": 46.620598,
+   "name": "KSU 503",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.709791,
+   "lng": 46.620646,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.754069,
+   "lng": 46.72666,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.754136,
+   "lng": 46.726683,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.752554,
+   "lng": 46.639543,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.751347,
+   "lng": 46.639721,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.747465,
+   "lng": 46.642146,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.744949,
+   "lng": 46.643059,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.742206,
+   "lng": 46.644923,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.741429,
+   "lng": 46.644797,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.741032,
+   "lng": 46.646495,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.647383,
+   "lng": 46.740899,
+   "name": "Ad Dar 402 bus stop",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.74857,
+   "lng": 46.570974,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.822571,
+   "lng": 46.767166,
+   "name": "محمد البرقي ٤٠٢",
+   "ref": "٤٠٢",
+   "shelter": "no",
+   "network": "٩٤٧"
+  },
+  {
+   "lat": 24.820588,
+   "lng": 46.763891,
+   "name": "راجية ١٠١",
+   "ref": "١٠١",
+   "shelter": "no",
+   "network": "٩٤٧"
+  },
+  {
+   "lat": 24.821179,
+   "lng": 46.763826,
+   "name": "محمد البرقي ٤٠١",
+   "ref": "٤٠١",
+   "shelter": "no",
+   "network": "٩٤٧"
+  },
+  {
+   "lat": 24.822342,
+   "lng": 46.767376,
+   "name": "محمد البرقي ٣٠٢",
+   "ref": "٣٠٢",
+   "shelter": "no",
+   "network": "٩٤٧"
+  },
+  {
+   "lat": 24.823882,
+   "lng": 46.655543,
+   "name": "انس بن مالك",
+   "ref": "309",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.688379,
+   "lng": 46.673718,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.67855,
+   "lng": 46.701786,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.689863,
+   "lng": 46.687905,
+   "name": "Al-Olaya 517",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.699929,
+   "lng": 46.691754,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.704069,
+   "lng": 46.681864,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.697556,
+   "lng": 46.686068,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.697249,
+   "lng": 46.685333,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.710975,
+   "lng": 46.676485,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.711256,
+   "lng": 46.676344,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.711513,
+   "lng": 46.670413,
+   "name": "محطة العروبة 408",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.710126,
+   "lng": 46.66715,
+   "name": "محطة العروبة 407",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.71712,
+   "lng": 46.659435,
+   "name": "التخصصي 209",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.710061,
+   "lng": 46.662973,
+   "name": "التخصصي 210",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.738306,
+   "lng": 46.666473,
+   "name": "محطة وققوف حافلات الملك فهد 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.740559,
+   "lng": 46.67097,
+   "name": "محطة وقوف حافلات الملك فهد 604",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.739167,
+   "lng": 46.668473,
+   "name": "الملك فهد 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.749796,
+   "lng": 46.667435,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.77687,
+   "lng": 46.617394,
+   "name": "محطة حطين ٥٠٢ | hittin’s station 502",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.702622,
+   "lng": 46.680704,
+   "name": "العليا 215",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.79194,
+   "lng": 46.657612,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "209",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.795421,
+   "lng": 46.65584,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "208",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.805775,
+   "lng": 46.650662,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "207",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.809001,
+   "lng": 46.649051,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "206",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.821047,
+   "lng": 46.642912,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "203",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.826605,
+   "lng": 46.640103,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "202",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.829831,
+   "lng": 46.638488,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "201",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.831175,
+   "lng": 46.637201,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "101",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.824587,
+   "lng": 46.640532,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "102",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.795881,
+   "lng": 46.655014,
+   "name": "طريق الملك عبدالعزيز",
+   "ref": "108",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.830372,
+   "lng": 46.669837,
+   "name": "أنس بن مالك",
+   "ref": "411",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.830381,
+   "lng": 46.670842,
+   "name": "أنس بن مالك",
+   "ref": "311",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.82414,
+   "lng": 46.654837,
+   "name": "انس بن مالك",
+   "ref": "409",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.821297,
+   "lng": 46.648119,
+   "name": "انس بن مالك",
+   "ref": "408",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.820864,
+   "lng": 46.648452,
+   "name": "انس بن مالك",
+   "ref": "308",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.829607,
+   "lng": 46.61671,
+   "name": "العليا",
+   "ref": "201",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.795757,
+   "lng": 46.650456,
+   "name": "الثمامة",
+   "ref": "403",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.79539,
+   "lng": 46.650684,
+   "name": "الثمامة",
+   "ref": "303",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.790694,
+   "lng": 46.648571,
+   "name": "الثمامة",
+   "ref": "302",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.789848,
+   "lng": 46.647826,
+   "name": "الثمامة",
+   "ref": "402",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.783442,
+   "lng": 46.645331,
+   "name": "الثمامة",
+   "ref": "301",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.784045,
+   "lng": 46.645198,
+   "name": "الثمامة",
+   "ref": "401",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.835545,
+   "lng": 46.750781,
+   "name": "المونسية",
+   "ref": "605",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.835578,
+   "lng": 46.751638,
+   "name": "المونسية",
+   "ref": "505",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.834241,
+   "lng": 46.747717,
+   "name": "المونسية",
+   "ref": "604",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.833959,
+   "lng": 46.747772,
+   "name": "المونسية",
+   "ref": "504",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.835155,
+   "lng": 46.753527,
+   "name": "القنا",
+   "ref": "101",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.835264,
+   "lng": 46.753819,
+   "name": "القنا",
+   "ref": "201",
+   "shelter": "yes",
+   "network": "النقل العام لمدينة الرياض"
+  },
+  {
+   "lat": 24.787111,
+   "lng": 46.662301,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.787017,
+   "lng": 46.661209,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.786565,
+   "lng": 46.661431,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596334,
+   "lng": 46.747774,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.596312,
+   "lng": 46.74773,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595959,
+   "lng": 46.636621,
+   "name": "المدينة المنورة 308",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.598857,
+   "lng": 46.641287,
+   "name": "المدينة المنورة 310",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.588465,
+   "lng": 46.638795,
+   "name": "ظهرة البديعة 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.586533,
+   "lng": 46.643095,
+   "name": "بديع الزمان الهمذاني 201",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597442,
+   "lng": 46.639042,
+   "name": "المدينة المنورة 309",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.59911,
+   "lng": 46.641143,
+   "name": "المدينة المنورة 410",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.594017,
+   "lng": 46.634764,
+   "name": "ظهرة البديعة 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.587061,
+   "lng": 46.640849,
+   "name": "الزهرة 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.590453,
+   "lng": 46.637309,
+   "name": "ظهرة البديعة 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.581226,
+   "lng": 46.646993,
+   "name": "بديع الزمان الهمذاني 203",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.583696,
+   "lng": 46.645162,
+   "name": "بديع الزمان الهمذاني 202",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.579227,
+   "lng": 46.648464,
+   "name": "بديع الزمان الهمذاني 204",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.573381,
+   "lng": 46.645557,
+   "name": "الزهرة 504",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.577417,
+   "lng": 46.649773,
+   "name": "بديع الزمان الهمذاني 205",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.574803,
+   "lng": 46.647884,
+   "name": "الزهرة 505",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.572139,
+   "lng": 46.643541,
+   "name": "الزهرة 503",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.560031,
+   "lng": 46.63734,
+   "name": "الدائري الغربي 107",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.570032,
+   "lng": 46.639537,
+   "name": "الزهرة 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.572474,
+   "lng": 46.643473,
+   "name": "الزهرة 603",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.57505,
+   "lng": 46.647665,
+   "name": "الزهرة 605",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.573739,
+   "lng": 46.645547,
+   "name": "الزهرة 604",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.58108,
+   "lng": 46.646749,
+   "name": "بديع الزمان الهمذاني 103",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.57701,
+   "lng": 46.649729,
+   "name": "بديع الزمان الهمذاني 105",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.583703,
+   "lng": 46.644804,
+   "name": "بديع الزمان الهمذاني 102",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.579333,
+   "lng": 46.647996,
+   "name": "بديع الزمان الهمذاني 104",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.586069,
+   "lng": 46.643093,
+   "name": "بديع الزمان الهمذاني101",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.593451,
+   "lng": 46.634737,
+   "name": "ظهرة البديعة 501",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.591182,
+   "lng": 46.63639,
+   "name": "ظهرة البديعة 502",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.587984,
+   "lng": 46.638754,
+   "name": "ظهرة البديعة 503",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.586823,
+   "lng": 46.641056,
+   "name": "الزهرة 501",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.595731,
+   "lng": 46.635639,
+   "name": "المدينة المنورة 408",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.597751,
+   "lng": 46.638894,
+   "name": "المدينة المنورة 409",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.601386,
+   "lng": 46.644888,
+   "name": "المدينة المنورة 411",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.604052,
+   "lng": 46.649272,
+   "name": "المدينة المنورة 412",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.604323,
+   "lng": 46.650249,
+   "name": "المدينة المنورة312",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.606054,
+   "lng": 46.653058,
+   "name": "المدينة المنورة 313",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.607474,
+   "lng": 46.654845,
+   "name": "المدينة المنورة 413",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.610357,
+   "lng": 46.66002,
+   "name": "المدينة المنورة 314",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.610506,
+   "lng": 46.659809,
+   "name": "المدينة المنورة 414",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.614685,
+   "lng": 46.675303,
+   "name": "البديعة 605",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.614732,
+   "lng": 46.675011,
+   "name": "البديعة 505",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.619071,
+   "lng": 46.677395,
+   "name": "البديعة 606",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.619036,
+   "lng": 46.677843,
+   "name": "البديعة 506",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.620929,
+   "lng": 46.681099,
+   "name": "البديعة 507",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.621292,
+   "lng": 46.681279,
+   "name": "البديعة 607",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.621966,
+   "lng": 46.682915,
+   "name": "البديعة 508",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.622689,
+   "lng": 46.6837,
+   "name": "البديعة 608",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.623632,
+   "lng": 46.685822,
+   "name": "البديعة 509",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.623993,
+   "lng": 46.68589,
+   "name": "البديعة 609",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.625967,
+   "lng": 46.689753,
+   "name": "البديعة 603",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.625922,
+   "lng": 46.690488,
+   "name": "البديعة 503",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.627212,
+   "lng": 46.693213,
+   "name": "الشميسي 503",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.627982,
+   "lng": 46.698616,
+   "name": "الشميسي504",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.630384,
+   "lng": 46.697574,
+   "name": "الشميسي 601",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.630909,
+   "lng": 46.703041,
+   "name": "الشميسي 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.634084,
+   "lng": 46.716516,
+   "name": "البطحاء 102",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.628675,
+   "lng": 46.703483,
+   "name": "الشميسي505",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.631434,
+   "lng": 46.710463,
+   "name": "الديره505",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.637608,
+   "lng": 46.715014,
+   "name": "الملك فيصل 209",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.642194,
+   "lng": 46.716969,
+   "name": "البطحاء101",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.640799,
+   "lng": 46.714834,
+   "name": "الملك فيصل 208",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.598247,
+   "lng": 46.659664,
+   "name": "طنجة 102",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.601773,
+   "lng": 46.657454,
+   "name": "طنجة 201",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.601889,
+   "lng": 46.656997,
+   "name": "طنجة 101",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.596771,
+   "lng": 46.662129,
+   "name": "سعد بن عتيق 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.596699,
+   "lng": 46.662566,
+   "name": "سعد بن عتيق 301",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.598205,
+   "lng": 46.660053,
+   "name": "طنجة 202",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.598634,
+   "lng": 46.666522,
+   "name": "عبدالملك بن هشام 101",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.598476,
+   "lng": 46.664905,
+   "name": "سعد بن عتيق 402",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597439,
+   "lng": 46.667409,
+   "name": "عبدالملك بن هشام 102",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.595414,
+   "lng": 46.669201,
+   "name": "عبدالملك بن هشام 203",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.594984,
+   "lng": 46.669193,
+   "name": "عبدالملك بن هشام 103",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597959,
+   "lng": 46.667354,
+   "name": "عبدالملك بن هشام 202",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.592151,
+   "lng": 46.671731,
+   "name": "عبدالملك بن هشام 204",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.591247,
+   "lng": 46.67196,
+   "name": "عبدالملك بن هشام 104",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.586605,
+   "lng": 46.666925,
+   "name": "السويدي العام 302",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.583893,
+   "lng": 46.662345,
+   "name": "السويدي العام 301",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.586827,
+   "lng": 46.666663,
+   "name": "السويدي العام 402",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.584034,
+   "lng": 46.662041,
+   "name": "السويدي العام 401",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.593246,
+   "lng": 46.649416,
+   "name": "عائشة بنت أبي بكر 208",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.586395,
+   "lng": 46.654504,
+   "name": "عائشة بنت أبي بكر 211",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.59763,
+   "lng": 46.646207,
+   "name": "عائشة بنت أبي بكر 206",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.591005,
+   "lng": 46.651049,
+   "name": "عائشة بنت أبي بكر 209",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.595326,
+   "lng": 46.647909,
+   "name": "عائشة بنت أبي بكر  207",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.60107,
+   "lng": 46.650261,
+   "name": "معاوية بن أبي سفيان 302",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.602767,
+   "lng": 46.653078,
+   "name": "معاوية بن أبي سفيان 303",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.599615,
+   "lng": 46.647906,
+   "name": "معاوية بن أبي سفيان 301",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.603481,
+   "lng": 46.653645,
+   "name": "معاوية بن أبي سفيان 403",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.599895,
+   "lng": 46.647816,
+   "name": "معاوية بن أبي سفيان 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.601693,
+   "lng": 46.650757,
+   "name": "معاوية بن أبي سفيان 402",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.761057,
+   "lng": 46.60087,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.755443,
+   "lng": 46.587664,
+   "name": "حطين 505",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.761171,
+   "lng": 46.599785,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.755923,
+   "lng": 46.587464,
+   "name": "حطين 605",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.592802,
+   "lng": 46.676774,
+   "name": "السويدي العام 303",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.593976,
+   "lng": 46.678236,
+   "name": "السويدي العام 404",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.59883,
+   "lng": 46.691048,
+   "name": "السويدي العام 407",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.594727,
+   "lng": 46.679918,
+   "name": "السويدي العام 304",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.592762,
+   "lng": 46.676242,
+   "name": "السويدي العام 403",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.598714,
+   "lng": 46.692054,
+   "name": "السويدي العام 307",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.596682,
+   "lng": 46.682661,
+   "name": "السويدي العام 405",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.596347,
+   "lng": 46.682564,
+   "name": "السويدي العام 305",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.598108,
+   "lng": 46.68524,
+   "name": "السويدي العام 406",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.608297,
+   "lng": 46.685525,
+   "name": "سلطانة 501",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597896,
+   "lng": 46.68537,
+   "name": "السويدي العام 306",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.603481,
+   "lng": 46.693459,
+   "name": "سلطانة 206",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.60264,
+   "lng": 46.69377,
+   "name": "سلطانة 106",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.605831,
+   "lng": 46.686909,
+   "name": "الضبطية 102",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.606974,
+   "lng": 46.690648,
+   "name": "سلطانة 105",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.607767,
+   "lng": 46.690275,
+   "name": "سلطانة 205",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.609003,
+   "lng": 46.688269,
+   "name": "سلطانة 104",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.600595,
+   "lng": 46.685742,
+   "name": "آل عبدالقادر 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.609394,
+   "lng": 46.687341,
+   "name": "سلطانة 204",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.605994,
+   "lng": 46.686605,
+   "name": "سلطانة 602",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.607979,
+   "lng": 46.686387,
+   "name": "الضبطية 101",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.602494,
+   "lng": 46.688066,
+   "name": "سلطانة 503",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.604504,
+   "lng": 46.686826,
+   "name": "دار الصفاء 302",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.603072,
+   "lng": 46.68439,
+   "name": "دار الصفاء 301",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.591305,
+   "lng": 46.692264,
+   "name": "الأفلاج 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.591156,
+   "lng": 46.699202,
+   "name": "البقاع 202",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.589661,
+   "lng": 46.698792,
+   "name": "ابن عساكر 303",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597044,
+   "lng": 46.696771,
+   "name": "سلطانة 107",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597167,
+   "lng": 46.69693,
+   "name": "سلطانة 207",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.588898,
+   "lng": 46.691281,
+   "name": "ساري 101",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.587684,
+   "lng": 46.693585,
+   "name": "ابن عساكر 301",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.585737,
+   "lng": 46.681396,
+   "name": "تميم الداري 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.587474,
+   "lng": 46.68224,
+   "name": "آل عباد 302",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.593387,
+   "lng": 46.695265,
+   "name": "المعمورة 201",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58868,
+   "lng": 46.695783,
+   "name": "ابن عساكر 302",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.592433,
+   "lng": 46.697909,
+   "name": "البقاع 201",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58588,
+   "lng": 46.679654,
+   "name": "آل عباد 301",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58729,
+   "lng": 46.684107,
+   "name": "شبرا 501",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.584768,
+   "lng": 46.676755,
+   "name": "عبدالملك بن هشام 105",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.584813,
+   "lng": 46.676912,
+   "name": "عبدالملك بن هشام 205",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.582964,
+   "lng": 46.671236,
+   "name": "سدير 306",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.585457,
+   "lng": 46.674911,
+   "name": "سدير 408",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.585828,
+   "lng": 46.679248,
+   "name": "آل عباد 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58436,
+   "lng": 46.673158,
+   "name": "سدير 407",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58425,
+   "lng": 46.673302,
+   "name": "سدير 307",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.585486,
+   "lng": 46.675303,
+   "name": "سدير 308",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.583508,
+   "lng": 46.671799,
+   "name": "سدير 406",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.584858,
+   "lng": 46.667002,
+   "name": "كعب بن زهير 201",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58408,
+   "lng": 46.667173,
+   "name": "كعب بن زهير 101",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58251,
+   "lng": 46.668735,
+   "name": "كعب بن زهير",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.582082,
+   "lng": 46.668635,
+   "name": "كعب بن زهير 102",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.597068,
+   "lng": 46.646135,
+   "name": "عائشة بنت أبي بكر 106",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.58811,
+   "lng": 46.652727,
+   "name": "عائشة بنت أبي بكر 110",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.593346,
+   "lng": 46.648864,
+   "name": "عائشة بنت أبي بكر 108",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.580904,
+   "lng": 46.658104,
+   "name": "عائشة بنت أبي بكر 114",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.575221,
+   "lng": 46.662295,
+   "name": "عائشة بنت أبي بكر 115",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.599605,
+   "lng": 46.644309,
+   "name": "عائشة بنت أبي بكر 105",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.599415,
+   "lng": 46.644851,
+   "name": "عائشة بنت أبي بكر 205",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.583613,
+   "lng": 46.656081,
+   "name": "عائشة بنت أبي بكر 112",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.594877,
+   "lng": 46.647733,
+   "name": "عائشة بنت أبي بكر 107",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.568731,
+   "lng": 46.647516,
+   "name": "سدير 402",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.575236,
+   "lng": 46.662683,
+   "name": "عائشة بنت أبي بكر 215",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.590974,
+   "lng": 46.650626,
+   "name": "عائشة بنت أبي بكر 109",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.568263,
+   "lng": 46.668817,
+   "name": "سليط بن قيس 401",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.586549,
+   "lng": 46.653885,
+   "name": "عائشة بنت أبي بكر 111",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.582088,
+   "lng": 46.657153,
+   "name": "عائشة بنت أبي بكر 113",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.580763,
+   "lng": 46.658596,
+   "name": "عائشة بنت أبي بكر 214",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.570086,
+   "lng": 46.650364,
+   "name": "سدير 303",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.57337,
+   "lng": 46.663596,
+   "name": "عائشة بنت أبي بكر 116",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.57349,
+   "lng": 46.664004,
+   "name": "عائشة بنت أبي بكر 216",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.571236,
+   "lng": 46.665246,
+   "name": "عائشة بنت أبي بكر 117",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.570762,
+   "lng": 46.651044,
+   "name": "سدير 403",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.573489,
+   "lng": 46.655546,
+   "name": "سدير 404",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.575751,
+   "lng": 46.659248,
+   "name": "سدير 405",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.575554,
+   "lng": 46.659223,
+   "name": "سدير 305",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.573352,
+   "lng": 46.655687,
+   "name": "سدير 304",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.568313,
+   "lng": 46.647354,
+   "name": "سدير 302",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.748596,
+   "lng": 46.571508,
+   "name": "الدرعية 504",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.733967,
+   "lng": 46.612188,
+   "name": "النخيل 602",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.566037,
+   "lng": 46.643661,
+   "name": "سدير 301",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.565352,
+   "lng": 46.633498,
+   "name": "السويدي الغربي 607",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.566289,
+   "lng": 46.643574,
+   "name": "سدير 401",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.567825,
+   "lng": 46.637554,
+   "name": "السويدي الغربي 609",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.566553,
+   "lng": 46.635444,
+   "name": "السويدي الغربي 608",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.5625,
+   "lng": 46.643395,
+   "name": "محطة حمزة بن عبد المطلب 06A",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.562539,
+   "lng": 46.643457,
+   "name": "محطة حمزة بن عبد المطلب 06B",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.576472,
+   "lng": 46.633217,
+   "name": "محطة حمزة بن عبد المطلب 04B",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.576449,
+   "lng": 46.633152,
+   "name": "محطة حمزة بن عبد المطلب 04A",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.741329,
+   "lng": 46.616873,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.739692,
+   "lng": 46.617797,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.618898,
+   "lng": 46.544346,
+   "name": "",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.620748,
+   "lng": 46.547328,
+   "name": "",
+   "ref": "",
+   "shelter": "no",
+   "network": ""
+  },
+  {
+   "lat": 24.738531,
+   "lng": 46.607749,
+   "name": "سعيد بن عامر 302",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.738887,
+   "lng": 46.607977,
+   "name": "سعيد بن عامر 402",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.736811,
+   "lng": 46.604109,
+   "name": "سعيد بن عامر 301",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.736705,
+   "lng": 46.603356,
+   "name": "سعيد بن عامر 401",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.862582,
+   "lng": 46.700431,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.860214,
+   "lng": 46.703747,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.860526,
+   "lng": 46.704014,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.667668,
+   "lng": 46.622131,
+   "name": "Jeddah Road 414",
+   "ref": "Jeddah Road 414",
+   "shelter": "yes",
+   "network": "730, 380"
+  },
+  {
+   "lat": 24.666754,
+   "lng": 46.622277,
+   "name": "Jeddah Road 314",
+   "ref": "Jeddah Road 314",
+   "shelter": "yes",
+   "network": "730, 380"
+  },
+  {
+   "lat": 24.763527,
+   "lng": 46.605255,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.758616,
+   "lng": 46.60583,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.757817,
+   "lng": 46.605773,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.755028,
+   "lng": 46.609213,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.753502,
+   "lng": 46.610329,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.744346,
+   "lng": 46.621552,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.729137,
+   "lng": 46.604494,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.729751,
+   "lng": 46.604796,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.726577,
+   "lng": 46.604813,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.693094,
+   "lng": 46.605178,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.692822,
+   "lng": 46.605255,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.691953,
+   "lng": 46.601966,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.692166,
+   "lng": 46.601383,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.690961,
+   "lng": 46.598045,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.691098,
+   "lng": 46.597159,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.687328,
+   "lng": 46.583716,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.767719,
+   "lng": 46.64316,
+   "name": "KAFD C",
+   "ref": "KAFD C",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.767246,
+   "lng": 46.643392,
+   "name": "KAFD A",
+   "ref": "KAFD A",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.759771,
+   "lng": 46.690939,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.726866,
+   "lng": 46.611094,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.76779,
+   "lng": 46.709991,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.763517,
+   "lng": 46.699799,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.742895,
+   "lng": 46.650926,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.727652,
+   "lng": 46.642246,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.782969,
+   "lng": 46.705807,
+   "name": "عثمان بن عفان 211",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.790184,
+   "lng": 46.70218,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.789082,
+   "lng": 46.701905,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.772182,
+   "lng": 46.71045,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.777021,
+   "lng": 46.708014,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.777488,
+   "lng": 46.708588,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.767345,
+   "lng": 46.763891,
+   "name": "القطار 101",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.722868,
+   "lng": 46.653267,
+   "name": "الملك عبدالله 309",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.722461,
+   "lng": 46.6506,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.682166,
+   "lng": 46.700071,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.682231,
+   "lng": 46.676947,
+   "name": "Takhassusi 216",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  },
+  {
+   "lat": 24.696863,
+   "lng": 46.684408,
+   "name": "العليا 615",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.697042,
+   "lng": 46.685246,
+   "name": "العليا 515",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.729269,
+   "lng": 46.650846,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.737279,
+   "lng": 46.647498,
+   "name": "",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.702905,
+   "lng": 46.679366,
+   "name": "موسى بن نصير 306",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.666454,
+   "lng": 46.701782,
+   "name": "الملك فيصل 202",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.66399,
+   "lng": 46.702543,
+   "name": "الملك فيصل 103",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.659526,
+   "lng": 46.704434,
+   "name": "الملك فيصل 204",
+   "ref": "",
+   "shelter": "",
+   "network": ""
+  },
+  {
+   "lat": 24.727477,
+   "lng": 46.643143,
+   "name": "",
+   "ref": "",
+   "shelter": "yes",
+   "network": ""
+  }
+ ],
+ "perStation": [
+  {
+   "id": "sabb",
+   "ar": "ساب",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 13,
+     "walkMin": 0.2,
+     "name": "العليا",
+     "ref": "201",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "habib",
+   "ar": "د. سليمان الحبيب",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "kafd",
+   "ar": "المركز المالي",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 15,
+     "walkMin": 0.2,
+     "name": "KAFD C",
+     "ref": "KAFD C",
+     "shelter": "yes"
+    },
+    {
+     "m": 53,
+     "walkMin": 0.8,
+     "name": "KAFD A",
+     "ref": "KAFD A",
+     "shelter": "yes"
+    }
+   ]
+  },
+  {
+   "id": "murooj",
+   "ar": "المروج",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "kfd",
+   "ar": "حي الملك فهد",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "kfd2",
+   "ar": "حي الملك فهد 2",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 371,
+     "walkMin": 5.8,
+     "name": "محطة وققوف حافلات الملك فهد 602",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 594,
+     "walkMin": 9.3,
+     "name": "الملك فهد 603",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "stc",
+   "ar": "STC",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "wurud2",
+   "ar": "الورود 2",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "urubah",
+   "ar": "العروبة",
+   "geo": "osm",
+   "count400": 3,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 172,
+     "walkMin": 2.7,
+     "name": "Olaya 212",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 274,
+     "walkMin": 4.3,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 309,
+     "walkMin": 4.8,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "alinma",
+   "ar": "مصرف الإنماء",
+   "geo": "osm",
+   "count400": 4,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 70,
+     "walkMin": 1.1,
+     "name": "موسى بن نصير 407",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 103,
+     "walkMin": 1.6,
+     "name": "موسى بن نصير 306",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 104,
+     "walkMin": 1.6,
+     "name": "العليا 215",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "bilad",
+   "ar": "بنك البلاد",
+   "geo": "osm",
+   "count400": 4,
+   "count800": 5,
+   "nearest": [
+    {
+     "m": 82,
+     "walkMin": 1.3,
+     "name": "العليا 615",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 167,
+     "walkMin": 2.6,
+     "name": "العليا 515",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 184,
+     "walkMin": 2.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "kflib",
+   "ar": "مكتبة الملك فهد",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 5,
+   "nearest": [
+    {
+     "m": 101,
+     "walkMin": 1.6,
+     "name": "Al-Olaya 517",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 147,
+     "walkMin": 2.3,
+     "name": "Olaya 217",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 781,
+     "walkMin": 12.2,
+     "name": "العليا 515",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "moi",
+   "ar": "وزارة الداخلية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "murabba",
+   "ar": "المربع",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 3,
+   "nearest": [
+    {
+     "m": 137,
+     "walkMin": 2.1,
+     "name": "الملك فيصل 202",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 148,
+     "walkMin": 2.3,
+     "name": "الملك فيصل 103",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 679,
+     "walkMin": 10.6,
+     "name": "الملك فيصل 204",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "passport",
+   "ar": "الجوازات",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 48,
+     "walkMin": 0.8,
+     "name": "الملك فيصل 204",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 484,
+     "walkMin": 7.6,
+     "name": "الملك فيصل 103",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 680,
+     "walkMin": 10.6,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "museum",
+   "ar": "المتحف الوطني",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 9,
+   "nearest": [
+    {
+     "m": 378,
+     "walkMin": 5.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 383,
+     "walkMin": 6.0,
+     "name": "Al Batha 201",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 524,
+     "walkMin": 8.2,
+     "name": "البطحاء101",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "batha",
+   "ar": "البطحاء",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 14,
+   "nearest": [
+    {
+     "m": 79,
+     "walkMin": 1.2,
+     "name": "الملك فيصل 209",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 278,
+     "walkMin": 4.3,
+     "name": "الملك فيصل 208",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 419,
+     "walkMin": 6.5,
+     "name": "Sulaymaniyah bound",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "qasrhokm",
+   "ar": "قصر الحكم",
+   "geo": "osm",
+   "count400": 4,
+   "count800": 12,
+   "nearest": [
+    {
+     "m": 327,
+     "walkMin": 5.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 332,
+     "walkMin": 5.2,
+     "name": "Al Batha 204",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 378,
+     "walkMin": 5.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "owd",
+   "ar": "العود",
+   "geo": "osm",
+   "count400": 4,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 36,
+     "walkMin": 0.6,
+     "name": "Al Batha 205",
+     "ref": "205",
+     "shelter": "yes"
+    },
+    {
+     "m": 42,
+     "walkMin": 0.7,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 306,
+     "walkMin": 4.8,
+     "name": "Al Batha 204",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "skirinah",
+   "ar": "سكيرينة",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 108,
+     "walkMin": 1.7,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 108,
+     "walkMin": 1.7,
+     "name": "Al Batha 206",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "manfouhah",
+   "ar": "منفوحة",
+   "geo": "osm",
+   "count400": 3,
+   "count800": 5,
+   "nearest": [
+    {
+     "m": 155,
+     "walkMin": 2.4,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 288,
+     "walkMin": 4.5,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 292,
+     "walkMin": 4.6,
+     "name": "Al Batha 207",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "iman",
+   "ar": "مستشفى الإيمان",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 344,
+     "walkMin": 5.4,
+     "name": "Al Batha 208",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 349,
+     "walkMin": 5.5,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 437,
+     "walkMin": 6.8,
+     "name": "Al Batha 210",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "transport",
+   "ar": "مركز النقل العام",
+   "geo": "osm",
+   "count400": 50,
+   "count800": 50,
+   "nearest": [
+    {
+     "m": 176,
+     "walkMin": 2.8,
+     "name": "Riyadh Public Buses",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 261,
+     "walkMin": 4.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 262,
+     "walkMin": 4.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "aziziah",
+   "ar": "العزيزية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "darbaida",
+   "ar": "الدار البيضاء",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "ksu",
+   "ar": "جامعة الملك سعود",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 779,
+     "walkMin": 12.2,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 784,
+     "walkMin": 12.2,
+     "name": "KSU 503",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "salmanoasis",
+   "ar": "واحة الملك سلمان",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "kacst",
+   "ar": "مدينة الملك عبدالعزيز للعلوم والتقنية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 455,
+     "walkMin": 7.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 718,
+     "walkMin": 11.2,
+     "name": "الملك عبدالله 309",
+     "ref": "",
+     "shelter": "yes"
+    }
+   ]
+  },
+  {
+   "id": "takhassusi",
+   "ar": "التخصصي",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 146,
+     "walkMin": 2.3,
+     "name": "الملك عبدالله 309",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 154,
+     "walkMin": 2.4,
+     "name": "",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 406,
+     "walkMin": 6.3,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "wurud",
+   "ar": "الورود",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "karoad",
+   "ar": "طريق الملك عبدالعزيز",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "moe",
+   "ar": "وزارة التعليم",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 709,
+     "walkMin": 11.1,
+     "name": "PSU Bus Stop",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "nuzhah",
+   "ar": "النزهة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "exhibition",
+   "ar": "معارض الرياض",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 63,
+     "walkMin": 1.0,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 70,
+     "walkMin": 1.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "khalidwaleed",
+   "ar": "طريق خالد بن الوليد",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 6,
+   "nearest": [
+    {
+     "m": 219,
+     "walkMin": 3.4,
+     "name": "",
+     "ref": "Khalid Bin Al Walid Road",
+     "shelter": ""
+    },
+    {
+     "m": 460,
+     "walkMin": 7.2,
+     "name": "القطار 101",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 663,
+     "walkMin": 10.4,
+     "name": "",
+     "ref": "Khaled Bin Al Walid 02 B",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "hamra",
+   "ar": "الحمراء",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "khaleej",
+   "ar": "الخليج",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 95,
+     "walkMin": 1.5,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "ishbiliyah",
+   "ar": "إشبيلية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "kfstadium",
+   "ar": "مدينة الملك فهد الرياضية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "jeddahrd",
+   "ar": "طريق جدة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "tuwaiq",
+   "ar": "طويق",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "douh",
+   "ar": "الدوح",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "western",
+   "ar": "المحطة الغربية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "aisha",
+   "ar": "شارع عائشة بنت أبي بكر",
+   "geo": "osm",
+   "count400": 5,
+   "count800": 17,
+   "nearest": [
+    {
+     "m": 120,
+     "walkMin": 1.9,
+     "name": "عائشة بنت أبي بكر 105",
+     "ref": "",
+     "shelter": "no"
+    },
+    {
+     "m": 141,
+     "walkMin": 2.2,
+     "name": "المدينة المنورة 411",
+     "ref": "",
+     "shelter": "no"
+    },
+    {
+     "m": 167,
+     "walkMin": 2.6,
+     "name": "عائشة بنت أبي بكر 205",
+     "ref": "",
+     "shelter": "no"
+    }
+   ]
+  },
+  {
+   "id": "badiah",
+   "ar": "ظهرة البديعة",
+   "geo": "osm",
+   "count400": 3,
+   "count800": 12,
+   "nearest": [
+    {
+     "m": 107,
+     "walkMin": 1.7,
+     "name": "المدينة المنورة 313",
+     "ref": "",
+     "shelter": "no"
+    },
+    {
+     "m": 133,
+     "walkMin": 2.1,
+     "name": "المدينة المنورة 413",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 357,
+     "walkMin": 5.6,
+     "name": "معاوية بن أبي سفيان 403",
+     "ref": "",
+     "shelter": "no"
+    }
+   ]
+  },
+  {
+   "id": "sultanah",
+   "ar": "السلطانة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 4,
+   "nearest": [
+    {
+     "m": 618,
+     "walkMin": 9.7,
+     "name": "سلطانة 204",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 682,
+     "walkMin": 10.7,
+     "name": "سلطانة 104",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 735,
+     "walkMin": 11.5,
+     "name": "سلطانة 501",
+     "ref": "",
+     "shelter": "no"
+    }
+   ]
+  },
+  {
+   "id": "jarradiyah",
+   "ar": "الجرادية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 535,
+     "walkMin": 8.4,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "courts",
+   "ar": "مجمع المحاكم",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 7,
+   "nearest": [
+    {
+     "m": 552,
+     "walkMin": 8.6,
+     "name": "الديره505",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 577,
+     "walkMin": 9.0,
+     "name": "الديره 605",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 699,
+     "walkMin": 10.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "hilla",
+   "ar": "الحلة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 10,
+   "nearest": [
+    {
+     "m": 526,
+     "walkMin": 8.2,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 536,
+     "walkMin": 8.4,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 539,
+     "walkMin": 8.4,
+     "name": "Al Batha 202",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "margab",
+   "ar": "المرقب",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "salhiyah",
+   "ar": "الصالحية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "industrial",
+   "ar": "المدينة الصناعية الأولى",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 334,
+     "walkMin": 5.2,
+     "name": "Ad Dar 402 bus stop",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "railway",
+   "ar": "محطة القطار",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 237,
+     "walkMin": 3.7,
+     "name": "Ad Dar 402 bus stop",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "malaz",
+   "ar": "الملز",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 3,
+   "nearest": [
+    {
+     "m": 334,
+     "walkMin": 5.2,
+     "name": "",
+     "ref": "Salahuddin Al Ayubi 16",
+     "shelter": ""
+    },
+    {
+     "m": 620,
+     "walkMin": 9.7,
+     "name": "",
+     "ref": "Ali Ibn Abi Talib 17 A",
+     "shelter": ""
+    },
+    {
+     "m": 661,
+     "walkMin": 10.3,
+     "name": "",
+     "ref": "Ali Ibn Abi Talib 17 B",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "jarir",
+   "ar": "حي جرير",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "rajhi",
+   "ar": "جامع الراجحي",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "harun",
+   "ar": "طريق هارون الرشيد",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "naseem",
+   "ar": "النسيم",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "hassan",
+   "ar": "شارع حسان بن ثابت",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "khashm",
+   "ar": "خشم العان",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "rabi",
+   "ar": "الربيع",
+   "geo": "osm",
+   "count400": 4,
+   "count800": 5,
+   "nearest": [
+    {
+     "m": 84,
+     "walkMin": 1.3,
+     "name": "",
+     "ref": "Ar-Rabi 509",
+     "shelter": ""
+    },
+    {
+     "m": 121,
+     "walkMin": 1.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 122,
+     "walkMin": 1.9,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "uthman",
+   "ar": "طريق عثمان بن عفان",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "sabic",
+   "ar": "سابك",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "pnu",
+   "ar": "جامعة الأميرة نورة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "govcomplex",
+   "ar": "المجمع الحكومي",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 3,
+   "nearest": [
+    {
+     "m": 90,
+     "walkMin": 1.4,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 103,
+     "walkMin": 1.6,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 516,
+     "walkMin": 8.1,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "ar": "المطار – صالة 5",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "t34",
+   "ar": "المطار – صالات 3-4",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "t12",
+   "ar": "المطار – صالات 1-2",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "salahaddin",
+   "ar": "صلاح الدين",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 775,
+     "walkMin": 12.1,
+     "name": "PSU Bus Stop",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "sulimaniyah",
+   "ar": "السليمانية",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 293,
+     "walkMin": 4.6,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 451,
+     "walkMin": 7.0,
+     "name": "",
+     "ref": "King Abdulaziz 07",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "dhabab",
+   "ar": "الضباب",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 134,
+     "walkMin": 2.1,
+     "name": "King Abdulaziz 08",
+     "ref": "08B",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "abudhabi",
+   "ar": "ميدان أبوظبي",
+   "geo": "osm",
+   "count400": 1,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 68,
+     "walkMin": 1.1,
+     "name": "King Abdulaziz 09",
+     "ref": "King Abdulaziz 09",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "officers",
+   "ar": "نادي الضباط",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "gosi",
+   "ar": "التأمينات الاجتماعية",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 756,
+     "walkMin": 11.8,
+     "name": "",
+     "ref": "Salahuddin Al Ayubi 11",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "wizarat",
+   "ar": "الوزارات",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "mod",
+   "ar": "وزارة الدفاع",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "mewa",
+   "ar": "وزارة البيئة والمياه والزراعة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 1,
+   "nearest": [
+    {
+     "m": 766,
+     "walkMin": 12.0,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "mof",
+   "ar": "وزارة المالية",
+   "geo": "osm",
+   "count400": 2,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 358,
+     "walkMin": 5.6,
+     "name": "Al-Muraba 610",
+     "ref": "",
+     "shelter": ""
+    },
+    {
+     "m": 361,
+     "walkMin": 5.6,
+     "name": "",
+     "ref": "",
+     "shelter": ""
+    }
+   ]
+  },
+  {
+   "id": "granada",
+   "ar": "غرناطة",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "yarmuk",
+   "ar": "اليرموك",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 2,
+   "nearest": [
+    {
+     "m": 429,
+     "walkMin": 6.7,
+     "name": "اشبيلية 04",
+     "ref": "",
+     "shelter": "yes"
+    },
+    {
+     "m": 527,
+     "walkMin": 8.2,
+     "name": "اشبيلية 04",
+     "ref": "",
+     "shelter": "yes"
+    }
+   ]
+  },
+  {
+   "id": "andalus",
+   "ar": "الأندلس",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "khurais",
+   "ar": "طريق خريص",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  },
+  {
+   "id": "salam",
+   "ar": "السلام",
+   "geo": "osm",
+   "count400": 0,
+   "count800": 0,
+   "nearest": []
+  }
+ ],
+ "gbfs": {
+  "dott_sa": {
+   "status": 200,
+   "body": "{\"data\":{\"en\":{\"feeds\":[{\"name\":\"gbfs_versions\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/gbfs_versions.json\"},{\"name\":\"free_bike_status\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/makkah/free_bike_status.json\"},{\"name\":\"geofencing_zones\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/makkah/geofencing_zones.json\"},{\"name\":\"system_information\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/makkah/system_information.json\"},{\"name\":\"system_pricing_plans\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/makkah/system_pricing_plans.json\"},{\"name\":\"vehicle_types\",\"url\":\"https://gbfs.api.ride"
+  },
+  "dott_riyadh": {
+   "status": 200,
+   "body": "{\"data\":{\"en\":{\"feeds\":[{\"name\":\"gbfs_versions\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/gbfs_versions.json\"},{\"name\":\"free_bike_status\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/riyadh/free_bike_status.json\"},{\"name\":\"geofencing_zones\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/riyadh/geofencing_zones.json\"},{\"name\":\"system_information\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/riyadh/system_information.json\"},{\"name\":\"system_pricing_plans\",\"url\":\"https://gbfs.api.ridedott.com/public/v2/riyadh/system_pricing_plans.json\"},{\"name\":\"vehicle_types\",\"url\":\"https://gbfs.api.ride"
+  },
+  "dott_versions": {
+   "status": 200,
+   "body": "{\"data\":{\"versions\":[{\"url\":\"https://gbfs.api.ridedott.com/public/v2/gbfs.json\",\"version\":\"2.3\"}]},\"last_updated\":1797259259,\"ttl\":0,\"version\":\"2.3\"}"
+  },
+  "mobilitydata_catalog": {
+   "rows": 1289,
+   "saudi": [
+    {
+     "Country Code": "SA",
+     "Name": "Dott Jeddah",
+     "Location": "Jeddah",
+     "System ID": "dott-jeddah",
+     "URL": "https://ridedott.com/",
+     "Auto-Discovery URL": "https://gbfs.api.ridedott.com/public/v2/jeddah/gbfs.json",
+     "Supported Versions": "2.3",
+     "Authentication Info URL": "",
+     "Authentication Type": "",
+     "Authentication Parameter Name": ""
+    },
+    {
+     "Country Code": "SA",
+     "Name": "Dott Makkah",
+     "Location": "Makkah",
+     "System ID": "dott-makkah",
+     "URL": "https://ridedott.com/",
+     "Auto-Discovery URL": "https://gbfs.api.ridedott.com/public/v2/makkah/gbfs.json",
+     "Supported Versions": "2.3",
+     "Authentication Info URL": "",
+     "Authentication Type": "",
+     "Authentication Parameter Name": ""
+    },
+    {
+     "Country Code": "SA",
+     "Name": "Dott Riyadh",
+     "Location": "Riyadh",
+     "System ID": "dott-riyadh",
+     "URL": "https://ridedott.com/",
+     "Auto-Discovery URL": "https://gbfs.api.ridedott.com/public/v2/riyadh/gbfs.json",
+     "Supported Versions": "2.3",
+     "Authentication Info URL": "",
+     "Authentication Type": "",
+     "Authentication Parameter Name": ""
+    },
+    {
+     "Country Code": "SA",
+     "Name": "Dott SBF",
+     "Location": "Riyadh",
+     "System ID": "dott-sbf",
+     "URL": "https://ridedott.com/",
+     "Auto-Discovery URL": "https://gbfs.api.ridedott.com/public/v2/sbf/gbfs.json",
+     "Supported Versions": "2.3",
+     "Authentication Info URL": "",
+     "Authentication Type": "",
+     "Authentication Parameter Name": ""
+    },
+    {
+     "Country Code": "SA",
+     "Name": "Dott STC City",
+     "Location": "Riyadh",
+     "System ID": "dott-stc-city",
+     "URL": "https://ridedott.com/",
+     "Auto-Discovery URL": "https://gbfs.api.ridedott.com/public/v2/stc-city/gbfs.json",
+     "Supported Versions": "2.3",
+     "Authentication Info URL": "",
+     "Authentication Type": "",
+     "Authentication Parameter Name": ""
+    }
+   ]
+  },
+  "dott_riyadh_live": {
+   "feeds": [
+    "free_bike_status",
+    "gbfs_versions",
+    "geofencing_zones",
+    "station_information",
+    "station_status",
+    "system_information",
+    "system_pricing_plans",
+    "vehicle_types"
+   ],
+   "system": {
+    "name": "Dott riyadh",
+    "operator": null,
+    "system_id": "dott-riyadh",
+    "timezone": "Asia/Riyadh",
+    "license_url": null,
+    "language": "en"
+   },
+   "vehicleTypes": {
+    "dott_scooter": "scooter/electric",
+    "dott_bicycle": "bicycle/electric_assist",
+    "dott_manual-bicycle": "bicycle/human"
+   },
+   "vehicles": 50,
+   "ttl": 300,
+   "last_updated": 1797259205,
+   "extent": [
+    24.767483,
+    46.602396,
+    24.769971,
+    46.60702
+   ],
+   "available": 50,
+   "stationsWithVehicleWithin300m": 0,
+   "stationsWithVehicleWithin500m": 0,
+   "top": [
+    {
+     "ar": "ساب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "د. سليمان الحبيب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المركز المالي",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المروج",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "STC",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الورود 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "العروبة",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مصرف الإنماء",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "بنك البلاد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مكتبة الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "وزارة الداخلية",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المربع",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الجوازات",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    }
+   ],
+   "positions": [
+    {
+     "lat": 24.767774,
+     "lng": 46.60702,
+     "type": "dott_scooter",
+     "range": 17548
+    },
+    {
+     "lat": 24.768067,
+     "lng": 46.6046,
+     "type": "dott_scooter",
+     "range": 29259.999999999996
+    },
+    {
+     "lat": 24.768346,
+     "lng": 46.605036,
+     "type": "dott_scooter",
+     "range": 21828
+    },
+    {
+     "lat": 24.767578,
+     "lng": 46.606424,
+     "type": "dott_scooter",
+     "range": 29104.000000000004
+    },
+    {
+     "lat": 24.76807,
+     "lng": 46.604623,
+     "type": "dott_scooter",
+     "range": 36380
+    },
+    {
+     "lat": 24.769848,
+     "lng": 46.602527,
+     "type": "dott_scooter",
+     "range": 35096
+    },
+    {
+     "lat": 24.768293,
+     "lng": 46.604998,
+     "type": "dott_scooter",
+     "range": 19260
+    },
+    {
+     "lat": 24.767584,
+     "lng": 46.60646,
+     "type": "dott_scooter",
+     "range": 38948
+    },
+    {
+     "lat": 24.768563,
+     "lng": 46.605156,
+     "type": "dott_scooter",
+     "range": 32528
+    },
+    {
+     "lat": 24.769084,
+     "lng": 46.604171,
+     "type": "dott_scooter",
+     "range": 13696
+    },
+    {
+     "lat": 24.767896,
+     "lng": 46.60686,
+     "type": "dott_scooter",
+     "range": 38948
+    },
+    {
+     "lat": 24.768632,
+     "lng": 46.605135,
+     "type": "dott_scooter",
+     "range": 24395.999999999996
+    },
+    {
+     "lat": 24.769854,
+     "lng": 46.60257,
+     "type": "dott_scooter",
+     "range": 14552.000000000002
+    },
+    {
+     "lat": 24.769971,
+     "lng": 46.602771,
+     "type": "dott_scooter",
+     "range": 25680
+    },
+    {
+     "lat": 24.768357,
+     "lng": 46.605023,
+     "type": "dott_scooter",
+     "range": 32956
+    },
+    {
+     "lat": 24.768956,
+     "lng": 46.604157,
+     "type": "dott_scooter",
+     "range": 17458
+    },
+    {
+     "lat": 24.768625,
+     "lng": 46.605259,
+     "type": "dott_scooter",
+     "range": 22684
+    },
+    {
+     "lat": 24.769238,
+     "lng": 46.603485,
+     "type": "dott_scooter",
+     "range": 34668
+    },
+    {
+     "lat": 24.768816,
+     "lng": 46.604091,
+     "type": "dott_scooter",
+     "range": 18404
+    },
+    {
+     "lat": 24.768731,
+     "lng": 46.604038,
+     "type": "dott_scooter",
+     "range": 17548
+    },
+    {
+     "lat": 24.767633,
+     "lng": 46.60654,
+     "type": "dott_scooter",
+     "range": 27820
+    },
+    {
+     "lat": 24.768073,
+     "lng": 46.604631,
+     "type": "dott_scooter",
+     "range": 19228
+    },
+    {
+     "lat": 24.767953,
+     "lng": 46.604692,
+     "type": "dott_scooter",
+     "range": 35524
+    },
+    {
+     "lat": 24.76996,
+     "lng": 46.602632,
+     "type": "dott_scooter",
+     "range": 26536
+    },
+    {
+     "lat": 24.767824,
+     "lng": 46.606814,
+     "type": "dott_scooter",
+     "range": 35096
+    },
+    {
+     "lat": 24.768368,
+     "lng": 46.605018,
+     "type": "dott_scooter",
+     "range": 15836
+    },
+    {
+     "lat": 24.76814,
+     "lng": 46.606641,
+     "type": "dott_scooter",
+     "range": 25252
+    },
+    {
+     "lat": 24.76784,
+     "lng": 46.606832,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.768017,
+     "lng": 46.606626,
+     "type": "dott_scooter",
+     "range": 32528
+    },
+    {
+     "lat": 24.769267,
+     "lng": 46.602469,
+     "type": "dott_scooter",
+     "range": 16264
+    },
+    {
+     "lat": 24.768622,
+     "lng": 46.605138,
+     "type": "dott_scooter",
+     "range": 23112
+    },
+    {
+     "lat": 24.769835,
+     "lng": 46.602584,
+     "type": "dott_scooter",
+     "range": 37236
+    },
+    {
+     "lat": 24.768883,
+     "lng": 46.603975,
+     "type": "dott_scooter",
+     "range": 31672
+    },
+    {
+     "lat": 24.767593,
+     "lng": 46.606477,
+     "type": "dott_scooter",
+     "range": 24824
+    },
+    {
+     "lat": 24.768978,
+     "lng": 46.604148,
+     "type": "dott_scooter",
+     "range": 33812
+    },
+    {
+     "lat": 24.768815,
+     "lng": 46.60406,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.769153,
+     "lng": 46.6042,
+     "type": "dott_scooter",
+     "range": 29104.000000000004
+    },
+    {
+     "lat": 24.767772,
+     "lng": 46.606785,
+     "type": "dott_scooter",
+     "range": 20544
+    },
+    {
+     "lat": 24.768598,
+     "lng": 46.605152,
+     "type": "dott_scooter",
+     "range": 35524
+    },
+    {
+     "lat": 24.767575,
+     "lng": 46.606486,
+     "type": "dott_scooter",
+     "range": 15466
+    },
+    {
+     "lat": 24.76805,
+     "lng": 46.604714,
+     "type": "dott_scooter",
+     "range": 38948
+    },
+    {
+     "lat": 24.768801,
+     "lng": 46.60403,
+     "type": "dott_scooter",
+     "range": 22256
+    },
+    {
+     "lat": 24.768309,
+     "lng": 46.605016,
+     "type": "dott_scooter",
+     "range": 36380
+    },
+    {
+     "lat": 24.767483,
+     "lng": 46.606364,
+     "type": "dott_scooter",
+     "range": 16500
+    },
+    {
+     "lat": 24.768374,
+     "lng": 46.605185,
+     "type": "dott_scooter",
+     "range": 36366
+    },
+    {
+     "lat": 24.768845,
+     "lng": 46.604031,
+     "type": "dott_scooter",
+     "range": 25680
+    },
+    {
+     "lat": 24.76953,
+     "lng": 46.602518,
+     "type": "dott_scooter",
+     "range": 20972
+    },
+    {
+     "lat": 24.767995,
+     "lng": 46.604722,
+     "type": "dott_scooter",
+     "range": 32100
+    },
+    {
+     "lat": 24.769102,
+     "lng": 46.604251,
+     "type": "dott_scooter",
+     "range": 20706
+    },
+    {
+     "lat": 24.769241,
+     "lng": 46.602396,
+     "type": "dott_scooter",
+     "range": 36380
+    }
+   ],
+   "fieldsSample": [
+    "bike_id",
+    "current_fuel_percent",
+    "current_range_meters",
+    "is_disabled",
+    "is_reserved",
+    "last_reported",
+    "lat",
+    "lon",
+    "pricing_plan_id",
+    "rental_uris",
+    "vehicle_type_id"
+   ]
+  },
+  "dott_sbf_live": {
+   "feeds": [
+    "free_bike_status",
+    "gbfs_versions",
+    "geofencing_zones",
+    "station_information",
+    "station_status",
+    "system_information",
+    "system_pricing_plans",
+    "vehicle_types"
+   ],
+   "system": {
+    "name": "Dott sbf",
+    "operator": null,
+    "system_id": "dott-sbf",
+    "timezone": "Asia/Riyadh",
+    "license_url": null,
+    "language": "en"
+   },
+   "vehicleTypes": {
+    "dott_scooter": "scooter/electric",
+    "dott_bicycle": "bicycle/electric_assist"
+   },
+   "vehicles": 84,
+   "ttl": 300,
+   "last_updated": 1797259205,
+   "extent": [
+    24.753605,
+    46.582382,
+    24.927305,
+    46.75839
+   ],
+   "available": 84,
+   "stationsWithVehicleWithin300m": 0,
+   "stationsWithVehicleWithin500m": 0,
+   "top": [
+    {
+     "ar": "ساب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "د. سليمان الحبيب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المركز المالي",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المروج",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "STC",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الورود 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "العروبة",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مصرف الإنماء",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "بنك البلاد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مكتبة الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "وزارة الداخلية",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المربع",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الجوازات",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    }
+   ],
+   "positions": [
+    {
+     "lat": 24.761103,
+     "lng": 46.600133,
+     "type": "dott_bicycle",
+     "range": 24101
+    },
+    {
+     "lat": 24.926459,
+     "lng": 46.758226,
+     "type": "dott_bicycle",
+     "range": 21910
+    },
+    {
+     "lat": 24.755652,
+     "lng": 46.587122,
+     "type": "dott_bicycle",
+     "range": 7825
+    },
+    {
+     "lat": 24.926578,
+     "lng": 46.758156,
+     "type": "dott_bicycle",
+     "range": 23162
+    },
+    {
+     "lat": 24.759025,
+     "lng": 46.595443,
+     "type": "dott_bicycle",
+     "range": 21597
+    },
+    {
+     "lat": 24.755629,
+     "lng": 46.587113,
+     "type": "dott_bicycle",
+     "range": 23162
+    },
+    {
+     "lat": 24.756399,
+     "lng": 46.589124,
+     "type": "dott_bicycle",
+     "range": 16902
+    },
+    {
+     "lat": 24.758949,
+     "lng": 46.595134,
+     "type": "dott_bicycle",
+     "range": 25353
+    },
+    {
+     "lat": 24.761079,
+     "lng": 46.600156,
+     "type": "dott_bicycle",
+     "range": 15024
+    },
+    {
+     "lat": 24.926525,
+     "lng": 46.758188,
+     "type": "dott_bicycle",
+     "range": 20032
+    },
+    {
+     "lat": 24.926485,
+     "lng": 46.758212,
+     "type": "dott_bicycle",
+     "range": 24101
+    },
+    {
+     "lat": 24.760105,
+     "lng": 46.597913,
+     "type": "dott_bicycle",
+     "range": 13146
+    },
+    {
+     "lat": 24.926742,
+     "lng": 46.758262,
+     "type": "dott_scooter",
+     "range": 37664
+    },
+    {
+     "lat": 24.926602,
+     "lng": 46.758119,
+     "type": "dott_bicycle",
+     "range": 15650
+    },
+    {
+     "lat": 24.755578,
+     "lng": 46.587032,
+     "type": "dott_bicycle",
+     "range": 20345
+    },
+    {
+     "lat": 24.926664,
+     "lng": 46.758345,
+     "type": "dott_scooter",
+     "range": 37236
+    },
+    {
+     "lat": 24.758901,
+     "lng": 46.595204,
+     "type": "dott_bicycle",
+     "range": 17215
+    },
+    {
+     "lat": 24.926574,
+     "lng": 46.758137,
+     "type": "dott_bicycle",
+     "range": 27857
+    },
+    {
+     "lat": 24.926483,
+     "lng": 46.758183,
+     "type": "dott_bicycle",
+     "range": 18154
+    },
+    {
+     "lat": 24.926716,
+     "lng": 46.758331,
+     "type": "dott_scooter",
+     "range": 23112
+    },
+    {
+     "lat": 24.926706,
+     "lng": 46.758342,
+     "type": "dott_scooter",
+     "range": 33812
+    },
+    {
+     "lat": 24.755595,
+     "lng": 46.587031,
+     "type": "dott_bicycle",
+     "range": 25979
+    },
+    {
+     "lat": 24.926656,
+     "lng": 46.758083,
+     "type": "dott_bicycle",
+     "range": 25040
+    },
+    {
+     "lat": 24.926535,
+     "lng": 46.758195,
+     "type": "dott_bicycle",
+     "range": 25979
+    },
+    {
+     "lat": 24.926638,
+     "lng": 46.758333,
+     "type": "dott_scooter",
+     "range": 39804
+    },
+    {
+     "lat": 24.926707,
+     "lng": 46.758267,
+     "type": "dott_scooter",
+     "range": 35096
+    },
+    {
+     "lat": 24.926471,
+     "lng": 46.758224,
+     "type": "dott_bicycle",
+     "range": 25040
+    },
+    {
+     "lat": 24.755523,
+     "lng": 46.586756,
+     "type": "dott_bicycle",
+     "range": 19719
+    },
+    {
+     "lat": 24.758108,
+     "lng": 46.592903,
+     "type": "dott_bicycle",
+     "range": 17528
+    },
+    {
+     "lat": 24.926544,
+     "lng": 46.758176,
+     "type": "dott_bicycle",
+     "range": 26918
+    },
+    {
+     "lat": 24.926732,
+     "lng": 46.758259,
+     "type": "dott_scooter",
+     "range": 24395.999999999996
+    },
+    {
+     "lat": 24.92663,
+     "lng": 46.758333,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.756316,
+     "lng": 46.589103,
+     "type": "dott_bicycle",
+     "range": 21910
+    },
+    {
+     "lat": 24.926505,
+     "lng": 46.758199,
+     "type": "dott_bicycle",
+     "range": 23475
+    },
+    {
+     "lat": 24.92661,
+     "lng": 46.758375,
+     "type": "dott_scooter",
+     "range": 36380
+    },
+    {
+     "lat": 24.926573,
+     "lng": 46.75839,
+     "type": "dott_scooter",
+     "range": 26334
+    },
+    {
+     "lat": 24.926626,
+     "lng": 46.758326,
+     "type": "dott_scooter",
+     "range": 39804
+    },
+    {
+     "lat": 24.926554,
+     "lng": 46.758171,
+     "type": "dott_bicycle",
+     "range": 26918
+    },
+    {
+     "lat": 24.926624,
+     "lng": 46.758357,
+     "type": "dott_scooter",
+     "range": 23540.000000000004
+    },
+    {
+     "lat": 24.926686,
+     "lng": 46.75836,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.926678,
+     "lng": 46.758275,
+     "type": "dott_scooter",
+     "range": 38520
+    },
+    {
+     "lat": 24.760107,
+     "lng": 46.597895,
+     "type": "dott_bicycle",
+     "range": 28170
+    },
+    {
+     "lat": 24.926626,
+     "lng": 46.758131,
+     "type": "dott_bicycle",
+     "range": 27544
+    },
+    {
+     "lat": 24.759064,
+     "lng": 46.595442,
+     "type": "dott_bicycle",
+     "range": 27544
+    },
+    {
+     "lat": 24.926578,
+     "lng": 46.758135,
+     "type": "dott_bicycle",
+     "range": 18467
+    },
+    {
+     "lat": 24.92669,
+     "lng": 46.758235,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.926614,
+     "lng": 46.758153,
+     "type": "dott_bicycle",
+     "range": 28483
+    },
+    {
+     "lat": 24.926639,
+     "lng": 46.758102,
+     "type": "dott_bicycle",
+     "range": 15650
+    },
+    {
+     "lat": 24.926655,
+     "lng": 46.758092,
+     "type": "dott_bicycle",
+     "range": 15650
+    },
+    {
+     "lat": 24.75889,
+     "lng": 46.595191,
+     "type": "dott_bicycle",
+     "range": 28483
+    },
+    {
+     "lat": 24.926608,
+     "lng": 46.758372,
+     "type": "dott_scooter",
+     "range": 28676
+    },
+    {
+     "lat": 24.926595,
+     "lng": 46.758387,
+     "type": "dott_scooter",
+     "range": 26334
+    },
+    {
+     "lat": 24.926648,
+     "lng": 46.758311,
+     "type": "dott_scooter",
+     "range": 31768
+    },
+    {
+     "lat": 24.755423,
+     "lng": 46.587046,
+     "type": "dott_bicycle",
+     "range": 22536
+    },
+    {
+     "lat": 24.756423,
+     "lng": 46.589139,
+     "type": "dott_bicycle",
+     "range": 27857
+    },
+    {
+     "lat": 24.926578,
+     "lng": 46.758166,
+     "type": "dott_bicycle",
+     "range": 27857
+    },
+    {
+     "lat": 24.926576,
+     "lng": 46.758366,
+     "type": "dott_scooter",
+     "range": 36380
+    },
+    {
+     "lat": 24.926659,
+     "lng": 46.758313,
+     "type": "dott_scooter",
+     "range": 36380
+    },
+    {
+     "lat": 24.756396,
+     "lng": 46.589135,
+     "type": "dott_bicycle",
+     "range": 22536
+    },
+    {
+     "lat": 24.926674,
+     "lng": 46.758336,
+     "type": "dott_scooter",
+     "range": 27588
+    },
+    {
+     "lat": 24.926645,
+     "lng": 46.758313,
+     "type": "dott_scooter",
+     "range": 39804
+    },
+    {
+     "lat": 24.75901,
+     "lng": 46.595454,
+     "type": "dott_bicycle",
+     "range": 25353
+    },
+    {
+     "lat": 24.926607,
+     "lng": 46.758376,
+     "type": "dott_scooter",
+     "range": 22684
+    },
+    {
+     "lat": 24.926545,
+     "lng": 46.756911,
+     "type": "dott_scooter",
+     "range": 35524
+    },
+    {
+     "lat": 24.926667,
+     "lng": 46.758291,
+     "type": "dott_scooter",
+     "range": 35952
+    },
+    {
+     "lat": 24.7556,
+     "lng": 46.587078,
+     "type": "dott_bicycle",
+     "range": 23788
+    },
+    {
+     "lat": 24.926559,
+     "lng": 46.758162,
+     "type": "dott_bicycle",
+     "range": 26292
+    },
+    {
+     "lat": 24.753605,
+     "lng": 46.582382,
+     "type": "dott_bicycle",
+     "range": 14398
+    },
+    {
+     "lat": 24.762764,
+     "lng": 46.604191,
+     "type": "dott_bicycle",
+     "range": 23162
+    },
+    {
+     "lat": 24.763895,
+     "lng": 46.609299,
+     "type": "dott_bicycle",
+     "range": 25353
+    },
+    {
+     "lat": 24.926725,
+     "lng": 46.758265,
+     "type": "dott_scooter",
+     "range": 35952
+    },
+    {
+     "lat": 24.926634,
+     "lng": 46.758312,
+     "type": "dott_scooter",
+     "range": 33384
+    },
+    {
+     "lat": 24.763215,
+     "lng": 46.607861,
+     "type": "dott_bicycle",
+     "range": 12207
+    },
+    {
+     "lat": 24.761086,
+     "lng": 46.600143,
+     "type": "dott_bicycle",
+     "range": 26292
+    },
+    {
+     "lat": 24.758923,
+     "lng": 46.595161,
+     "type": "dott_bicycle",
+     "range": 15337
+    },
+    {
+     "lat": 24.926604,
+     "lng": 46.758119,
+     "type": "dott_bicycle",
+     "range": 25979
+    },
+    {
+     "lat": 24.765691,
+     "lng": 46.610971,
+     "type": "dott_bicycle",
+     "range": 15337
+    },
+    {
+     "lat": 24.926607,
+     "lng": 46.758116,
+     "type": "dott_bicycle",
+     "range": 23400
+    },
+    {
+     "lat": 24.761069,
+     "lng": 46.600112,
+     "type": "dott_bicycle",
+     "range": 20971
+    },
+    {
+     "lat": 24.926501,
+     "lng": 46.758256,
+     "type": "dott_bicycle",
+     "range": 23162
+    },
+    {
+     "lat": 24.927305,
+     "lng": 46.757576,
+     "type": "dott_scooter",
+     "range": 20972
+    },
+    {
+     "lat": 24.926621,
+     "lng": 46.758321,
+     "type": "dott_scooter",
+     "range": 39804
+    },
+    {
+     "lat": 24.926728,
+     "lng": 46.758254,
+     "type": "dott_scooter",
+     "range": 37236
+    },
+    {
+     "lat": 24.755481,
+     "lng": 46.587037,
+     "type": "dott_bicycle",
+     "range": 23162
+    }
+   ],
+   "fieldsSample": [
+    "bike_id",
+    "current_fuel_percent",
+    "current_range_meters",
+    "is_disabled",
+    "is_reserved",
+    "last_reported",
+    "lat",
+    "lon",
+    "pricing_plan_id",
+    "rental_uris",
+    "vehicle_type_id"
+   ]
+  },
+  "dott_stc-city_live": {
+   "feeds": [
+    "free_bike_status",
+    "gbfs_versions",
+    "geofencing_zones",
+    "station_information",
+    "station_status",
+    "system_information",
+    "system_pricing_plans",
+    "vehicle_types"
+   ],
+   "system": {
+    "name": "Dott stc-city",
+    "operator": null,
+    "system_id": "dott-stc-city",
+    "timezone": "Asia/Riyadh",
+    "license_url": null,
+    "language": "en"
+   },
+   "vehicleTypes": {
+    "dott_scooter": "scooter/electric"
+   },
+   "vehicles": 0,
+   "ttl": 300,
+   "last_updated": 1797259205,
+   "extent": null,
+   "available": 0,
+   "stationsWithVehicleWithin300m": 0,
+   "stationsWithVehicleWithin500m": 0,
+   "top": [
+    {
+     "ar": "ساب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "د. سليمان الحبيب",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المركز المالي",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المروج",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "حي الملك فهد 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "STC",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الورود 2",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "العروبة",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مصرف الإنماء",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "بنك البلاد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "مكتبة الملك فهد",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "وزارة الداخلية",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "المربع",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    },
+    {
+     "ar": "الجوازات",
+     "n300": 0,
+     "n500": 0,
+     "kinds300": []
+    }
+   ],
+   "positions": [],
+   "fieldsSample": []
+  }
+ },
+ "rcrcStations": {
+  "error": "HTTP Error 404: Not Found"
+ }
+}
