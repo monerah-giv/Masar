@@ -1,0 +1,28 @@
+name: Mobility probe (temporary)
+
+# Feasibility study only: reads OpenStreetMap (Overpass), public GBFS catalogues and the RCRC open metro
+# station dataset, and writes the result to the probe-results branch. Delete after the study.
+on:
+  push:
+    branches: [ops/mobility-probe]
+    paths: [tools/probe/**, .github/workflows/mobility-probe.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          persist-credentials: false
+      - name: Probe
+        run: python3 tools/probe/mobility_probe.py "$RUNNER_TEMP/probe.json" | tee "$RUNNER_TEMP/summary.txt"
+      - name: Publish to probe-results
+        run: |
+          d=$(mktemp -d); cp "$RUNNER_TEMP"/probe*.json "$RUNNER_TEMP/summary.txt" "$d/"; cd "$d"
+          git init -q -b probe-results && git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Mobility probe ${GITHUB_SHA::7}"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" probe-results
